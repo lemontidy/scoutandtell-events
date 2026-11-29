@@ -1,10 +1,10 @@
 {
-"updated": "2026-11-28T05:31-07:00",
+"updated": "2026-11-29T05:33-07:00",
 "sources": {
 "Employer sites": {
 "ok": true,
-"count": 385,
-"ran": "2026-11-28"
+"count": 376,
+"ran": "2026-11-29"
 },
 "Google Jobs": {
 "count": 141,
@@ -208,24 +208,6 @@
 "first_seen": "2026-11-26"
 },
 {
-"title": "Field Operations - North America Enterprise",
-"company": "Hewlett Packard Enterprise",
-"town": "Fort Collins",
-"type": "",
-"category": "Other",
-"pay": "",
-"pay_sort": 0,
-"posted": null,
-"description": "",
-"apply_url": "https://hpe.wd5.myworkdayjobs.com/Jobsathpe/job/Ft-Collins-Colorado-United-States-of-America/Field-Operations---North-America-Enterprise_1217615-2?utm_source=scoutandtell&utm_medium=jobboard",
-"id": "ebc96c86c1a6",
-"via": "Hewlett Packard Enterprise",
-"direct": true,
-"source": "Employer sites",
-"last_seen": "2026-11-26",
-"first_seen": "2026-11-26"
-},
-{
 "id": "2efe13fc4056",
 "title": "Child Care Group Leader",
 "company": "Vetted Solutions",
@@ -294,7 +276,7 @@
 "via": "Woodward",
 "direct": true,
 "source": "Employer sites",
-"last_seen": "2026-11-27",
+"last_seen": "2026-11-29",
 "first_seen": "2026-11-27"
 },
 {
@@ -352,6 +334,24 @@
 "first_seen": "2026-11-26"
 },
 {
+"title": "Raw Materials Sourcing Manager II-III",
+"company": "Woodward",
+"town": "Fort Collins",
+"type": "Full time",
+"category": "Office & Admin",
+"pay": "$88k–$130k/yr",
+"pay_sort": 130000.0,
+"posted": "2026-11-25",
+"description": "Woodward is committed to creating a great workplace for all team members. Our company and its members are committed to acting with integrity, being respectful and accountable to one another, and staying humble and driven, while maintaining the highest professional and ethical standards. We are steadfastly committed to attracting the best talent across our communities, creating a rewarding workplace. Together we are fulfilling our purpose to design and deliver energy control solutions our partners count on to power a clean future. Woodward supports our members’ wellbeing and regularly…",
+"apply_url": "https://woodward.wd5.myworkdayjobs.com/woodward/job/Fort-Collins---Drake-Campus/Raw-Materials-Sourcing-Manager-II-III_JR114517?utm_source=scoutandtell&utm_medium=jobboard",
+"id": "c604765cf77c",
+"via": "Woodward",
+"direct": true,
+"source": "Employer sites",
+"last_seen": "2026-11-29",
+"first_seen": "2026-11-29"
+},
+{
 "title": "Outpatient Physical Therapist",
 "company": "Banner Health",
 "town": "Loveland",
@@ -366,7 +366,7 @@
 "via": "Banner Health",
 "direct": true,
 "source": "Employer sites",
-"last_seen": "2026-11-27",
+"last_seen": "2026-11-29",
 "first_seen": "2026-11-25"
 },
 {
@@ -600,7 +600,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://fcgov.csod.com/ux/ats/careersite/12/home/requisition/8121?c=fcgov&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-11-28",
+"last_seen": "2026-11-29",
 "first_seen": "2026-11-25"
 },
 {
@@ -672,7 +672,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://fcgov.csod.com/ux/ats/careersite/12/home/requisition/8705?c=fcgov&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-11-28",
+"last_seen": "2026-11-29",
 "first_seen": "2026-11-25"
 },
 {
@@ -816,7 +816,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://jobs.smartrecruiters.com/SaludFamilyHealthCenters/744000163342679?utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-11-28",
+"last_seen": "2026-11-29",
 "first_seen": "2026-11-24"
 },
 {
@@ -834,7 +834,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://fcgov.csod.com/ux/ats/careersite/12/home/requisition/8709?c=fcgov&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-11-28",
+"last_seen": "2026-11-29",
 "first_seen": "2026-11-25"
 },
 {
@@ -888,42 +888,6 @@
 "via": "Nexxt",
 "direct": true,
 "source": "Google Jobs",
-"last_seen": "2026-11-26",
-"first_seen": "2026-11-26"
-},
-{
-"title": "Banner Staffing Services Inpatient Physical Therapist",
-"company": "Banner Health",
-"town": "Greeley",
-"type": "Part time",
-"category": "Healthcare",
-"pay": "$39.78–$66.30/hr",
-"pay_sort": 137904.0,
-"posted": "2026-11-24",
-"description": "Primary City/State: Greeley, Colorado Department Name: Banner Staffing Services-WR Work Shift: Day Job Category: Clinical Care A rewarding career that fits your life. Banner Staffing Services offers a world of opportunities to make an impact on one of the country’s leading health systems. If you’re looking to leverage your abilities – you belong at Banner Staffing Services. Our team is currently looking for a Physical Therapist to be a part of our large multidisciplinary team. This position will support our three Facilities in Greeley, Loveland, and Fort Collins and is perfect for a therapist…",
-"apply_url": "https://bannerhealth.wd108.myworkdayjobs.com/Careers/job/Banner-Staffing-Svcs-Greeley-7251-W-4th-St/Banner-Staffing-Services-Physical-Therapist_R4460838?utm_source=scoutandtell&utm_medium=jobboard",
-"id": "e1c6481779bd",
-"via": "Banner Health",
-"direct": true,
-"source": "Employer sites",
-"last_seen": "2026-11-26",
-"first_seen": "2026-11-26"
-},
-{
-"title": "Banner Staffing Services Inpatient Occupational Therapist",
-"company": "Banner Health",
-"town": "Greeley",
-"type": "Part time",
-"category": "Healthcare",
-"pay": "$37.88–$63.14/hr",
-"pay_sort": 131331.2,
-"posted": "2026-11-24",
-"description": "Primary City/State: Greeley, Colorado Department Name: Banner Staffing Services-WR Work Shift: Day Job Category: Clinical Care A rewarding career that fits your life. Banner Staffing Services offers a world of opportunities to make an impact on one of the country’s leading health systems. If you’re looking to leverage your abilities – you belong at Banner Staffing Services. This position provides Occupational Therapist coverage for inpatient acute therapy at Banner North Colorado Medical Center with the potential to float to Banner Fort Collins Medical Center and our Loveland Campus as…",
-"apply_url": "https://bannerhealth.wd108.myworkdayjobs.com/Careers/job/Banner-Staffing-Svcs-Greeley-7251-W-4th-St/Banner-Staffing-Services-Occupational-Therapist_R4460576?utm_source=scoutandtell&utm_medium=jobboard",
-"id": "c6c5f85ad778",
-"via": "Banner Health",
-"direct": true,
-"source": "Employer sites",
 "last_seen": "2026-11-26",
 "first_seen": "2026-11-26"
 },
@@ -1014,7 +978,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://fcgov.csod.com/ux/ats/careersite/12/home/requisition/8703?c=fcgov&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-11-28",
+"last_seen": "2026-11-29",
 "first_seen": "2026-11-24"
 },
 {
@@ -1050,7 +1014,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://www.applitrack.com/greeley/onlineapp/default.aspx?AppliTrackJobId=16186&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-11-28",
+"last_seen": "2026-11-29",
 "first_seen": "2026-11-24"
 },
 {
@@ -1068,7 +1032,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://www.applitrack.com/greeley/onlineapp/default.aspx?AppliTrackJobId=16185&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-11-28",
+"last_seen": "2026-11-29",
 "first_seen": "2026-11-24"
 },
 {
@@ -1086,7 +1050,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://fcgov.csod.com/ux/ats/careersite/12/home/requisition/8707?c=fcgov&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-11-28",
+"last_seen": "2026-11-29",
 "first_seen": "2026-11-24"
 },
 {
@@ -1500,7 +1464,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://psdschools.schoolspring.com/?jobid=6000222&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-11-28",
+"last_seen": "2026-11-29",
 "first_seen": "2026-11-23"
 },
 {
@@ -1608,7 +1572,7 @@
 "via": "Woodward",
 "direct": true,
 "source": "Employer sites",
-"last_seen": "2026-11-28",
+"last_seen": "2026-11-29",
 "first_seen": "2026-11-24"
 },
 {
@@ -1662,7 +1626,7 @@
 "via": "Woodward",
 "direct": true,
 "source": "Employer sites",
-"last_seen": "2026-11-28",
+"last_seen": "2026-11-29",
 "first_seen": "2026-11-24"
 },
 {
@@ -1682,6 +1646,24 @@
 "source": "Google Jobs",
 "last_seen": "2026-11-26",
 "first_seen": "2026-11-26"
+},
+{
+"title": "Banner Staffing Services Pediatric Outpatient Occupational Therapist",
+"company": "Banner Health",
+"town": "Greeley",
+"type": "Part time",
+"category": "Healthcare",
+"pay": "",
+"pay_sort": 0,
+"posted": "2026-11-23",
+"description": "Primary City/State: Greeley, Colorado Department Name: Banner Staffing Services-WR Work Shift: Day Job Category: Clinical Care A rewarding career that fits your life. Banner Staffing Services offers a world of opportunities to make an impact on one of the country’s leading health systems. If you’re looking to leverage your abilities – you belong at Banner Staffing Services. This position provides Occupational Therapist coverage for outpatient pediatric therapy at Banner North Colorado Medical Center . Emphasis on pediatric clientele, supporting vacations, leaves, and high census days as…",
+"apply_url": "https://bannerhealth.wd108.myworkdayjobs.com/Careers/job/Banner-Staffing-Svcs-Greeley-7251-W-4th-St/Banner-Staffing-Services-Pediatric-Outpatient-Occupational-Therapist_R4461720?utm_source=scoutandtell&utm_medium=jobboard",
+"id": "7817d26da94a",
+"via": "Banner Health",
+"direct": true,
+"source": "Employer sites",
+"last_seen": "2026-11-29",
+"first_seen": "2026-11-29"
 },
 {
 "id": "07fcdcc83606",
@@ -1720,6 +1702,24 @@
 "first_seen": "2026-11-26"
 },
 {
+"title": "Asset Services Project Manager 2",
+"company": "Woodward",
+"town": "Fort Collins",
+"type": "Full time",
+"category": "Office & Admin",
+"pay": "$80k–$108k/yr",
+"pay_sort": 108000.0,
+"posted": "2026-11-23",
+"description": "Woodward is committed to creating a great workplace for all team members. Our company and its members are committed to acting with integrity, being respectful and accountable to one another, and staying humble and driven, while maintaining the highest professional and ethical standards. We are steadfastly committed to attracting the best talent across our communities, creating a rewarding workplace. Together we are fulfilling our purpose to design and deliver energy control solutions our partners count on to power a clean future. Woodward supports our members’ wellbeing and regularly…",
+"apply_url": "https://woodward.wd5.myworkdayjobs.com/woodward/job/Fort-Collins---Lincoln-Campus/Asset-Services-Project-Manager-2_JR112860?utm_source=scoutandtell&utm_medium=jobboard",
+"id": "9f076e8517f7",
+"via": "Woodward",
+"direct": true,
+"source": "Employer sites",
+"last_seen": "2026-11-29",
+"first_seen": "2026-11-29"
+},
+{
 "id": "20bead6a9cd8",
 "title": "Applicant Pool-Nurse Intern (Spring 2027)",
 "company": "Poudre School District",
@@ -1734,7 +1734,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://psdschools.schoolspring.com/?jobid=5911338&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-11-28",
+"last_seen": "2026-11-29",
 "first_seen": "2026-11-24"
 },
 {
@@ -1752,7 +1752,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://psdschools.schoolspring.com/?jobid=5982972&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-11-28",
+"last_seen": "2026-11-29",
 "first_seen": "2026-11-24"
 },
 {
@@ -1806,7 +1806,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://psdschools.schoolspring.com/?jobid=5996229&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-11-28",
+"last_seen": "2026-11-29",
 "first_seen": "2026-11-23"
 },
 {
@@ -1824,7 +1824,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://psdschools.schoolspring.com/?jobid=6001482&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-11-28",
+"last_seen": "2026-11-29",
 "first_seen": "2026-11-24"
 },
 {
@@ -1842,7 +1842,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://psdschools.schoolspring.com/?jobid=6001470&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-11-28",
+"last_seen": "2026-11-29",
 "first_seen": "2026-11-24"
 },
 {
@@ -2418,7 +2418,7 @@
 "via": "Woodward",
 "direct": true,
 "source": "Employer sites",
-"last_seen": "2026-11-28",
+"last_seen": "2026-11-29",
 "first_seen": "2026-11-28"
 },
 {
@@ -3124,24 +3124,6 @@
 "first_seen": "2026-11-23"
 },
 {
-"title": "Sales Manager - OEM Gas Turbines",
-"company": "Woodward",
-"town": "Fort Collins",
-"type": "",
-"category": "Office & Admin",
-"pay": "",
-"pay_sort": 0,
-"posted": "2026-11-20",
-"description": "",
-"apply_url": "https://woodward.wd5.myworkdayjobs.com/woodward/job/Fort-Collins---Lincoln-Campus/Sales-Manager---OEM-Gas-Turbines_JR114255?utm_source=scoutandtell&utm_medium=jobboard",
-"id": "ae9c7a54c7a4",
-"via": "Woodward",
-"direct": true,
-"source": "Employer sites",
-"last_seen": "2026-11-26",
-"first_seen": "2026-11-20"
-},
-{
 "id": "d1bf4100bc3e",
 "title": "Retail Sales Cashier",
 "company": "TJX Companies",
@@ -3229,24 +3211,6 @@
 "direct": true,
 "source": "Employer sites",
 "last_seen": "2026-11-28",
-"first_seen": "2026-11-20"
-},
-{
-"title": "Proposal Manager - OEM Gas Turbine",
-"company": "Woodward",
-"town": "Fort Collins",
-"type": "",
-"category": "Office & Admin",
-"pay": "",
-"pay_sort": 0,
-"posted": "2026-11-20",
-"description": "",
-"apply_url": "https://woodward.wd5.myworkdayjobs.com/woodward/job/Fort-Collins---Lincoln-Campus-HQ/Proposal-Manager---OEM-Gas-Turbine_JR114256-1?utm_source=scoutandtell&utm_medium=jobboard",
-"id": "1e897d12ac24",
-"via": "Woodward",
-"direct": true,
-"source": "Employer sites",
-"last_seen": "2026-11-26",
 "first_seen": "2026-11-20"
 },
 {
@@ -3682,6 +3646,24 @@
 "first_seen": "2026-11-20"
 },
 {
+"title": "Engineering Manager - Configuration Management",
+"company": "Woodward",
+"town": "Fort Collins",
+"type": "Full time",
+"category": "Office & Admin",
+"pay": "",
+"pay_sort": 0,
+"posted": "2026-11-20",
+"description": "Woodward is committed to creating a great workplace for all team members. Our company and its members are committed to acting with integrity, being respectful and accountable to one another, and staying humble and driven, while maintaining the highest professional and ethical standards. We are steadfastly committed to attracting the best talent across our communities creating a rewarding workplace. Together we are fulfilling our purpose to design and deliver energy control solutions our partners count on to power a clean future. Woodward supports our members’ wellbeing and regularly…",
+"apply_url": "https://woodward.wd5.myworkdayjobs.com/woodward/job/Niles-IL-US/Engineering-Manager---Configuration-Management_JR113635?utm_source=scoutandtell&utm_medium=jobboard",
+"id": "7186311bb2b4",
+"via": "Woodward",
+"direct": true,
+"source": "Employer sites",
+"last_seen": "2026-11-29",
+"first_seen": "2026-11-29"
+},
+{
 "id": "df324e6b6d39",
 "title": "Email & CRM Manager",
 "company": "University of Northern Colorado",
@@ -3696,7 +3678,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://unco.csod.com/ux/ats/careersite/1/home/requisition/1123?c=unco&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-11-28",
+"last_seen": "2026-11-29",
 "first_seen": "2026-11-20"
 },
 {
@@ -3732,7 +3714,7 @@
 "via": "Aims Community College",
 "direct": true,
 "source": "Employer sites",
-"last_seen": "2026-11-28",
+"last_seen": "2026-11-29",
 "first_seen": "2026-11-26"
 },
 {
@@ -3822,7 +3804,7 @@
 "via": "Woodward",
 "direct": true,
 "source": "Employer sites",
-"last_seen": "2026-11-28",
+"last_seen": "2026-11-29",
 "first_seen": "2026-11-20"
 },
 {
@@ -3912,7 +3894,7 @@
 "via": "Woodward",
 "direct": true,
 "source": "Employer sites",
-"last_seen": "2026-11-28",
+"last_seen": "2026-11-29",
 "first_seen": "2026-11-28"
 },
 {
@@ -3966,7 +3948,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://psdschools.schoolspring.com/?jobid=6000563&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-11-28",
+"last_seen": "2026-11-29",
 "first_seen": "2026-11-21"
 },
 {
@@ -3984,7 +3966,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://psdschools.schoolspring.com/?jobid=6000561&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-11-28",
+"last_seen": "2026-11-29",
 "first_seen": "2026-11-21"
 },
 {
@@ -4002,7 +3984,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://psdschools.schoolspring.com/?jobid=6000565&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-11-28",
+"last_seen": "2026-11-29",
 "first_seen": "2026-11-21"
 },
 {
@@ -4020,7 +4002,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://psdschools.schoolspring.com/?jobid=5960861&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-11-28",
+"last_seen": "2026-11-29",
 "first_seen": "2026-11-21"
 },
 {
@@ -4110,7 +4092,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://www.applitrack.com/greeley/onlineapp/default.aspx?AppliTrackJobId=16184&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-11-28",
+"last_seen": "2026-11-29",
 "first_seen": "2026-11-21"
 },
 {
@@ -4380,7 +4362,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://psdschools.schoolspring.com/?jobid=5998924&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-11-28",
+"last_seen": "2026-11-29",
 "first_seen": "2026-11-20"
 },
 {
@@ -4402,6 +4384,24 @@
 "first_seen": "2026-11-20"
 },
 {
+"title": "Program Finance Leader (Director)",
+"company": "Woodward",
+"town": "Fort Collins",
+"type": "Full time",
+"category": "Office & Admin",
+"pay": "",
+"pay_sort": 0,
+"posted": "2026-11-19",
+"description": "Woodward is committed to creating a great workplace for all team members. Our company and its members are committed to acting with integrity, being respectful and accountable to one another, and staying humble and driven, while maintaining the highest professional and ethical standards. We are steadfastly committed to attracting the best talent across our communities creating a rewarding workplace. Together we are fulfilling our purpose to design and deliver energy control solutions our partners count on to power a clean future. Woodward supports our members’ wellbeing and regularly…",
+"apply_url": "https://woodward.wd5.myworkdayjobs.com/woodward/job/Rockford---Rock-Cut-Campus-RCC/Program-Finance-Leader--Director-_JR114520?utm_source=scoutandtell&utm_medium=jobboard",
+"id": "e25e35e79b6f",
+"via": "Woodward",
+"direct": true,
+"source": "Employer sites",
+"last_seen": "2026-11-29",
+"first_seen": "2026-11-29"
+},
+{
 "title": "Program Coordinator II, Academic Support & Tutoring Services",
 "company": "Aims Community College",
 "town": "Greeley",
@@ -4416,7 +4416,7 @@
 "via": "Aims Community College",
 "direct": true,
 "source": "Employer sites",
-"last_seen": "2026-11-28",
+"last_seen": "2026-11-29",
 "first_seen": "2026-11-26"
 },
 {
@@ -4434,7 +4434,7 @@
 "via": "Aims Community College",
 "direct": true,
 "source": "Employer sites",
-"last_seen": "2026-11-28",
+"last_seen": "2026-11-29",
 "first_seen": "2026-11-26"
 },
 {
@@ -4510,6 +4510,24 @@
 "first_seen": "2026-11-23"
 },
 {
+"title": "Patient Financial Services Representative Greeley",
+"company": "Banner Health",
+"town": "Greeley",
+"type": "Full time",
+"category": "Healthcare",
+"pay": "$18.38–$27.56/hr",
+"pay_sort": 57324.799999999996,
+"posted": "2026-11-19",
+"description": "Primary City/State: Greeley, Colorado Department Name: Weld County Neuro Surgery-Hosp Work Shift: Day Job Category: Revenue Cycle The future is full of possibilities. At Banner Health, we’re excited about what the future holds for health care. That’s why we’re changing the industry to make the experience the best it can be. If you’re ready to change lives, we want to hear from you. At our Banner Health Clinic in Greeley, we treat many brain, spine and nerve conditions, from simple to complex. We offer a range of treatment options including conservative modalities and minimally invasive…",
+"apply_url": "https://bannerhealth.wd108.myworkdayjobs.com/Careers/job/Banner-Health-Corp-Greeley-1801-16th-St/Patient-Financial-Services-Representative-Greeley_R4460668?utm_source=scoutandtell&utm_medium=jobboard",
+"id": "7653e2b80e18",
+"via": "Banner Health",
+"direct": true,
+"source": "Employer sites",
+"last_seen": "2026-11-29",
+"first_seen": "2026-11-29"
+},
+{
 "id": "9a4c56c27626",
 "title": "Patient Billing & Support Specialist",
 "company": "PFC",
@@ -4562,6 +4580,24 @@
 "source": "Google Jobs",
 "last_seen": "2026-11-26",
 "first_seen": "2026-11-23"
+},
+{
+"title": "Medical Assistant MA Greeley Neurosurgery Interventional Radiology",
+"company": "Banner Health",
+"town": "Greeley",
+"type": "Full time",
+"category": "Healthcare",
+"pay": "$21.43–$32.15/hr",
+"pay_sort": 66872.0,
+"posted": "2026-11-19",
+"description": "Primary City/State: Greeley, Colorado Department Name: Weld County Neuro Surgery-Hosp Work Shift: Day Job Category: Clinical Care The future is full of possibilities. At Banner Health, we’re excited about what the future holds for health care. That’s why we’re changing the industry to make the experience the best it can be. If you’re ready to change lives, we want to hear from you. At our Banner Health Clinic in Greeley, we treat many brain, spine and nerve conditions, from simple to complex. We offer a range of treatment options including conservative modalities and minimally invasive…",
+"apply_url": "https://bannerhealth.wd108.myworkdayjobs.com/Careers/job/Banner-Health-Corp-Greeley-1801-16th-St/Medical-Assistant-MA-Greeley-Neurosurgery-Interventional-Radiology_R4460666?utm_source=scoutandtell&utm_medium=jobboard",
+"id": "da81abefd408",
+"via": "Banner Health",
+"direct": true,
+"source": "Employer sites",
+"last_seen": "2026-11-29",
+"first_seen": "2026-11-29"
 },
 {
 "title": "Manager, Financial Aid Reporting & Analysis",
@@ -4938,7 +4974,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://psdschools.schoolspring.com/?jobid=5981374&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-11-28",
+"last_seen": "2026-11-29",
 "first_seen": "2026-11-20"
 },
 {
@@ -4956,7 +4992,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://psdschools.schoolspring.com/?jobid=5981366&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-11-28",
+"last_seen": "2026-11-29",
 "first_seen": "2026-11-20"
 },
 {
@@ -5208,7 +5244,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://psdschools.schoolspring.com/?jobid=5998561&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-11-28",
+"last_seen": "2026-11-29",
 "first_seen": "2026-11-20"
 },
 {
@@ -5226,7 +5262,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://psdschools.schoolspring.com/?jobid=5999070&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-11-28",
+"last_seen": "2026-11-29",
 "first_seen": "2026-11-20"
 },
 {
@@ -5244,7 +5280,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://psdschools.schoolspring.com/?jobid=5998820&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-11-28",
+"last_seen": "2026-11-29",
 "first_seen": "2026-11-20"
 },
 {
@@ -5262,7 +5298,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://psdschools.schoolspring.com/?jobid=5998804&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-11-28",
+"last_seen": "2026-11-29",
 "first_seen": "2026-11-20"
 },
 {
@@ -5280,7 +5316,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://psdschools.schoolspring.com/?jobid=5998719&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-11-28",
+"last_seen": "2026-11-29",
 "first_seen": "2026-11-20"
 },
 {
@@ -5406,7 +5442,7 @@
 "via": "Aims Community College",
 "direct": true,
 "source": "Employer sites",
-"last_seen": "2026-11-28",
+"last_seen": "2026-11-29",
 "first_seen": "2026-11-26"
 },
 {
@@ -5478,7 +5514,7 @@
 "via": "Woodward",
 "direct": true,
 "source": "Employer sites",
-"last_seen": "2026-11-28",
+"last_seen": "2026-11-29",
 "first_seen": "2026-11-20"
 },
 {
@@ -5802,7 +5838,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://fcgov.csod.com/ux/ats/careersite/12/home/requisition/8690?c=fcgov&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-11-28",
+"last_seen": "2026-11-29",
 "first_seen": "2026-11-20"
 },
 {
@@ -6144,7 +6180,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=efc2917c-9851-47b5-9929-8d0a710b4ca2&ccId=19000101_000001&lang=en_US&jobId=588600&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-11-28",
+"last_seen": "2026-11-29",
 "first_seen": "2026-11-20"
 },
 {
@@ -6180,7 +6216,7 @@
 "via": "Banner Health",
 "direct": true,
 "source": "Employer sites",
-"last_seen": "2026-11-27",
+"last_seen": "2026-11-29",
 "first_seen": "2026-11-23"
 },
 {
@@ -6216,7 +6252,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://psdschools.schoolspring.com/?jobid=5997645&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-11-28",
+"last_seen": "2026-11-29",
 "first_seen": "2026-11-20"
 },
 {
@@ -6360,7 +6396,7 @@
 "via": "Aims Community College",
 "direct": true,
 "source": "Employer sites",
-"last_seen": "2026-11-28",
+"last_seen": "2026-11-29",
 "first_seen": "2026-11-26"
 },
 {
@@ -6414,7 +6450,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://psdschools.schoolspring.com/?jobid=5997496&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-11-28",
+"last_seen": "2026-11-29",
 "first_seen": "2026-11-20"
 },
 {
@@ -6432,7 +6468,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://psdschools.schoolspring.com/?jobid=5997586&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-11-28",
+"last_seen": "2026-11-29",
 "first_seen": "2026-11-20"
 },
 {
@@ -6522,7 +6558,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://www.applitrack.com/greeley/onlineapp/default.aspx?AppliTrackJobId=16179&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-11-28",
+"last_seen": "2026-11-29",
 "first_seen": "2026-11-20"
 },
 {
@@ -6612,7 +6648,7 @@
 "via": "Woodward",
 "direct": true,
 "source": "Employer sites",
-"last_seen": "2026-11-28",
+"last_seen": "2026-11-29",
 "first_seen": "2026-11-20"
 },
 {
@@ -6704,6 +6740,24 @@
 "source": "Google Jobs",
 "last_seen": "2026-11-23",
 "first_seen": "2026-11-23"
+},
+{
+"title": "SAP MM Source‑to‑Pay IT Analyst",
+"company": "Woodward",
+"town": "Fort Collins",
+"type": "Full time",
+"category": "Tech & Engineering",
+"pay": "",
+"pay_sort": 0,
+"posted": "2026-11-17",
+"description": "Woodward is committed to creating a great workplace for all team members. Our company and its members are committed to acting with integrity, being respectful and accountable to one another, and staying humble and driven, while maintaining the highest professional and ethical standards. We are steadfastly committed to attracting the best talent across our communities creating a rewarding workplace. Together we are fulfilling our purpose to design and deliver energy control solutions our partners count on to power a clean future. Woodward supports our members’ wellbeing and regularly…",
+"apply_url": "https://woodward.wd5.myworkdayjobs.com/woodward/job/Niles-IL-US/SAP-MM-Source-to-Pay-IT-Analyst_JR113923?utm_source=scoutandtell&utm_medium=jobboard",
+"id": "eb89614dc4c8",
+"via": "Woodward",
+"direct": true,
+"source": "Employer sites",
+"last_seen": "2026-11-29",
+"first_seen": "2026-11-29"
 },
 {
 "id": "19b3a3072fe9",
@@ -7278,7 +7332,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://www.applitrack.com/greeley/onlineapp/default.aspx?AppliTrackJobId=16181&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-11-28",
+"last_seen": "2026-11-29",
 "first_seen": "2026-11-20"
 },
 {
@@ -7314,7 +7368,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=efc2917c-9851-47b5-9929-8d0a710b4ca2&ccId=19000101_000001&lang=en_US&jobId=594351&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-11-28",
+"last_seen": "2026-11-29",
 "first_seen": "2026-11-20"
 },
 {
@@ -7386,7 +7440,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://www.applitrack.com/greeley/onlineapp/default.aspx?AppliTrackJobId=16180&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-11-28",
+"last_seen": "2026-11-29",
 "first_seen": "2026-11-20"
 },
 {
@@ -7404,7 +7458,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://psdschools.schoolspring.com/?jobid=5996206&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-11-28",
+"last_seen": "2026-11-29",
 "first_seen": "2026-11-20"
 },
 {
@@ -7422,7 +7476,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://psdschools.schoolspring.com/?jobid=5996238&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-11-28",
+"last_seen": "2026-11-29",
 "first_seen": "2026-11-20"
 },
 {
@@ -7440,7 +7494,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://unco.csod.com/ux/ats/careersite/1/home/requisition/1121?c=unco&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-11-28",
+"last_seen": "2026-11-29",
 "first_seen": "2026-11-20"
 },
 {
@@ -7764,7 +7818,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://fcgov.csod.com/ux/ats/careersite/12/home/requisition/8702?c=fcgov&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-11-28",
+"last_seen": "2026-11-29",
 "first_seen": "2026-11-20"
 },
 {
@@ -8016,7 +8070,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://fcgov.csod.com/ux/ats/careersite/12/home/requisition/8700?c=fcgov&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-11-28",
+"last_seen": "2026-11-29",
 "first_seen": "2026-11-20"
 },
 {
@@ -8088,7 +8142,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://psdschools.schoolspring.com/?jobid=5979848&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-11-28",
+"last_seen": "2026-11-29",
 "first_seen": "2026-11-20"
 },
 {
@@ -8142,26 +8196,8 @@
 "via": "Woodward",
 "direct": true,
 "source": "Employer sites",
-"last_seen": "2026-11-28",
+"last_seen": "2026-11-29",
 "first_seen": "2026-11-20"
-},
-{
-"title": "Building Automation Services Technician (ESII)",
-"company": "Colorado State University",
-"town": "Fort Collins",
-"type": "Full time",
-"category": "Trades & Construction",
-"pay": "$63k–$78k/yr",
-"pay_sort": 78330.0,
-"posted": "2026-11-16",
-"description": "Job Description Position Location and Supervision The position is located Fort Collins, CO, working in the Facilities Management Department. This position does not have formal supervisory authority. This full-time, non/exempt position will be supervised by Mike Snead. Unit Statement Trades Maintenance Services exist to support Facilities Management, Administration Services Division, and Colorado State University strategic plans. To provide, within the limit of its allocated resources, quality trades maintenance services, which includes all structural, mechanical, and electrical systems, and…",
-"apply_url": "https://csusystem.wd12.myworkdayjobs.com/fortcollins_careers/job/Fort-Collins-CO/Building-Automation-Services-Technician--ESII-_R2026108378?utm_source=scoutandtell&utm_medium=jobboard",
-"id": "9401b978a43c",
-"via": "Colorado State University",
-"direct": true,
-"source": "Employer sites",
-"last_seen": "2026-11-26",
-"first_seen": "2026-11-25"
 },
 {
 "id": "f9ea1cceed6f",
@@ -8502,7 +8538,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://www.applitrack.com/greeley/onlineapp/default.aspx?AppliTrackJobId=16174&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-11-28",
+"last_seen": "2026-11-29",
 "first_seen": "2026-11-20"
 },
 {
@@ -8754,7 +8790,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://fcgov.csod.com/ux/ats/careersite/12/home/requisition/8697?c=fcgov&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-11-28",
+"last_seen": "2026-11-29",
 "first_seen": "2026-11-20"
 },
 {
@@ -8808,7 +8844,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://fcgov.csod.com/ux/ats/careersite/12/home/requisition/8698?c=fcgov&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-11-28",
+"last_seen": "2026-11-29",
 "first_seen": "2026-11-20"
 },
 {
@@ -8880,7 +8916,7 @@
 "via": "Aims Community College",
 "direct": true,
 "source": "Employer sites",
-"last_seen": "2026-11-28",
+"last_seen": "2026-11-29",
 "first_seen": "2026-11-26"
 },
 {
@@ -9096,7 +9132,7 @@
 "via": "Woodward",
 "direct": true,
 "source": "Employer sites",
-"last_seen": "2026-11-28",
+"last_seen": "2026-11-29",
 "first_seen": "2026-11-20"
 },
 {
@@ -9150,7 +9186,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=a70b4e51-0f48-41f7-bde6-f9a90b335781&ccId=19000101_000001&lang=en_US&jobId=970938&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-11-28",
+"last_seen": "2026-11-29",
 "first_seen": "2026-11-20"
 },
 {
@@ -9186,7 +9222,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://www.applitrack.com/greeley/onlineapp/default.aspx?AppliTrackJobId=16167&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-11-27",
+"last_seen": "2026-11-29",
 "first_seen": "2026-11-20"
 },
 {
@@ -9204,7 +9240,7 @@
 "via": "Woodward",
 "direct": true,
 "source": "Employer sites",
-"last_seen": "2026-11-28",
+"last_seen": "2026-11-29",
 "first_seen": "2026-11-20"
 },
 {
@@ -9222,7 +9258,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://psdschools.schoolspring.com/?jobid=5991326&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-11-28",
+"last_seen": "2026-11-29",
 "first_seen": "2026-11-20"
 },
 {
@@ -9240,7 +9276,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://psdschools.schoolspring.com/?jobid=5972478&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-11-28",
+"last_seen": "2026-11-29",
 "first_seen": "2026-11-20"
 },
 {
@@ -9258,7 +9294,7 @@
 "via": "Banner Health",
 "direct": true,
 "source": "Employer sites",
-"last_seen": "2026-11-27",
+"last_seen": "2026-11-29",
 "first_seen": "2026-11-20"
 },
 {
@@ -9276,7 +9312,7 @@
 "via": "Aims Community College",
 "direct": true,
 "source": "Employer sites",
-"last_seen": "2026-11-28",
+"last_seen": "2026-11-29",
 "first_seen": "2026-11-26"
 },
 {
@@ -9294,7 +9330,7 @@
 "via": "Aims Community College",
 "direct": true,
 "source": "Employer sites",
-"last_seen": "2026-11-28",
+"last_seen": "2026-11-29",
 "first_seen": "2026-11-26"
 },
 {
@@ -9312,7 +9348,7 @@
 "via": "Aims Community College",
 "direct": true,
 "source": "Employer sites",
-"last_seen": "2026-11-28",
+"last_seen": "2026-11-29",
 "first_seen": "2026-11-26"
 },
 {
@@ -9330,7 +9366,7 @@
 "via": "Aims Community College",
 "direct": true,
 "source": "Employer sites",
-"last_seen": "2026-11-28",
+"last_seen": "2026-11-29",
 "first_seen": "2026-11-26"
 },
 {
@@ -9366,7 +9402,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://psdschools.schoolspring.com/?jobid=5989725&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-11-28",
+"last_seen": "2026-11-29",
 "first_seen": "2026-11-20"
 },
 {
@@ -9384,7 +9420,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=efc2917c-9851-47b5-9929-8d0a710b4ca2&ccId=19000101_000001&lang=en_US&jobId=599355&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-11-28",
+"last_seen": "2026-11-29",
 "first_seen": "2026-11-20"
 },
 {
@@ -9402,7 +9438,7 @@
 "via": "Aims Community College",
 "direct": true,
 "source": "Employer sites",
-"last_seen": "2026-11-28",
+"last_seen": "2026-11-29",
 "first_seen": "2026-11-26"
 },
 {
@@ -9420,7 +9456,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://psdschools.schoolspring.com/?jobid=5936573&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-11-28",
+"last_seen": "2026-11-29",
 "first_seen": "2026-11-20"
 },
 {
@@ -9438,25 +9474,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://psdschools.schoolspring.com/?jobid=5969688&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-11-28",
-"first_seen": "2026-11-20"
-},
-{
-"id": "3e74fa2c1982",
-"title": "2026-27 Paraprofessional Early Childhood Special Education-Johnson Elementary School",
-"company": "Poudre School District",
-"town": "Fort Collins",
-"type": "",
-"category": "Education & Childcare",
-"pay": "",
-"pay_sort": 0,
-"posted": "2026-11-11",
-"description": "",
-"via": "Poudre School District",
-"direct": true,
-"source": "Employer sites",
-"apply_url": "https://psdschools.schoolspring.com/?jobid=5989740&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-11-26",
+"last_seen": "2026-11-29",
 "first_seen": "2026-11-20"
 },
 {
@@ -9474,7 +9492,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://psdschools.schoolspring.com/?jobid=5989935&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-11-28",
+"last_seen": "2026-11-29",
 "first_seen": "2026-11-20"
 },
 {
@@ -9492,7 +9510,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://www.applitrack.com/greeley/onlineapp/default.aspx?AppliTrackJobId=16170&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-11-28",
+"last_seen": "2026-11-29",
 "first_seen": "2026-11-20"
 },
 {
@@ -9528,7 +9546,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://www.applitrack.com/greeley/onlineapp/default.aspx?AppliTrackJobId=16169&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-11-28",
+"last_seen": "2026-11-29",
 "first_seen": "2026-11-20"
 },
 {
@@ -9546,7 +9564,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://psdschools.schoolspring.com/?jobid=5826080&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-11-28",
+"last_seen": "2026-11-29",
 "first_seen": "2026-11-20"
 },
 {
@@ -9564,7 +9582,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://unco.csod.com/ux/ats/careersite/1/home/requisition/1116?c=unco&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-11-28",
+"last_seen": "2026-11-29",
 "first_seen": "2026-11-20"
 },
 {
@@ -9582,8 +9600,26 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://psdschools.schoolspring.com/?jobid=5903255&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-11-28",
+"last_seen": "2026-11-29",
 "first_seen": "2026-11-20"
+},
+{
+"id": "033a970f875c",
+"title": "Speech Language Facilitator, District'); document.write('",
+"company": "Greeley-Evans School District 6",
+"town": "Greeley",
+"type": "",
+"category": "Education & Childcare",
+"pay": "",
+"pay_sort": 0,
+"posted": "2026-11-09",
+"description": "",
+"via": "Greeley-Evans School District 6",
+"direct": true,
+"source": "Employer sites",
+"apply_url": "https://www.applitrack.com/greeley/onlineapp/default.aspx?AppliTrackJobId=16168&utm_source=scoutandtell&utm_medium=jobboard",
+"last_seen": "2026-11-29",
+"first_seen": "2026-11-29"
 },
 {
 "id": "85b64a718397",
@@ -9618,7 +9654,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://www.applitrack.com/greeley/onlineapp/default.aspx?AppliTrackJobId=16165&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-11-28",
+"last_seen": "2026-11-29",
 "first_seen": "2026-11-20"
 },
 {
@@ -9636,7 +9672,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://unco.csod.com/ux/ats/careersite/1/home/requisition/1112?c=unco&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-11-28",
+"last_seen": "2026-11-29",
 "first_seen": "2026-11-20"
 },
 {
@@ -9654,7 +9690,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://unco.csod.com/ux/ats/careersite/1/home/requisition/1119?c=unco&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-11-28",
+"last_seen": "2026-11-29",
 "first_seen": "2026-11-20"
 },
 {
@@ -9672,7 +9708,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://psdschools.schoolspring.com/?jobid=5928516&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-11-28",
+"last_seen": "2026-11-29",
 "first_seen": "2026-11-20"
 },
 {
@@ -9690,7 +9726,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=a70b4e51-0f48-41f7-bde6-f9a90b335781&ccId=19000101_000001&lang=en_US&jobId=970806&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-11-28",
+"last_seen": "2026-11-29",
 "first_seen": "2026-11-20"
 },
 {
@@ -9708,7 +9744,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=a70b4e51-0f48-41f7-bde6-f9a90b335781&ccId=19000101_000001&lang=en_US&jobId=970805&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-11-28",
+"last_seen": "2026-11-29",
 "first_seen": "2026-11-20"
 },
 {
@@ -9726,7 +9762,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=a70b4e51-0f48-41f7-bde6-f9a90b335781&ccId=19000101_000001&lang=en_US&jobId=970760&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-11-28",
+"last_seen": "2026-11-29",
 "first_seen": "2026-11-20"
 },
 {
@@ -9744,8 +9780,26 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://fcgov.csod.com/ux/ats/careersite/12/home/requisition/8686?c=fcgov&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-11-28",
+"last_seen": "2026-11-29",
 "first_seen": "2026-11-20"
+},
+{
+"title": "Banner Staffing Services Food Service Worker",
+"company": "Banner Health",
+"town": "Greeley",
+"type": "Part time",
+"category": "Restaurants & Bars",
+"pay": "$16.32–$24.48/hr",
+"pay_sort": 50918.4,
+"posted": "2026-11-06",
+"description": "Primary City/State: Greeley, Colorado Department Name: Banner Staffing Services-WR Work Shift: Day Job Category: Facilities, Environmental Services, and Culinary Good health care is key to a good life. At Banner Health, we understand that, and that’s why we work hard every day to make a difference in people’s lives. We’ve united under a common goal: Make health care easier, so life can be better. It’s a lofty goal, but it’s one we’re committed to seeing through. Do you like the idea of making a positive change in people’s lives – and your own? If so, this could be the perfect opportunity for…",
+"apply_url": "https://bannerhealth.wd108.myworkdayjobs.com/Careers/job/Banner-Staffing-Svcs-Greeley-7251-W-4th-St/Banner-Staffing-Services-Food-Service-Worker_R4460031?utm_source=scoutandtell&utm_medium=jobboard",
+"id": "a2b9de5c2d17",
+"via": "Banner Health",
+"direct": true,
+"source": "Employer sites",
+"last_seen": "2026-11-29",
+"first_seen": "2026-11-29"
 },
 {
 "id": "18deca1c2157",
@@ -9762,7 +9816,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://unco.csod.com/ux/ats/careersite/1/home/requisition/1117?c=unco&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-11-28",
+"last_seen": "2026-11-29",
 "first_seen": "2026-11-20"
 },
 {
@@ -9780,7 +9834,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://www.applitrack.com/greeley/onlineapp/default.aspx?AppliTrackJobId=16164&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-11-28",
+"last_seen": "2026-11-29",
 "first_seen": "2026-11-20"
 },
 {
@@ -9798,7 +9852,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://psdschools.schoolspring.com/?jobid=5497752&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-11-28",
+"last_seen": "2026-11-29",
 "first_seen": "2026-11-20"
 },
 {
@@ -9816,7 +9870,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://psdschools.schoolspring.com/?jobid=5986041&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-11-28",
+"last_seen": "2026-11-29",
 "first_seen": "2026-11-20"
 },
 {
@@ -9834,8 +9888,26 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://psdschools.schoolspring.com/?jobid=5954813&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-11-28",
+"last_seen": "2026-11-29",
 "first_seen": "2026-11-20"
+},
+{
+"id": "1390356daf27",
+"title": "Special Education Assistant (Intensive Autism), Greeley West High School'); document.write('",
+"company": "Greeley-Evans School District 6",
+"town": "Greeley",
+"type": "",
+"category": "Education & Childcare",
+"pay": "",
+"pay_sort": 0,
+"posted": "2026-11-05",
+"description": "",
+"via": "Greeley-Evans School District 6",
+"direct": true,
+"source": "Employer sites",
+"apply_url": "https://www.applitrack.com/greeley/onlineapp/default.aspx?AppliTrackJobId=16163&utm_source=scoutandtell&utm_medium=jobboard",
+"last_seen": "2026-11-29",
+"first_seen": "2026-11-29"
 },
 {
 "id": "c472648bc4f0",
@@ -9856,6 +9928,24 @@
 "first_seen": "2026-11-20"
 },
 {
+"title": "Registered Nurse RN MedSurg and WIS Float Pool",
+"company": "Banner Health",
+"town": "Fort Collins",
+"type": "Full time",
+"category": "Healthcare",
+"pay": "$33.77–$56.28/hr",
+"pay_sort": 117062.40000000001,
+"posted": "2026-11-05",
+"description": "Primary City/State: Greeley, Colorado Department Name: Med/Surg Float-Hosp Work Shift: Night Job Category: Nursing HIRING INCENTIVES AVAIALABLE- $20,000 for Night Shift. Relocation Assistance up to $5,000 also available. Better Than Ever for Nurses. At Banner Health, we are more committed than ever to investing in our nurses with better pay, benefits, opportunities, well-being, flexibility, better experiences - better nursing. Banner Health has earned Great Place To Work® Certification™ for the third consecutive year. We’re committed to a workplace culture where team members trust the people…",
+"apply_url": "https://bannerhealth.wd108.myworkdayjobs.com/Careers/job/Banner-North-Colorado-Medical-Center-1801-16th-St/Registered-Nurse-RN-Women-and-Infant-Float-Pool_R4453793?utm_source=scoutandtell&utm_medium=jobboard",
+"id": "430800ad8397",
+"via": "Banner Health",
+"direct": true,
+"source": "Employer sites",
+"last_seen": "2026-11-29",
+"first_seen": "2026-11-29"
+},
+{
 "id": "410fd6fcc075",
 "title": "Head Girls Volleyball Coach (Fall 2027), Greeley Central High School",
 "company": "Greeley-Evans School District 6",
@@ -9870,7 +9960,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://www.applitrack.com/greeley/onlineapp/default.aspx?AppliTrackJobId=16162&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-11-28",
+"last_seen": "2026-11-29",
 "first_seen": "2026-11-20"
 },
 {
@@ -9888,7 +9978,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://www.applitrack.com/greeley/onlineapp/default.aspx?AppliTrackJobId=16161&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-11-28",
+"last_seen": "2026-11-29",
 "first_seen": "2026-11-20"
 },
 {
@@ -9906,8 +9996,26 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://fcgov.csod.com/ux/ats/careersite/12/home/requisition/7980?c=fcgov&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-11-28",
+"last_seen": "2026-11-29",
 "first_seen": "2026-11-20"
+},
+{
+"title": "Banner Staffing Services Speech Pathologist",
+"company": "Banner Health",
+"town": "Greeley",
+"type": "Part time",
+"category": "Healthcare",
+"pay": "",
+"pay_sort": 0,
+"posted": "2026-11-05",
+"description": "Primary City/State: Greeley, Colorado Department Name: Banner Staffing Services-WR Work Shift: Day Job Category: Clinical Care A rewarding career that fits your life. Banner Staffing Services offers a world of opportunities to make an impact on one of the country’s leading health systems. If you’re looking to leverage your abilities – you belong at Banner Staffing Services. As a Speech Pathologist you will bring your experience and passion for health care to our Rehab team! You will have the opportunity to work primarily with the adult population in an acute care setting including assisting…",
+"apply_url": "https://bannerhealth.wd108.myworkdayjobs.com/Careers/job/Banner-Staffing-Svcs-Greeley-7251-W-4th-St/Banner-Staffing-Services-Speech-Pathologist_R4460036?utm_source=scoutandtell&utm_medium=jobboard",
+"id": "077903426b61",
+"via": "Banner Health",
+"direct": true,
+"source": "Employer sites",
+"last_seen": "2026-11-29",
+"first_seen": "2026-11-29"
 },
 {
 "id": "174b9155019b",
@@ -9924,7 +10032,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://psdschools.schoolspring.com/?jobid=5972416&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-11-28",
+"last_seen": "2026-11-29",
 "first_seen": "2026-11-20"
 },
 {
@@ -9942,7 +10050,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://psdschools.schoolspring.com/?jobid=5972415&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-11-28",
+"last_seen": "2026-11-29",
 "first_seen": "2026-11-20"
 },
 {
@@ -9960,7 +10068,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=efc2917c-9851-47b5-9929-8d0a710b4ca2&ccId=19000101_000001&lang=en_US&jobId=490069&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-11-28",
+"last_seen": "2026-11-29",
 "first_seen": "2026-11-20"
 },
 {
@@ -9978,7 +10086,7 @@
 "via": "Woodward",
 "direct": true,
 "source": "Employer sites",
-"last_seen": "2026-11-28",
+"last_seen": "2026-11-29",
 "first_seen": "2026-11-28"
 },
 {
@@ -10014,7 +10122,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=efc2917c-9851-47b5-9929-8d0a710b4ca2&ccId=19000101_000001&lang=en_US&jobId=596203&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-11-28",
+"last_seen": "2026-11-29",
 "first_seen": "2026-11-20"
 },
 {
@@ -10032,7 +10140,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://jobs.smartrecruiters.com/SaludFamilyHealthCenters/744000159660849?utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-11-28",
+"last_seen": "2026-11-29",
 "first_seen": "2026-11-20"
 },
 {
@@ -10050,7 +10158,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://psdschools.schoolspring.com/?jobid=5982903&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-11-28",
+"last_seen": "2026-11-29",
 "first_seen": "2026-11-20"
 },
 {
@@ -10068,7 +10176,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://psdschools.schoolspring.com/?jobid=5751706&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-11-28",
+"last_seen": "2026-11-29",
 "first_seen": "2026-11-20"
 },
 {
@@ -10086,8 +10194,44 @@
 "via": "Banner Health",
 "direct": true,
 "source": "Employer sites",
-"last_seen": "2026-11-27",
+"last_seen": "2026-11-29",
 "first_seen": "2026-11-23"
+},
+{
+"title": "Industrial Controller, Director (f/m)",
+"company": "Woodward",
+"town": "Fort Collins",
+"type": "Full time",
+"category": "Office & Admin",
+"pay": "",
+"pay_sort": 0,
+"posted": "2026-11-03",
+"description": "About The Role We are seeking an experienced Industrial Controller to serve as the accounting leader for Woodward’s Industrial segment. In this highly visible leadership role, you will have full ownership of the segment’s financial statements, closing processes, accounting controls, and compliance, while acting as a strategic finance partner to the Segment President and leadership team. You will lead a global accounting organization, combining strong technical accounting expertise with business insight to drive financial performance, strengthen controls, and continuously improve processes and…",
+"apply_url": "https://woodward.wd5.myworkdayjobs.com/woodward/job/Niepolomice-PL/Industrial-Controller--Director--f-m-_JR114165?utm_source=scoutandtell&utm_medium=jobboard",
+"id": "43baa9fef0ed",
+"via": "Woodward",
+"direct": true,
+"source": "Employer sites",
+"last_seen": "2026-11-29",
+"first_seen": "2026-11-29"
+},
+{
+"title": "Director, Global Finance Shared Services (f/m)",
+"company": "Woodward",
+"town": "Fort Collins",
+"type": "Full time",
+"category": "Healthcare",
+"pay": "",
+"pay_sort": 0,
+"posted": "2026-11-03",
+"description": "About The Role We are seeking an experienced Global Finance Shared Services Director to lead, modernize, and scale our global finance shared services operations. In this highly visible leadership role, you will drive the strategic consolidation of regional and decentralized finance activities into a single global shared services hub, creating a standardized, scalable, and high-performing operating model. You will lead core transactional finance operations including Accounts Payable, Accounts Receivable, Billing, Credit, Cash Application, and selected transactional accounting activities…",
+"apply_url": "https://woodward.wd5.myworkdayjobs.com/woodward/job/Niepolomice-PL/Senior-Director--Global-Finance-Shared-Services--f-m-_JR114166?utm_source=scoutandtell&utm_medium=jobboard",
+"id": "23ad3db3036b",
+"via": "Woodward",
+"direct": true,
+"source": "Employer sites",
+"last_seen": "2026-11-29",
+"first_seen": "2026-11-29"
 },
 {
 "title": "Data Governance Lead",
@@ -10104,7 +10248,7 @@
 "via": "Woodward",
 "direct": true,
 "source": "Employer sites",
-"last_seen": "2026-11-28",
+"last_seen": "2026-11-29",
 "first_seen": "2026-11-20"
 },
 {
@@ -10122,7 +10266,7 @@
 "via": "Woodward",
 "direct": true,
 "source": "Employer sites",
-"last_seen": "2026-11-28",
+"last_seen": "2026-11-29",
 "first_seen": "2026-11-20"
 },
 {
@@ -10140,7 +10284,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=a70b4e51-0f48-41f7-bde6-f9a90b335781&ccId=19000101_000001&lang=en_US&jobId=970539&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-11-28",
+"last_seen": "2026-11-29",
 "first_seen": "2026-11-20"
 },
 {
@@ -10158,7 +10302,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://www.applitrack.com/greeley/onlineapp/default.aspx?AppliTrackJobId=16159&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-11-28",
+"last_seen": "2026-11-29",
 "first_seen": "2026-11-20"
 },
 {
@@ -10176,7 +10320,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://psdschools.schoolspring.com/?jobid=5979668&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-11-28",
+"last_seen": "2026-11-29",
 "first_seen": "2026-11-20"
 },
 {
@@ -10194,7 +10338,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=a70b4e51-0f48-41f7-bde6-f9a90b335781&ccId=19000101_000001&lang=en_US&jobId=970527&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-11-28",
+"last_seen": "2026-11-29",
 "first_seen": "2026-11-20"
 },
 {
@@ -10212,7 +10356,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=a70b4e51-0f48-41f7-bde6-f9a90b335781&ccId=19000101_000001&lang=en_US&jobId=970533&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-11-28",
+"last_seen": "2026-11-29",
 "first_seen": "2026-11-20"
 },
 {
@@ -10230,7 +10374,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=a70b4e51-0f48-41f7-bde6-f9a90b335781&ccId=19000101_000001&lang=en_US&jobId=970531&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-11-28",
+"last_seen": "2026-11-29",
 "first_seen": "2026-11-20"
 },
 {
@@ -10248,7 +10392,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=a70b4e51-0f48-41f7-bde6-f9a90b335781&ccId=19000101_000001&lang=en_US&jobId=970534&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-11-28",
+"last_seen": "2026-11-29",
 "first_seen": "2026-11-20"
 },
 {
@@ -10266,7 +10410,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=a70b4e51-0f48-41f7-bde6-f9a90b335781&ccId=19000101_000001&lang=en_US&jobId=970529&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-11-28",
+"last_seen": "2026-11-29",
 "first_seen": "2026-11-20"
 },
 {
@@ -10284,7 +10428,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=a70b4e51-0f48-41f7-bde6-f9a90b335781&ccId=19000101_000001&lang=en_US&jobId=970248&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-11-28",
+"last_seen": "2026-11-29",
 "first_seen": "2026-11-20"
 },
 {
@@ -10302,7 +10446,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://www.applitrack.com/greeley/onlineapp/default.aspx?AppliTrackJobId=16157&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-11-28",
+"last_seen": "2026-11-29",
 "first_seen": "2026-11-20"
 },
 {
@@ -10320,7 +10464,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://psdschools.schoolspring.com/?jobid=5948683&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-11-28",
+"last_seen": "2026-11-29",
 "first_seen": "2026-11-20"
 },
 {
@@ -10338,7 +10482,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://jobs.smartrecruiters.com/SaludFamilyHealthCenters/744000158606074?utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-11-28",
+"last_seen": "2026-11-29",
 "first_seen": "2026-11-20"
 },
 {
@@ -10356,7 +10500,7 @@
 "via": "Woodward",
 "direct": true,
 "source": "Employer sites",
-"last_seen": "2026-11-28",
+"last_seen": "2026-11-29",
 "first_seen": "2026-11-20"
 },
 {
@@ -10374,7 +10518,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://jobs.smartrecruiters.com/SaludFamilyHealthCenters/744000158584799?utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-11-28",
+"last_seen": "2026-11-29",
 "first_seen": "2026-11-20"
 },
 {
@@ -10392,7 +10536,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://www.applitrack.com/greeley/onlineapp/default.aspx?AppliTrackJobId=16154&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-11-28",
+"last_seen": "2026-11-29",
 "first_seen": "2026-11-20"
 },
 {
@@ -10410,7 +10554,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://jobs.smartrecruiters.com/SaludFamilyHealthCenters/744000158606899?utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-11-28",
+"last_seen": "2026-11-29",
 "first_seen": "2026-11-20"
 },
 {
@@ -10428,7 +10572,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://www.applitrack.com/greeley/onlineapp/default.aspx?AppliTrackJobId=16156&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-11-28",
+"last_seen": "2026-11-29",
 "first_seen": "2026-11-20"
 },
 {
@@ -10464,7 +10608,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://www.applitrack.com/greeley/onlineapp/default.aspx?AppliTrackJobId=16155&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-11-28",
+"last_seen": "2026-11-29",
 "first_seen": "2026-11-20"
 },
 {
@@ -10482,7 +10626,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://psdschools.schoolspring.com/?jobid=5976674&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-11-28",
+"last_seen": "2026-11-29",
 "first_seen": "2026-11-20"
 },
 {
@@ -10500,7 +10644,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=efc2917c-9851-47b5-9929-8d0a710b4ca2&ccId=19000101_000001&lang=en_US&jobId=599859&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-11-28",
+"last_seen": "2026-11-29",
 "first_seen": "2026-11-20"
 },
 {
@@ -10518,7 +10662,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://psdschools.schoolspring.com/?jobid=5960856&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-11-28",
+"last_seen": "2026-11-29",
 "first_seen": "2026-11-20"
 },
 {
@@ -10536,7 +10680,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://psdschools.schoolspring.com/?jobid=5975411&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-11-28",
+"last_seen": "2026-11-29",
 "first_seen": "2026-11-24"
 },
 {
@@ -10554,7 +10698,7 @@
 "via": "Woodward",
 "direct": true,
 "source": "Employer sites",
-"last_seen": "2026-11-28",
+"last_seen": "2026-11-29",
 "first_seen": "2026-11-20"
 },
 {
@@ -10572,7 +10716,7 @@
 "via": "Banner Health",
 "direct": true,
 "source": "Employer sites",
-"last_seen": "2026-11-27",
+"last_seen": "2026-11-29",
 "first_seen": "2026-11-20"
 },
 {
@@ -10608,7 +10752,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://www.applitrack.com/greeley/onlineapp/default.aspx?AppliTrackJobId=16152&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-11-28",
+"last_seen": "2026-11-29",
 "first_seen": "2026-11-20"
 },
 {
@@ -10620,13 +10764,13 @@
 "pay": "$36.14–$60.23/hr",
 "pay_sort": 125278.4,
 "posted": "2026-10-26",
-"description": "Primary City/State: Greeley, Colorado Department Name: Med/Surg Float-Hosp Work Shift: Night Job Category: Nursing HIRING INCENTIVES AVAIALABLE- $20,000 for Night Shift and Relocation Assistance also available. Better Than Ever for Nurses. At Banner Health, we are more committed than ever to investing in our nurses with better pay, benefits, opportunities, well-being, flexibility, better experiences - better nursing. Banner Health has earned Great Place To Work® Certification™ for the third consecutive year. We’re committed to a workplace culture where team members trust the people they work…",
-"apply_url": "https://bannerhealth.wd108.myworkdayjobs.com/Careers/job/Banner-North-Colorado-Medical-Center-1801-16th-St/Registered-Nurse-RN-Progressive-Care-Unit-PCU-Float-Pool_R4451320?utm_source=scoutandtell&utm_medium=jobboard",
+"description": "Primary City/State: Greeley, Colorado Department Name: Med/Surg Float-Hosp Work Shift: Night Job Category: Nursing HIRING INCENTIVES AVAIALABLE- $20,000 for Night Shift and Relocation Assistance Also Available. Better Than Ever for Nurses. At Banner Health, we are more committed than ever to investing in our nurses with better pay, benefits, opportunities, well-being, flexibility, better experiences - better nursing. Banner Health has earned Great Place To Work® Certification™ for the third consecutive year. We’re committed to a workplace culture where team members trust the people they work…",
+"apply_url": "https://bannerhealth.wd108.myworkdayjobs.com/Careers/job/Banner-North-Colorado-Medical-Center-1801-16th-St/Registered-Nurse-RN-Progressive-Care-Unit-PCU-Float-Pool-Nights_R4458774?utm_source=scoutandtell&utm_medium=jobboard",
 "id": "f5134e55dfa3",
 "via": "Banner Health",
 "direct": true,
 "source": "Employer sites",
-"last_seen": "2026-11-27",
+"last_seen": "2026-11-29",
 "first_seen": "2026-11-23"
 },
 {
@@ -10644,7 +10788,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://www.applitrack.com/greeley/onlineapp/default.aspx?AppliTrackJobId=16150&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-11-28",
+"last_seen": "2026-11-29",
 "first_seen": "2026-11-20"
 },
 {
@@ -10662,7 +10806,7 @@
 "via": "Woodward",
 "direct": true,
 "source": "Employer sites",
-"last_seen": "2026-11-28",
+"last_seen": "2026-11-29",
 "first_seen": "2026-11-28"
 },
 {
@@ -10680,7 +10824,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://psdschools.schoolspring.com/?jobid=5895695&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-11-28",
+"last_seen": "2026-11-29",
 "first_seen": "2026-11-20"
 },
 {
@@ -10698,7 +10842,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=a70b4e51-0f48-41f7-bde6-f9a90b335781&ccId=19000101_000001&lang=en_US&jobId=970235&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-11-28",
+"last_seen": "2026-11-29",
 "first_seen": "2026-11-20"
 },
 {
@@ -10716,7 +10860,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=a70b4e51-0f48-41f7-bde6-f9a90b335781&ccId=19000101_000001&lang=en_US&jobId=970234&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-11-28",
+"last_seen": "2026-11-29",
 "first_seen": "2026-11-20"
 },
 {
@@ -10734,7 +10878,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://www.applitrack.com/greeley/onlineapp/default.aspx?AppliTrackJobId=16151&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-11-28",
+"last_seen": "2026-11-29",
 "first_seen": "2026-11-20"
 },
 {
@@ -10752,7 +10896,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://unco.csod.com/ux/ats/careersite/1/home/requisition/1103?c=unco&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-11-28",
+"last_seen": "2026-11-29",
 "first_seen": "2026-11-20"
 },
 {
@@ -10770,7 +10914,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://psdschools.schoolspring.com/?jobid=5885746&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-11-28",
+"last_seen": "2026-11-29",
 "first_seen": "2026-11-20"
 },
 {
@@ -10788,7 +10932,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://unco.csod.com/ux/ats/careersite/1/home/requisition/1109?c=unco&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-11-28",
+"last_seen": "2026-11-29",
 "first_seen": "2026-11-20"
 },
 {
@@ -10824,7 +10968,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://psdschools.schoolspring.com/?jobid=5970328&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-11-28",
+"last_seen": "2026-11-29",
 "first_seen": "2026-11-20"
 },
 {
@@ -10842,79 +10986,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://psdschools.schoolspring.com/?jobid=5957765&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-11-28",
-"first_seen": "2026-11-20"
-},
-{
-"title": "VLSI Logic Design Intern",
-"company": "Hewlett Packard Enterprise",
-"town": "Fort Collins",
-"type": "",
-"category": "Healthcare",
-"pay": "",
-"pay_sort": 0,
-"posted": "2026-10-21",
-"description": "",
-"apply_url": "https://hpe.wd5.myworkdayjobs.com/Jobsathpe/job/Ft-Collins-Colorado-United-States-of-America/VLSI-Logic-Design-Intern_1213412?utm_source=scoutandtell&utm_medium=jobboard",
-"id": "f7ee56e4bb12",
-"via": "Hewlett Packard Enterprise",
-"direct": true,
-"source": "Employer sites",
-"last_seen": "2026-11-26",
-"first_seen": "2026-11-20"
-},
-{
-"title": "VLSI Design Verification Masters Level Intern",
-"company": "Hewlett Packard Enterprise",
-"town": "Fort Collins",
-"type": "",
-"category": "Healthcare",
-"pay": "",
-"pay_sort": 0,
-"posted": "2026-10-21",
-"description": "",
-"apply_url": "https://hpe.wd5.myworkdayjobs.com/Jobsathpe/job/Ft-Collins-Colorado-United-States-of-America/VLSI-Design-Verification-Masters-Level-Intern_1213425?utm_source=scoutandtell&utm_medium=jobboard",
-"id": "8fac86d8b9b7",
-"via": "Hewlett Packard Enterprise",
-"direct": true,
-"source": "Employer sites",
-"last_seen": "2026-11-26",
-"first_seen": "2026-11-20"
-},
-{
-"title": "VLSI Design Verification Intern",
-"company": "Hewlett Packard Enterprise",
-"town": "Fort Collins",
-"type": "",
-"category": "Healthcare",
-"pay": "",
-"pay_sort": 0,
-"posted": "2026-10-21",
-"description": "",
-"apply_url": "https://hpe.wd5.myworkdayjobs.com/Jobsathpe/job/Ft-Collins-Colorado-United-States-of-America/VLSI-Design-Verification-Intern_1213399?utm_source=scoutandtell&utm_medium=jobboard",
-"id": "88384c824390",
-"via": "Hewlett Packard Enterprise",
-"direct": true,
-"source": "Employer sites",
-"last_seen": "2026-11-26",
-"first_seen": "2026-11-20"
-},
-{
-"title": "Technical Product Manager - Kubernetes and Containers",
-"company": "Hewlett Packard Enterprise",
-"town": "Fort Collins",
-"type": "",
-"category": "Healthcare",
-"pay": "",
-"pay_sort": 0,
-"posted": "2026-10-21",
-"description": "",
-"apply_url": "https://hpe.wd5.myworkdayjobs.com/Jobsathpe/job/Ft-Collins-Colorado-United-States-of-America/Technical-Product-Manager----Kubernetes-and-Containers_1201563?utm_source=scoutandtell&utm_medium=jobboard",
-"id": "7eda3db22434",
-"via": "Hewlett Packard Enterprise",
-"direct": true,
-"source": "Employer sites",
-"last_seen": "2026-11-26",
+"last_seen": "2026-11-29",
 "first_seen": "2026-11-20"
 },
 {
@@ -10932,7 +11004,7 @@
 "via": "Woodward",
 "direct": true,
 "source": "Employer sites",
-"last_seen": "2026-11-28",
+"last_seen": "2026-11-29",
 "first_seen": "2026-11-20"
 },
 {
@@ -10950,25 +11022,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://unco.csod.com/ux/ats/careersite/1/home/requisition/1107?c=unco&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-11-28",
-"first_seen": "2026-11-20"
-},
-{
-"title": "Pre-Silicon Diagnostics Intern",
-"company": "Hewlett Packard Enterprise",
-"town": "Fort Collins",
-"type": "",
-"category": "Healthcare",
-"pay": "",
-"pay_sort": 0,
-"posted": "2026-10-21",
-"description": "",
-"apply_url": "https://hpe.wd5.myworkdayjobs.com/Jobsathpe/job/Ft-Collins-Colorado-United-States-of-America/Pre-Silicon-Diagnostics-Intern_1213394?utm_source=scoutandtell&utm_medium=jobboard",
-"id": "789c4d64d5b8",
-"via": "Hewlett Packard Enterprise",
-"direct": true,
-"source": "Employer sites",
-"last_seen": "2026-11-26",
+"last_seen": "2026-11-29",
 "first_seen": "2026-11-20"
 },
 {
@@ -10986,7 +11040,7 @@
 "via": "Woodward",
 "direct": true,
 "source": "Employer sites",
-"last_seen": "2026-11-28",
+"last_seen": "2026-11-29",
 "first_seen": "2026-11-20"
 },
 {
@@ -11004,25 +11058,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://www.applitrack.com/greeley/onlineapp/default.aspx?AppliTrackJobId=16147&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-11-28",
-"first_seen": "2026-11-20"
-},
-{
-"title": "Cloud Security & Linux Support Engineer (HPE Labs)",
-"company": "Hewlett Packard Enterprise",
-"town": "Fort Collins",
-"type": "",
-"category": "Tech & Engineering",
-"pay": "",
-"pay_sort": 0,
-"posted": "2026-10-21",
-"description": "",
-"apply_url": "https://hpe.wd5.myworkdayjobs.com/Jobsathpe/job/Ft-Collins-Colorado-United-States-of-America/Cloud-Security---Linux-Support-Engineer--HPE-Labs-_1213771-2?utm_source=scoutandtell&utm_medium=jobboard",
-"id": "254cc13170bc",
-"via": "Hewlett Packard Enterprise",
-"direct": true,
-"source": "Employer sites",
-"last_seen": "2026-11-26",
+"last_seen": "2026-11-29",
 "first_seen": "2026-11-20"
 },
 {
@@ -11058,7 +11094,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://unco.csod.com/ux/ats/careersite/1/home/requisition/1105?c=unco&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-11-28",
+"last_seen": "2026-11-29",
 "first_seen": "2026-11-20"
 },
 {
@@ -11076,7 +11112,7 @@
 "via": "Banner Health",
 "direct": true,
 "source": "Employer sites",
-"last_seen": "2026-11-27",
+"last_seen": "2026-11-29",
 "first_seen": "2026-11-20"
 },
 {
@@ -11094,7 +11130,7 @@
 "via": "Banner Health",
 "direct": true,
 "source": "Employer sites",
-"last_seen": "2026-11-27",
+"last_seen": "2026-11-29",
 "first_seen": "2026-11-20"
 },
 {
@@ -11112,25 +11148,7 @@
 "via": "Woodward",
 "direct": true,
 "source": "Employer sites",
-"last_seen": "2026-11-28",
-"first_seen": "2026-11-20"
-},
-{
-"title": "AI Data Foundation Research Engineer",
-"company": "Hewlett Packard Enterprise",
-"town": "Fort Collins",
-"type": "Full time",
-"category": "Tech & Engineering",
-"pay": "",
-"pay_sort": 0,
-"posted": "2026-10-21",
-"description": "AI Data Foundation Research Engineer This role has been designed as ‘’Onsite’ with an expectation that you will primarily work from an HPE office. Who We Are: Hewlett Packard Enterprise is the global edge-to-cloud company advancing the way people live and work. We help companies connect, protect, analyze, and act on their data and applications wherever they live, from edge to cloud, so they can turn insights into outcomes at the speed required to thrive in today’s complex world. Our culture thrives on finding new and better ways to accelerate what’s next. We know varied backgrounds are valued…",
-"apply_url": "https://hpe.wd5.myworkdayjobs.com/Jobsathpe/job/Milpitas-California-United-States-of-America/AI-Data-Foundation-Research-Engineer_1218550-2?utm_source=scoutandtell&utm_medium=jobboard",
-"id": "db0dc35a7485",
-"via": "Hewlett Packard Enterprise",
-"direct": true,
-"source": "Employer sites",
-"last_seen": "2026-11-26",
+"last_seen": "2026-11-29",
 "first_seen": "2026-11-20"
 },
 {
@@ -11148,7 +11166,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://psdschools.schoolspring.com/?jobid=5889006&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-11-28",
+"last_seen": "2026-11-29",
 "first_seen": "2026-11-20"
 },
 {
@@ -11166,7 +11184,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://www.applitrack.com/greeley/onlineapp/default.aspx?AppliTrackJobId=16145&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-11-28",
+"last_seen": "2026-11-29",
 "first_seen": "2026-11-20"
 },
 {
@@ -11184,7 +11202,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://unco.csod.com/ux/ats/careersite/1/home/requisition/1106?c=unco&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-11-28",
+"last_seen": "2026-11-29",
 "first_seen": "2026-11-20"
 },
 {
@@ -11202,7 +11220,7 @@
 "via": "Aims Community College",
 "direct": true,
 "source": "Employer sites",
-"last_seen": "2026-11-28",
+"last_seen": "2026-11-29",
 "first_seen": "2026-11-26"
 },
 {
@@ -11220,7 +11238,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://www.applitrack.com/greeley/onlineapp/default.aspx?AppliTrackJobId=16140&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-11-28",
+"last_seen": "2026-11-29",
 "first_seen": "2026-11-20"
 },
 {
@@ -11238,7 +11256,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://psdschools.schoolspring.com/?jobid=5905086&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-11-28",
+"last_seen": "2026-11-29",
 "first_seen": "2026-11-20"
 },
 {
@@ -11256,7 +11274,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=a70b4e51-0f48-41f7-bde6-f9a90b335781&ccId=19000101_000001&lang=en_US&jobId=969913&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-11-28",
+"last_seen": "2026-11-29",
 "first_seen": "2026-11-20"
 },
 {
@@ -11274,7 +11292,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=a70b4e51-0f48-41f7-bde6-f9a90b335781&ccId=19000101_000001&lang=en_US&jobId=969908&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-11-28",
+"last_seen": "2026-11-29",
 "first_seen": "2026-11-20"
 },
 {
@@ -11292,7 +11310,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://www.applitrack.com/greeley/onlineapp/default.aspx?AppliTrackJobId=16138&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-11-28",
+"last_seen": "2026-11-29",
 "first_seen": "2026-11-20"
 },
 {
@@ -11310,7 +11328,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=efc2917c-9851-47b5-9929-8d0a710b4ca2&ccId=19000101_000001&lang=en_US&jobId=599353&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-11-28",
+"last_seen": "2026-11-29",
 "first_seen": "2026-11-20"
 },
 {
@@ -11328,7 +11346,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://www.applitrack.com/greeley/onlineapp/default.aspx?AppliTrackJobId=16136&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-11-27",
+"last_seen": "2026-11-29",
 "first_seen": "2026-11-20"
 },
 {
@@ -11364,7 +11382,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://psdschools.schoolspring.com/?jobid=5954040&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-11-28",
+"last_seen": "2026-11-29",
 "first_seen": "2026-11-20"
 },
 {
@@ -11382,7 +11400,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://psdschools.schoolspring.com/?jobid=5909864&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-11-28",
+"last_seen": "2026-11-29",
 "first_seen": "2026-11-20"
 },
 {
@@ -11400,7 +11418,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://psdschools.schoolspring.com/?jobid=5900723&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-11-28",
+"last_seen": "2026-11-29",
 "first_seen": "2026-11-20"
 },
 {
@@ -11418,7 +11436,7 @@
 "via": "Banner Health",
 "direct": true,
 "source": "Employer sites",
-"last_seen": "2026-11-26",
+"last_seen": "2026-11-29",
 "first_seen": "2026-11-23"
 },
 {
@@ -11436,7 +11454,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=efc2917c-9851-47b5-9929-8d0a710b4ca2&ccId=19000101_000001&lang=en_US&jobId=599306&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-11-28",
+"last_seen": "2026-11-29",
 "first_seen": "2026-11-20"
 },
 {
@@ -11454,7 +11472,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=efc2917c-9851-47b5-9929-8d0a710b4ca2&ccId=19000101_000001&lang=en_US&jobId=597652&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-11-28",
+"last_seen": "2026-11-29",
 "first_seen": "2026-11-20"
 },
 {
@@ -11472,7 +11490,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://www.applitrack.com/greeley/onlineapp/default.aspx?AppliTrackJobId=16134&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-11-28",
+"last_seen": "2026-11-29",
 "first_seen": "2026-11-24"
 },
 {
@@ -11526,7 +11544,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=efc2917c-9851-47b5-9929-8d0a710b4ca2&ccId=19000101_000001&lang=en_US&jobId=576361&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-11-28",
+"last_seen": "2026-11-29",
 "first_seen": "2026-11-20"
 },
 {
@@ -11544,7 +11562,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://fcgov.csod.com/ux/ats/careersite/12/home/requisition/8207?c=fcgov&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-11-28",
+"last_seen": "2026-11-29",
 "first_seen": "2026-11-20"
 },
 {
@@ -11562,7 +11580,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://psdschools.schoolspring.com/?jobid=5955350&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-11-28",
+"last_seen": "2026-11-29",
 "first_seen": "2026-11-20"
 },
 {
@@ -11580,7 +11598,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=efc2917c-9851-47b5-9929-8d0a710b4ca2&ccId=19000101_000001&lang=en_US&jobId=595733&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-11-28",
+"last_seen": "2026-11-29",
 "first_seen": "2026-11-20"
 },
 {
@@ -11598,8 +11616,26 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://www.applitrack.com/greeley/onlineapp/default.aspx?AppliTrackJobId=16132&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-11-28",
+"last_seen": "2026-11-29",
 "first_seen": "2026-11-20"
+},
+{
+"id": "d376e07e0b00",
+"title": "Assistant Building Manager, Greeley West High School",
+"company": "Greeley-Evans School District 6",
+"town": "Greeley",
+"type": "",
+"category": "Education & Childcare",
+"pay": "",
+"pay_sort": 0,
+"posted": "2026-10-07",
+"description": "",
+"via": "Greeley-Evans School District 6",
+"direct": true,
+"source": "Employer sites",
+"apply_url": "https://www.applitrack.com/greeley/onlineapp/default.aspx?AppliTrackJobId=16133&utm_source=scoutandtell&utm_medium=jobboard",
+"last_seen": "2026-11-29",
+"first_seen": "2026-11-29"
 },
 {
 "id": "ce94420903a9",
@@ -11634,7 +11670,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://www.applitrack.com/greeley/onlineapp/default.aspx?AppliTrackJobId=16130&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-11-27",
+"last_seen": "2026-11-29",
 "first_seen": "2026-11-20"
 },
 {
@@ -11652,7 +11688,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://unco.csod.com/ux/ats/careersite/1/home/requisition/1102?c=unco&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-11-28",
+"last_seen": "2026-11-29",
 "first_seen": "2026-11-20"
 },
 {
@@ -11670,7 +11706,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://unco.csod.com/ux/ats/careersite/1/home/requisition/1101?c=unco&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-11-28",
+"last_seen": "2026-11-29",
 "first_seen": "2026-11-20"
 },
 {
@@ -11688,7 +11724,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://www.applitrack.com/greeley/onlineapp/default.aspx?AppliTrackJobId=16125&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-11-28",
+"last_seen": "2026-11-29",
 "first_seen": "2026-11-20"
 },
 {
@@ -11706,7 +11742,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://www.applitrack.com/greeley/onlineapp/default.aspx?AppliTrackJobId=16118&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-11-28",
+"last_seen": "2026-11-29",
 "first_seen": "2026-11-20"
 },
 {
@@ -11724,7 +11760,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://www.applitrack.com/greeley/onlineapp/default.aspx?AppliTrackJobId=16119&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-11-28",
+"last_seen": "2026-11-29",
 "first_seen": "2026-11-20"
 },
 {
@@ -11742,7 +11778,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://psdschools.schoolspring.com/?jobid=5928520&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-11-28",
+"last_seen": "2026-11-29",
 "first_seen": "2026-11-20"
 },
 {
@@ -11760,7 +11796,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://www.applitrack.com/greeley/onlineapp/default.aspx?AppliTrackJobId=16121&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-11-28",
+"last_seen": "2026-11-29",
 "first_seen": "2026-11-20"
 },
 {
@@ -11778,7 +11814,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://www.applitrack.com/greeley/onlineapp/default.aspx?AppliTrackJobId=16120&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-11-28",
+"last_seen": "2026-11-29",
 "first_seen": "2026-11-20"
 },
 {
@@ -11796,7 +11832,7 @@
 "via": "Aims Community College",
 "direct": true,
 "source": "Employer sites",
-"last_seen": "2026-11-28",
+"last_seen": "2026-11-29",
 "first_seen": "2026-11-26"
 },
 {
@@ -11814,7 +11850,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://www.applitrack.com/greeley/onlineapp/default.aspx?AppliTrackJobId=16124&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-11-28",
+"last_seen": "2026-11-29",
 "first_seen": "2026-11-20"
 },
 {
@@ -11832,7 +11868,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=a70b4e51-0f48-41f7-bde6-f9a90b335781&ccId=19000101_000001&lang=en_US&jobId=969438&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-11-28",
+"last_seen": "2026-11-29",
 "first_seen": "2026-11-20"
 },
 {
@@ -11850,7 +11886,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=a70b4e51-0f48-41f7-bde6-f9a90b335781&ccId=19000101_000001&lang=en_US&jobId=969412&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-11-28",
+"last_seen": "2026-11-29",
 "first_seen": "2026-11-20"
 },
 {
@@ -11886,7 +11922,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://www.applitrack.com/greeley/onlineapp/default.aspx?AppliTrackJobId=16111&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-11-28",
+"last_seen": "2026-11-29",
 "first_seen": "2026-11-20"
 },
 {
@@ -11904,7 +11940,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://unco.csod.com/ux/ats/careersite/1/home/requisition/1098?c=unco&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-11-28",
+"last_seen": "2026-11-29",
 "first_seen": "2026-11-20"
 },
 {
@@ -11922,7 +11958,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://www.applitrack.com/greeley/onlineapp/default.aspx?AppliTrackJobId=16112&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-11-28",
+"last_seen": "2026-11-29",
 "first_seen": "2026-11-20"
 },
 {
@@ -11940,7 +11976,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://unco.csod.com/ux/ats/careersite/1/home/requisition/1100?c=unco&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-11-28",
+"last_seen": "2026-11-29",
 "first_seen": "2026-11-20"
 },
 {
@@ -11958,7 +11994,7 @@
 "via": "Aims Community College",
 "direct": true,
 "source": "Employer sites",
-"last_seen": "2026-11-28",
+"last_seen": "2026-11-29",
 "first_seen": "2026-11-26"
 },
 {
@@ -11994,7 +12030,7 @@
 "via": "Aims Community College",
 "direct": true,
 "source": "Employer sites",
-"last_seen": "2026-11-28",
+"last_seen": "2026-11-29",
 "first_seen": "2026-11-26"
 },
 {
@@ -12012,7 +12048,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://www.applitrack.com/greeley/onlineapp/default.aspx?AppliTrackJobId=16108&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-11-28",
+"last_seen": "2026-11-29",
 "first_seen": "2026-11-20"
 },
 {
@@ -12030,7 +12066,7 @@
 "via": "Aims Community College",
 "direct": true,
 "source": "Employer sites",
-"last_seen": "2026-11-28",
+"last_seen": "2026-11-29",
 "first_seen": "2026-11-26"
 },
 {
@@ -12048,7 +12084,7 @@
 "via": "Aims Community College",
 "direct": true,
 "source": "Employer sites",
-"last_seen": "2026-11-28",
+"last_seen": "2026-11-29",
 "first_seen": "2026-11-26"
 },
 {
@@ -12066,7 +12102,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://psdschools.schoolspring.com/?jobid=5941871&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-11-28",
+"last_seen": "2026-11-29",
 "first_seen": "2026-11-20"
 },
 {
@@ -12084,7 +12120,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=efc2917c-9851-47b5-9929-8d0a710b4ca2&ccId=19000101_000001&lang=en_US&jobId=598715&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-11-28",
+"last_seen": "2026-11-29",
 "first_seen": "2026-11-24"
 },
 {
@@ -12102,7 +12138,7 @@
 "via": "Woodward",
 "direct": true,
 "source": "Employer sites",
-"last_seen": "2026-11-28",
+"last_seen": "2026-11-29",
 "first_seen": "2026-11-28"
 },
 {
@@ -12120,7 +12156,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://www.applitrack.com/greeley/onlineapp/default.aspx?AppliTrackJobId=16106&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-11-28",
+"last_seen": "2026-11-29",
 "first_seen": "2026-11-20"
 },
 {
@@ -12138,7 +12174,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://www.applitrack.com/greeley/onlineapp/default.aspx?AppliTrackJobId=16101&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-11-28",
+"last_seen": "2026-11-29",
 "first_seen": "2026-11-20"
 },
 {
@@ -12156,7 +12192,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://www.applitrack.com/greeley/onlineapp/default.aspx?AppliTrackJobId=16102&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-11-28",
+"last_seen": "2026-11-29",
 "first_seen": "2026-11-20"
 },
 {
@@ -12174,7 +12210,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://unco.csod.com/ux/ats/careersite/1/home/requisition/1092?c=unco&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-11-28",
+"last_seen": "2026-11-29",
 "first_seen": "2026-11-20"
 },
 {
@@ -12192,7 +12228,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://unco.csod.com/ux/ats/careersite/1/home/requisition/1093?c=unco&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-11-28",
+"last_seen": "2026-11-29",
 "first_seen": "2026-11-20"
 },
 {
@@ -12210,7 +12246,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://www.applitrack.com/greeley/onlineapp/default.aspx?AppliTrackJobId=16099&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-11-28",
+"last_seen": "2026-11-29",
 "first_seen": "2026-11-20"
 },
 {
@@ -12228,7 +12264,7 @@
 "via": "Aims Community College",
 "direct": true,
 "source": "Employer sites",
-"last_seen": "2026-11-28",
+"last_seen": "2026-11-29",
 "first_seen": "2026-11-26"
 },
 {
@@ -12246,7 +12282,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://www.applitrack.com/greeley/onlineapp/default.aspx?AppliTrackJobId=16095&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-11-28",
+"last_seen": "2026-11-29",
 "first_seen": "2026-11-20"
 },
 {
@@ -12264,7 +12300,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://unco.csod.com/ux/ats/careersite/1/home/requisition/1086?c=unco&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-11-28",
+"last_seen": "2026-11-29",
 "first_seen": "2026-11-20"
 },
 {
@@ -12282,7 +12318,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://www.applitrack.com/greeley/onlineapp/default.aspx?AppliTrackJobId=16093&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-11-28",
+"last_seen": "2026-11-29",
 "first_seen": "2026-11-20"
 },
 {
@@ -12300,7 +12336,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://unco.csod.com/ux/ats/careersite/1/home/requisition/1088?c=unco&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-11-28",
+"last_seen": "2026-11-29",
 "first_seen": "2026-11-20"
 },
 {
@@ -12318,7 +12354,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://unco.csod.com/ux/ats/careersite/1/home/requisition/1087?c=unco&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-11-28",
+"last_seen": "2026-11-29",
 "first_seen": "2026-11-20"
 },
 {
@@ -12336,7 +12372,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://psdschools.schoolspring.com/?jobid=5747646&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-11-28",
+"last_seen": "2026-11-29",
 "first_seen": "2026-11-20"
 },
 {
@@ -12354,7 +12390,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://www.applitrack.com/greeley/onlineapp/default.aspx?AppliTrackJobId=16092&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-11-28",
+"last_seen": "2026-11-29",
 "first_seen": "2026-11-20"
 },
 {
@@ -12372,8 +12408,26 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://www.applitrack.com/greeley/onlineapp/default.aspx?AppliTrackJobId=16088&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-11-28",
+"last_seen": "2026-11-29",
 "first_seen": "2026-11-20"
+},
+{
+"title": "Retail Pharmacy Technician",
+"company": "Banner Health",
+"town": "Greeley",
+"type": "Part time",
+"category": "Healthcare",
+"pay": "$20.01–$30.01/hr",
+"pay_sort": 62420.8,
+"posted": "2026-09-04",
+"description": "Primary City/State: Greeley, Colorado Department Name: Banner Staffing Services-WR Work Shift: Day Job Category: Pharmacy A rewarding career that fits your life. Banner Staffing Services offers a world of opportunities to make an impact on one of the country’s leading health systems . If you’re looking to leverage your abilities – you belong at Banner Staffing Services. Banner Staffing Services (BSS) offers Registry/Per Diem opportunities within Banner Health. Registry/Per Diem positions are utilized as needed within our facilities. These positions are great way to start your career with…",
+"apply_url": "https://bannerhealth.wd108.myworkdayjobs.com/Careers/job/Banner-Staffing-Svcs-Greeley-7251-W-4th-St/BSS--Retail-Pharmacy-Technician--Banner-Pharmacy-Services--Sunday--Saturday-7AM--8PM--WSOS-357460_R4453424?utm_source=scoutandtell&utm_medium=jobboard",
+"id": "6214edffcb49",
+"via": "Banner Health",
+"direct": true,
+"source": "Employer sites",
+"last_seen": "2026-11-29",
+"first_seen": "2026-11-29"
 },
 {
 "id": "d06cc231f1c8",
@@ -12390,7 +12444,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://www.applitrack.com/greeley/onlineapp/default.aspx?AppliTrackJobId=16089&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-11-28",
+"last_seen": "2026-11-29",
 "first_seen": "2026-11-20"
 },
 {
@@ -12408,7 +12462,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://www.applitrack.com/greeley/onlineapp/default.aspx?AppliTrackJobId=16085&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-11-28",
+"last_seen": "2026-11-29",
 "first_seen": "2026-11-20"
 },
 {
@@ -12426,7 +12480,7 @@
 "via": "Aims Community College",
 "direct": true,
 "source": "Employer sites",
-"last_seen": "2026-11-27",
+"last_seen": "2026-11-29",
 "first_seen": "2026-11-26"
 },
 {
@@ -12444,7 +12498,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://www.applitrack.com/greeley/onlineapp/default.aspx?AppliTrackJobId=16082&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-11-28",
+"last_seen": "2026-11-29",
 "first_seen": "2026-11-20"
 },
 {
@@ -12462,7 +12516,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://psdschools.schoolspring.com/?jobid=5900905&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-11-28",
+"last_seen": "2026-11-29",
 "first_seen": "2026-11-20"
 },
 {
@@ -12480,7 +12534,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://psdschools.schoolspring.com/?jobid=5876676&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-11-28",
+"last_seen": "2026-11-29",
 "first_seen": "2026-11-20"
 },
 {
@@ -12498,7 +12552,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://psdschools.schoolspring.com/?jobid=5913529&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-11-28",
+"last_seen": "2026-11-29",
 "first_seen": "2026-11-20"
 },
 {
@@ -12516,7 +12570,7 @@
 "via": "Aims Community College",
 "direct": true,
 "source": "Employer sites",
-"last_seen": "2026-11-27",
+"last_seen": "2026-11-29",
 "first_seen": "2026-11-26"
 },
 {
@@ -12534,7 +12588,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://www.applitrack.com/greeley/onlineapp/default.aspx?AppliTrackJobId=16078&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-11-28",
+"last_seen": "2026-11-29",
 "first_seen": "2026-11-20"
 },
 {
@@ -12552,7 +12606,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://www.applitrack.com/greeley/onlineapp/default.aspx?AppliTrackJobId=16079&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-11-28",
+"last_seen": "2026-11-29",
 "first_seen": "2026-11-20"
 },
 {
@@ -12570,7 +12624,7 @@
 "via": "Aims Community College",
 "direct": true,
 "source": "Employer sites",
-"last_seen": "2026-11-27",
+"last_seen": "2026-11-29",
 "first_seen": "2026-11-26"
 },
 {
@@ -12588,7 +12642,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://unco.csod.com/ux/ats/careersite/1/home/requisition/1078?c=unco&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-11-28",
+"last_seen": "2026-11-29",
 "first_seen": "2026-11-20"
 },
 {
@@ -12642,25 +12696,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://unco.csod.com/ux/ats/careersite/1/home/requisition/1075?c=unco&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-11-28",
-"first_seen": "2026-11-20"
-},
-{
-"id": "12ac9ec3c036",
-"title": "8th Grade Science, Bella Romero Academy",
-"company": "Greeley-Evans School District 6",
-"town": "Greeley",
-"type": "",
-"category": "Education & Childcare",
-"pay": "",
-"pay_sort": 0,
-"posted": "2026-08-26",
-"description": "",
-"via": "Greeley-Evans School District 6",
-"direct": true,
-"source": "Employer sites",
-"apply_url": "https://www.applitrack.com/greeley/onlineapp/default.aspx?AppliTrackJobId=16075&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-11-26",
+"last_seen": "2026-11-29",
 "first_seen": "2026-11-20"
 },
 {
@@ -12678,25 +12714,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://www.applitrack.com/greeley/onlineapp/default.aspx?AppliTrackJobId=16069&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-11-28",
-"first_seen": "2026-11-20"
-},
-{
-"id": "65b4617cf097",
-"title": "Homebound Teacher, Special Education'); document.write('",
-"company": "Greeley-Evans School District 6",
-"town": "Greeley",
-"type": "",
-"category": "Education & Childcare",
-"pay": "",
-"pay_sort": 0,
-"posted": "2026-08-25",
-"description": "",
-"via": "Greeley-Evans School District 6",
-"direct": true,
-"source": "Employer sites",
-"apply_url": "https://www.applitrack.com/greeley/onlineapp/default.aspx?AppliTrackJobId=16071&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-11-26",
+"last_seen": "2026-11-29",
 "first_seen": "2026-11-20"
 },
 {
@@ -12732,8 +12750,26 @@
 "via": "Aims Community College",
 "direct": true,
 "source": "Employer sites",
-"last_seen": "2026-11-27",
+"last_seen": "2026-11-29",
 "first_seen": "2026-11-26"
+},
+{
+"title": "Banner Staffing Rad Tech",
+"company": "Banner Health",
+"town": "Greeley",
+"type": "Part time",
+"category": "Healthcare",
+"pay": "$26.40–$44/hr",
+"pay_sort": 91520.0,
+"posted": "2026-08-21",
+"description": "Primary City/State: Greeley, Colorado Department Name: Banner Staffing Services-WR Work Shift: Varied Job Category: Clinical Care Great careers are built at Banner Health. We understand that talented health care professionals appreciate having options. We are proud to offer our team members many career and lifestyle choices throughout our network of facilities. Apply today, this could be the perfect opportunity for you. Banner Staffing Services (BSS) offers Registry/Per Diem opportunities within Banner Health. Registry/Per Diem positions are utilized as needed within our facilities. These…",
+"apply_url": "https://bannerhealth.wd108.myworkdayjobs.com/Careers/job/Banner-Staffing-Svcs-Greeley-7251-W-4th-St/Banner-Staffing-Rad-Tech_R4451365?utm_source=scoutandtell&utm_medium=jobboard",
+"id": "7f5fa9af70de",
+"via": "Banner Health",
+"direct": true,
+"source": "Employer sites",
+"last_seen": "2026-11-29",
+"first_seen": "2026-11-29"
 },
 {
 "title": "Part-Time: Safety Associate, Physical Education",
@@ -12750,7 +12786,7 @@
 "via": "Aims Community College",
 "direct": true,
 "source": "Employer sites",
-"last_seen": "2026-11-27",
+"last_seen": "2026-11-29",
 "first_seen": "2026-11-26"
 },
 {
@@ -12768,7 +12804,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://unco.csod.com/ux/ats/careersite/1/home/requisition/1073?c=unco&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-11-28",
+"last_seen": "2026-11-29",
 "first_seen": "2026-11-20"
 },
 {
@@ -12786,7 +12822,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://psdschools.schoolspring.com/?jobid=5895185&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-11-28",
+"last_seen": "2026-11-29",
 "first_seen": "2026-11-20"
 },
 {
@@ -12804,7 +12840,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://psdschools.schoolspring.com/?jobid=5892234&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-11-28",
+"last_seen": "2026-11-29",
 "first_seen": "2026-11-20"
 },
 {
@@ -12858,7 +12894,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://psdschools.schoolspring.com/?jobid=5885629&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-11-28",
+"last_seen": "2026-11-29",
 "first_seen": "2026-11-20"
 },
 {
@@ -12876,7 +12912,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://www.applitrack.com/greeley/onlineapp/default.aspx?AppliTrackJobId=16041&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-11-28",
+"last_seen": "2026-11-29",
 "first_seen": "2026-11-20"
 },
 {
@@ -12894,7 +12930,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://psdschools.schoolspring.com/?jobid=5881503&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-11-28",
+"last_seen": "2026-11-29",
 "first_seen": "2026-11-20"
 },
 {
@@ -12912,7 +12948,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://psdschools.schoolspring.com/?jobid=5877877&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-11-28",
+"last_seen": "2026-11-29",
 "first_seen": "2026-11-20"
 },
 {
@@ -12930,7 +12966,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://unco.csod.com/ux/ats/careersite/1/home/requisition/1064?c=unco&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-11-28",
+"last_seen": "2026-11-29",
 "first_seen": "2026-11-20"
 },
 {
@@ -12948,7 +12984,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://unco.csod.com/ux/ats/careersite/1/home/requisition/1061?c=unco&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-11-28",
+"last_seen": "2026-11-29",
 "first_seen": "2026-11-20"
 },
 {
@@ -12966,7 +13002,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://www.applitrack.com/greeley/onlineapp/default.aspx?AppliTrackJobId=16030&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-11-28",
+"last_seen": "2026-11-29",
 "first_seen": "2026-11-20"
 },
 {
@@ -13002,7 +13038,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://unco.csod.com/ux/ats/careersite/1/home/requisition/1058?c=unco&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-11-28",
+"last_seen": "2026-11-29",
 "first_seen": "2026-11-20"
 },
 {
@@ -13020,7 +13056,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://www.applitrack.com/greeley/onlineapp/default.aspx?AppliTrackJobId=16027&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-11-28",
+"last_seen": "2026-11-29",
 "first_seen": "2026-11-20"
 },
 {
@@ -13038,7 +13074,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://www.applitrack.com/greeley/onlineapp/default.aspx?AppliTrackJobId=16026&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-11-28",
+"last_seen": "2026-11-29",
 "first_seen": "2026-11-20"
 },
 {
@@ -13074,7 +13110,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://www.applitrack.com/greeley/onlineapp/default.aspx?AppliTrackJobId=16011&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-11-28",
+"last_seen": "2026-11-29",
 "first_seen": "2026-11-20"
 },
 {
@@ -13092,8 +13128,26 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://unco.csod.com/ux/ats/careersite/1/home/requisition/936?c=unco&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-11-28",
+"last_seen": "2026-11-29",
 "first_seen": "2026-11-20"
+},
+{
+"title": "Banner Staffing Services Physical Therapist",
+"company": "Banner Health",
+"town": "Fort Collins",
+"type": "Part time",
+"category": "Healthcare",
+"pay": "",
+"pay_sort": 0,
+"posted": "2026-07-24",
+"description": "Primary City/State: Greeley, Colorado Department Name: Banner Staffing Services-WR Work Shift: Day Job Category: Clinical Care A rewarding career that fits your life. Banner Staffing Services offers a world of opportunities to make an impact on one of the country’s leading health systems. If you’re looking to leverage your abilities – you belong at Banner Staffing Services. Our team is currently looking for a Physical Therapist to be a part of our large multidisciplinary team. This position will support Banner Fort Collins Medical Center and is perfect for a therapist looking for an…",
+"apply_url": "https://bannerhealth.wd108.myworkdayjobs.com/Careers/job/Banner-Staffing-Svcs-Greeley-7251-W-4th-St/Banner-Staffing-Services-Physical-Therapist_R4448723?utm_source=scoutandtell&utm_medium=jobboard",
+"id": "0fef673d235d",
+"via": "Banner Health",
+"direct": true,
+"source": "Employer sites",
+"last_seen": "2026-11-29",
+"first_seen": "2026-11-29"
 },
 {
 "title": "Adjunct Faculty: Computer Information Systems (Early College Academy)",
@@ -13110,7 +13164,7 @@
 "via": "Aims Community College",
 "direct": true,
 "source": "Employer sites",
-"last_seen": "2026-11-27",
+"last_seen": "2026-11-29",
 "first_seen": "2026-11-26"
 },
 {
@@ -13128,7 +13182,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://psdschools.schoolspring.com/?jobid=5835203&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-11-28",
+"last_seen": "2026-11-29",
 "first_seen": "2026-11-20"
 },
 {
@@ -13146,7 +13200,7 @@
 "via": "Aims Community College",
 "direct": true,
 "source": "Employer sites",
-"last_seen": "2026-11-27",
+"last_seen": "2026-11-29",
 "first_seen": "2026-11-26"
 },
 {
@@ -13164,7 +13218,7 @@
 "via": "Aims Community College",
 "direct": true,
 "source": "Employer sites",
-"last_seen": "2026-11-27",
+"last_seen": "2026-11-29",
 "first_seen": "2026-11-26"
 },
 {
@@ -13182,7 +13236,7 @@
 "via": "Aims Community College",
 "direct": true,
 "source": "Employer sites",
-"last_seen": "2026-11-27",
+"last_seen": "2026-11-29",
 "first_seen": "2026-11-26"
 },
 {
@@ -13236,7 +13290,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://unco.csod.com/ux/ats/careersite/1/home/requisition/1035?c=unco&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-11-28",
+"last_seen": "2026-11-29",
 "first_seen": "2026-11-20"
 },
 {
@@ -13254,7 +13308,7 @@
 "via": "Aims Community College",
 "direct": true,
 "source": "Employer sites",
-"last_seen": "2026-11-27",
+"last_seen": "2026-11-29",
 "first_seen": "2026-11-26"
 },
 {
@@ -13272,7 +13326,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://unco.csod.com/ux/ats/careersite/1/home/requisition/1031?c=unco&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-11-28",
+"last_seen": "2026-11-29",
 "first_seen": "2026-11-20"
 },
 {
@@ -13290,7 +13344,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://unco.csod.com/ux/ats/careersite/1/home/requisition/978?c=unco&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-11-28",
+"last_seen": "2026-11-29",
 "first_seen": "2026-11-20"
 },
 {
@@ -13308,7 +13362,7 @@
 "via": "Aims Community College",
 "direct": true,
 "source": "Employer sites",
-"last_seen": "2026-11-27",
+"last_seen": "2026-11-29",
 "first_seen": "2026-11-26"
 },
 {
@@ -13326,7 +13380,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://unco.csod.com/ux/ats/careersite/1/home/requisition/1018?c=unco&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-11-28",
+"last_seen": "2026-11-29",
 "first_seen": "2026-11-20"
 },
 {
@@ -13344,7 +13398,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://unco.csod.com/ux/ats/careersite/1/home/requisition/1001?c=unco&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-11-28",
+"last_seen": "2026-11-29",
 "first_seen": "2026-11-20"
 },
 {
@@ -13362,7 +13416,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://unco.csod.com/ux/ats/careersite/1/home/requisition/1006?c=unco&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-11-28",
+"last_seen": "2026-11-29",
 "first_seen": "2026-11-20"
 },
 {
@@ -13380,7 +13434,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://unco.csod.com/ux/ats/careersite/1/home/requisition/1007?c=unco&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-11-28",
+"last_seen": "2026-11-29",
 "first_seen": "2026-11-20"
 },
 {
@@ -13398,7 +13452,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://unco.csod.com/ux/ats/careersite/1/home/requisition/1004?c=unco&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-11-28",
+"last_seen": "2026-11-29",
 "first_seen": "2026-11-20"
 },
 {
@@ -13416,7 +13470,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://unco.csod.com/ux/ats/careersite/1/home/requisition/1005?c=unco&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-11-28",
+"last_seen": "2026-11-29",
 "first_seen": "2026-11-20"
 },
 {
@@ -13434,7 +13488,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://unco.csod.com/ux/ats/careersite/1/home/requisition/1009?c=unco&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-11-28",
+"last_seen": "2026-11-29",
 "first_seen": "2026-11-20"
 },
 {
@@ -13452,7 +13506,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://unco.csod.com/ux/ats/careersite/1/home/requisition/1008?c=unco&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-11-28",
+"last_seen": "2026-11-29",
 "first_seen": "2026-11-20"
 },
 {
@@ -13470,7 +13524,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://unco.csod.com/ux/ats/careersite/1/home/requisition/968?c=unco&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-11-28",
+"last_seen": "2026-11-29",
 "first_seen": "2026-11-20"
 },
 {
@@ -13488,7 +13542,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://unco.csod.com/ux/ats/careersite/1/home/requisition/969?c=unco&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-11-28",
+"last_seen": "2026-11-29",
 "first_seen": "2026-11-20"
 },
 {
@@ -13506,7 +13560,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://unco.csod.com/ux/ats/careersite/1/home/requisition/941?c=unco&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-11-28",
+"last_seen": "2026-11-29",
 "first_seen": "2026-11-20"
 },
 {
@@ -13524,7 +13578,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://unco.csod.com/ux/ats/careersite/1/home/requisition/1003?c=unco&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-11-28",
+"last_seen": "2026-11-29",
 "first_seen": "2026-11-20"
 },
 {
@@ -13542,7 +13596,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://unco.csod.com/ux/ats/careersite/1/home/requisition/990?c=unco&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-11-28",
+"last_seen": "2026-11-29",
 "first_seen": "2026-11-20"
 },
 {
@@ -13560,7 +13614,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://unco.csod.com/ux/ats/careersite/1/home/requisition/1002?c=unco&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-11-28",
+"last_seen": "2026-11-29",
 "first_seen": "2026-11-20"
 },
 {
@@ -13578,7 +13632,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://unco.csod.com/ux/ats/careersite/1/home/requisition/1010?c=unco&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-11-28",
+"last_seen": "2026-11-29",
 "first_seen": "2026-11-20"
 },
 {
@@ -13596,7 +13650,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://unco.csod.com/ux/ats/careersite/1/home/requisition/992?c=unco&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-11-28",
+"last_seen": "2026-11-29",
 "first_seen": "2026-11-20"
 },
 {
@@ -13614,7 +13668,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://unco.csod.com/ux/ats/careersite/1/home/requisition/937?c=unco&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-11-28",
+"last_seen": "2026-11-29",
 "first_seen": "2026-11-20"
 },
 {
@@ -13632,7 +13686,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://unco.csod.com/ux/ats/careersite/1/home/requisition/935?c=unco&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-11-28",
+"last_seen": "2026-11-29",
 "first_seen": "2026-11-20"
 },
 {
@@ -13650,7 +13704,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://unco.csod.com/ux/ats/careersite/1/home/requisition/970?c=unco&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-11-28",
+"last_seen": "2026-11-29",
 "first_seen": "2026-11-20"
 },
 {
@@ -13668,7 +13722,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://unco.csod.com/ux/ats/careersite/1/home/requisition/947?c=unco&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-11-28",
+"last_seen": "2026-11-29",
 "first_seen": "2026-11-20"
 },
 {
@@ -13686,7 +13740,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://unco.csod.com/ux/ats/careersite/1/home/requisition/958?c=unco&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-11-28",
+"last_seen": "2026-11-29",
 "first_seen": "2026-11-20"
 },
 {
@@ -13704,7 +13758,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://unco.csod.com/ux/ats/careersite/1/home/requisition/959?c=unco&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-11-28",
+"last_seen": "2026-11-29",
 "first_seen": "2026-11-20"
 },
 {
@@ -13722,7 +13776,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://unco.csod.com/ux/ats/careersite/1/home/requisition/960?c=unco&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-11-28",
+"last_seen": "2026-11-29",
 "first_seen": "2026-11-20"
 },
 {
@@ -13740,7 +13794,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://unco.csod.com/ux/ats/careersite/1/home/requisition/1016?c=unco&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-11-28",
+"last_seen": "2026-11-29",
 "first_seen": "2026-11-20"
 },
 {
@@ -13758,7 +13812,7 @@
 "via": "Aims Community College",
 "direct": true,
 "source": "Employer sites",
-"last_seen": "2026-11-27",
+"last_seen": "2026-11-29",
 "first_seen": "2026-11-26"
 },
 {
@@ -13776,7 +13830,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://psdschools.schoolspring.com/?jobid=5756069&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-11-28",
+"last_seen": "2026-11-29",
 "first_seen": "2026-11-20"
 },
 {
@@ -13794,7 +13848,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://psdschools.schoolspring.com/?jobid=5756070&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-11-28",
+"last_seen": "2026-11-29",
 "first_seen": "2026-11-20"
 },
 {
@@ -13812,7 +13866,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://psdschools.schoolspring.com/?jobid=5756068&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-11-28",
+"last_seen": "2026-11-29",
 "first_seen": "2026-11-20"
 },
 {
@@ -13830,7 +13884,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://psdschools.schoolspring.com/?jobid=5756071&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-11-28",
+"last_seen": "2026-11-29",
 "first_seen": "2026-11-20"
 },
 {
@@ -13848,7 +13902,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://psdschools.schoolspring.com/?jobid=5756063&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-11-28",
+"last_seen": "2026-11-29",
 "first_seen": "2026-11-20"
 },
 {
@@ -13866,7 +13920,7 @@
 "via": "Aims Community College",
 "direct": true,
 "source": "Employer sites",
-"last_seen": "2026-11-27",
+"last_seen": "2026-11-29",
 "first_seen": "2026-11-26"
 },
 {
@@ -13884,7 +13938,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://unco.csod.com/ux/ats/careersite/1/home/requisition/999?c=unco&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-11-28",
+"last_seen": "2026-11-29",
 "first_seen": "2026-11-20"
 },
 {
@@ -13902,7 +13956,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://unco.csod.com/ux/ats/careersite/1/home/requisition/983?c=unco&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-11-28",
+"last_seen": "2026-11-29",
 "first_seen": "2026-11-20"
 },
 {
@@ -13920,7 +13974,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://unco.csod.com/ux/ats/careersite/1/home/requisition/961?c=unco&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-11-28",
+"last_seen": "2026-11-29",
 "first_seen": "2026-11-20"
 },
 {
@@ -13938,7 +13992,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://unco.csod.com/ux/ats/careersite/1/home/requisition/993?c=unco&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-11-28",
+"last_seen": "2026-11-29",
 "first_seen": "2026-11-20"
 },
 {
@@ -13956,7 +14010,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://unco.csod.com/ux/ats/careersite/1/home/requisition/963?c=unco&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-11-28",
+"last_seen": "2026-11-29",
 "first_seen": "2026-11-20"
 },
 {
@@ -13974,7 +14028,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://unco.csod.com/ux/ats/careersite/1/home/requisition/964?c=unco&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-11-28",
+"last_seen": "2026-11-29",
 "first_seen": "2026-11-20"
 },
 {
@@ -13992,7 +14046,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://unco.csod.com/ux/ats/careersite/1/home/requisition/945?c=unco&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-11-28",
+"last_seen": "2026-11-29",
 "first_seen": "2026-11-20"
 },
 {
@@ -14010,7 +14064,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://unco.csod.com/ux/ats/careersite/1/home/requisition/1000?c=unco&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-11-28",
+"last_seen": "2026-11-29",
 "first_seen": "2026-11-20"
 },
 {
@@ -14028,7 +14082,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://unco.csod.com/ux/ats/careersite/1/home/requisition/962?c=unco&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-11-28",
+"last_seen": "2026-11-29",
 "first_seen": "2026-11-20"
 },
 {
@@ -14046,7 +14100,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://unco.csod.com/ux/ats/careersite/1/home/requisition/998?c=unco&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-11-28",
+"last_seen": "2026-11-29",
 "first_seen": "2026-11-20"
 },
 {
@@ -14064,7 +14118,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://unco.csod.com/ux/ats/careersite/1/home/requisition/997?c=unco&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-11-28",
+"last_seen": "2026-11-29",
 "first_seen": "2026-11-20"
 },
 {
@@ -14082,7 +14136,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://unco.csod.com/ux/ats/careersite/1/home/requisition/989?c=unco&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-11-28",
+"last_seen": "2026-11-29",
 "first_seen": "2026-11-20"
 },
 {
@@ -14100,7 +14154,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://unco.csod.com/ux/ats/careersite/1/home/requisition/984?c=unco&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-11-28",
+"last_seen": "2026-11-29",
 "first_seen": "2026-11-20"
 },
 {
@@ -14118,7 +14172,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://unco.csod.com/ux/ats/careersite/1/home/requisition/991?c=unco&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-11-28",
+"last_seen": "2026-11-29",
 "first_seen": "2026-11-20"
 },
 {
@@ -14136,7 +14190,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://unco.csod.com/ux/ats/careersite/1/home/requisition/988?c=unco&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-11-28",
+"last_seen": "2026-11-29",
 "first_seen": "2026-11-20"
 },
 {
@@ -14154,7 +14208,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://unco.csod.com/ux/ats/careersite/1/home/requisition/944?c=unco&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-11-28",
+"last_seen": "2026-11-29",
 "first_seen": "2026-11-20"
 },
 {
@@ -14172,7 +14226,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://unco.csod.com/ux/ats/careersite/1/home/requisition/965?c=unco&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-11-28",
+"last_seen": "2026-11-29",
 "first_seen": "2026-11-20"
 },
 {
@@ -14190,7 +14244,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://unco.csod.com/ux/ats/careersite/1/home/requisition/981?c=unco&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-11-28",
+"last_seen": "2026-11-29",
 "first_seen": "2026-11-20"
 },
 {
@@ -14208,7 +14262,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://unco.csod.com/ux/ats/careersite/1/home/requisition/979?c=unco&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-11-28",
+"last_seen": "2026-11-29",
 "first_seen": "2026-11-20"
 },
 {
@@ -14226,7 +14280,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://unco.csod.com/ux/ats/careersite/1/home/requisition/980?c=unco&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-11-28",
+"last_seen": "2026-11-29",
 "first_seen": "2026-11-20"
 },
 {
@@ -14244,7 +14298,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://unco.csod.com/ux/ats/careersite/1/home/requisition/982?c=unco&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-11-28",
+"last_seen": "2026-11-29",
 "first_seen": "2026-11-20"
 },
 {
@@ -14262,7 +14316,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://unco.csod.com/ux/ats/careersite/1/home/requisition/986?c=unco&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-11-28",
+"last_seen": "2026-11-29",
 "first_seen": "2026-11-20"
 },
 {
@@ -14280,7 +14334,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://unco.csod.com/ux/ats/careersite/1/home/requisition/987?c=unco&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-11-28",
+"last_seen": "2026-11-29",
 "first_seen": "2026-11-20"
 },
 {
@@ -14298,7 +14352,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://unco.csod.com/ux/ats/careersite/1/home/requisition/994?c=unco&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-11-28",
+"last_seen": "2026-11-29",
 "first_seen": "2026-11-20"
 },
 {
@@ -14316,7 +14370,7 @@
 "via": "Aims Community College",
 "direct": true,
 "source": "Employer sites",
-"last_seen": "2026-11-27",
+"last_seen": "2026-11-29",
 "first_seen": "2026-11-26"
 },
 {
@@ -14334,7 +14388,7 @@
 "via": "Aims Community College",
 "direct": true,
 "source": "Employer sites",
-"last_seen": "2026-11-27",
+"last_seen": "2026-11-29",
 "first_seen": "2026-11-26"
 },
 {
@@ -14352,7 +14406,7 @@
 "via": "Aims Community College",
 "direct": true,
 "source": "Employer sites",
-"last_seen": "2026-11-27",
+"last_seen": "2026-11-29",
 "first_seen": "2026-11-26"
 },
 {
@@ -14370,7 +14424,7 @@
 "via": "Aims Community College",
 "direct": true,
 "source": "Employer sites",
-"last_seen": "2026-11-27",
+"last_seen": "2026-11-29",
 "first_seen": "2026-11-26"
 },
 {
@@ -14388,7 +14442,7 @@
 "via": "Aims Community College",
 "direct": true,
 "source": "Employer sites",
-"last_seen": "2026-11-27",
+"last_seen": "2026-11-29",
 "first_seen": "2026-11-26"
 },
 {
@@ -14406,7 +14460,7 @@
 "via": "Aims Community College",
 "direct": true,
 "source": "Employer sites",
-"last_seen": "2026-11-27",
+"last_seen": "2026-11-29",
 "first_seen": "2026-11-26"
 },
 {
@@ -14424,7 +14478,7 @@
 "via": "Aims Community College",
 "direct": true,
 "source": "Employer sites",
-"last_seen": "2026-11-27",
+"last_seen": "2026-11-29",
 "first_seen": "2026-11-26"
 },
 {
@@ -14442,7 +14496,7 @@
 "via": "Aims Community College",
 "direct": true,
 "source": "Employer sites",
-"last_seen": "2026-11-27",
+"last_seen": "2026-11-29",
 "first_seen": "2026-11-26"
 },
 {
@@ -14460,7 +14514,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://unco.csod.com/ux/ats/careersite/1/home/requisition/971?c=unco&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-11-28",
+"last_seen": "2026-11-29",
 "first_seen": "2026-11-20"
 },
 {
@@ -14478,7 +14532,7 @@
 "via": "Aims Community College",
 "direct": true,
 "source": "Employer sites",
-"last_seen": "2026-11-27",
+"last_seen": "2026-11-29",
 "first_seen": "2026-11-26"
 },
 {
@@ -14496,7 +14550,7 @@
 "via": "Aims Community College",
 "direct": true,
 "source": "Employer sites",
-"last_seen": "2026-11-27",
+"last_seen": "2026-11-29",
 "first_seen": "2026-11-26"
 },
 {
@@ -14514,7 +14568,7 @@
 "via": "Aims Community College",
 "direct": true,
 "source": "Employer sites",
-"last_seen": "2026-11-27",
+"last_seen": "2026-11-29",
 "first_seen": "2026-11-26"
 },
 {
@@ -14532,7 +14586,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://www.applitrack.com/greeley/onlineapp/default.aspx?AppliTrackJobId=15736&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-11-28",
+"last_seen": "2026-11-29",
 "first_seen": "2026-11-20"
 },
 {
@@ -14550,7 +14604,7 @@
 "via": "Aims Community College",
 "direct": true,
 "source": "Employer sites",
-"last_seen": "2026-11-27",
+"last_seen": "2026-11-29",
 "first_seen": "2026-11-26"
 },
 {
@@ -14568,7 +14622,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://psdschools.schoolspring.com/?jobid=5510742&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-11-28",
+"last_seen": "2026-11-29",
 "first_seen": "2026-11-20"
 },
 {
@@ -14586,7 +14640,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://psdschools.schoolspring.com/?jobid=5510732&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-11-28",
+"last_seen": "2026-11-29",
 "first_seen": "2026-11-20"
 },
 {
@@ -14604,7 +14658,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://psdschools.schoolspring.com/?jobid=5510685&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-11-28",
+"last_seen": "2026-11-29",
 "first_seen": "2026-11-20"
 },
 {
@@ -14622,7 +14676,7 @@
 "via": "Aims Community College",
 "direct": true,
 "source": "Employer sites",
-"last_seen": "2026-11-27",
+"last_seen": "2026-11-29",
 "first_seen": "2026-11-26"
 },
 {
@@ -14640,7 +14694,7 @@
 "via": "Aims Community College",
 "direct": true,
 "source": "Employer sites",
-"last_seen": "2026-11-27",
+"last_seen": "2026-11-29",
 "first_seen": "2026-11-26"
 },
 {
@@ -14658,7 +14712,7 @@
 "via": "Aims Community College",
 "direct": true,
 "source": "Employer sites",
-"last_seen": "2026-11-27",
+"last_seen": "2026-11-29",
 "first_seen": "2026-11-26"
 },
 {
@@ -14676,7 +14730,7 @@
 "via": "Aims Community College",
 "direct": true,
 "source": "Employer sites",
-"last_seen": "2026-11-27",
+"last_seen": "2026-11-29",
 "first_seen": "2026-11-26"
 },
 {
@@ -14694,7 +14748,7 @@
 "via": "Aims Community College",
 "direct": true,
 "source": "Employer sites",
-"last_seen": "2026-11-27",
+"last_seen": "2026-11-29",
 "first_seen": "2026-11-26"
 },
 {
@@ -14712,7 +14766,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://www.applitrack.com/greeley/onlineapp/default.aspx?AppliTrackJobId=15323&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-11-28",
+"last_seen": "2026-11-29",
 "first_seen": "2026-11-20"
 },
 {
@@ -14730,7 +14784,7 @@
 "via": "Aims Community College",
 "direct": true,
 "source": "Employer sites",
-"last_seen": "2026-11-27",
+"last_seen": "2026-11-29",
 "first_seen": "2026-11-26"
 },
 {
@@ -14748,7 +14802,7 @@
 "via": "Aims Community College",
 "direct": true,
 "source": "Employer sites",
-"last_seen": "2026-11-27",
+"last_seen": "2026-11-29",
 "first_seen": "2026-11-26"
 },
 {
@@ -14766,7 +14820,7 @@
 "via": "Aims Community College",
 "direct": true,
 "source": "Employer sites",
-"last_seen": "2026-11-27",
+"last_seen": "2026-11-29",
 "first_seen": "2026-11-26"
 },
 {
@@ -14784,7 +14838,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://unco.csod.com/ux/ats/careersite/1/home/requisition/655?c=unco&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-11-28",
+"last_seen": "2026-11-29",
 "first_seen": "2026-11-20"
 },
 {
@@ -14802,7 +14856,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://fcgov.csod.com/ux/ats/careersite/12/home/requisition/8002?c=fcgov&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-11-28",
+"last_seen": "2026-11-29",
 "first_seen": "2026-11-20"
 },
 {
@@ -14820,7 +14874,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://fcgov.csod.com/ux/ats/careersite/12/home/requisition/7826?c=fcgov&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-11-28",
+"last_seen": "2026-11-29",
 "first_seen": "2026-11-20"
 },
 {
@@ -14838,7 +14892,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://www.applitrack.com/greeley/onlineapp/default.aspx?AppliTrackJobId=14397&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-11-28",
+"last_seen": "2026-11-29",
 "first_seen": "2026-11-20"
 },
 {
@@ -14856,7 +14910,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://www.applitrack.com/greeley/onlineapp/default.aspx?AppliTrackJobId=14348&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-11-28",
+"last_seen": "2026-11-29",
 "first_seen": "2026-11-20"
 },
 {
@@ -14874,7 +14928,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://fcgov.csod.com/ux/ats/careersite/12/home/requisition/7491?c=fcgov&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-11-28",
+"last_seen": "2026-11-29",
 "first_seen": "2026-11-20"
 },
 {
@@ -14892,7 +14946,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://fcgov.csod.com/ux/ats/careersite/12/home/requisition/7493?c=fcgov&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-11-28",
+"last_seen": "2026-11-29",
 "first_seen": "2026-11-20"
 },
 {
@@ -14910,7 +14964,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://fcgov.csod.com/ux/ats/careersite/12/home/requisition/5832?c=fcgov&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-11-28",
+"last_seen": "2026-11-29",
 "first_seen": "2026-11-20"
 },
 {
@@ -14928,7 +14982,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://www.applitrack.com/greeley/onlineapp/default.aspx?AppliTrackJobId=11227&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-11-28",
+"last_seen": "2026-11-29",
 "first_seen": "2026-11-20"
 },
 {
@@ -14946,7 +15000,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://www.applitrack.com/greeley/onlineapp/default.aspx?AppliTrackJobId=10151&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-11-28",
+"last_seen": "2026-11-29",
 "first_seen": "2026-11-20"
 },
 {
@@ -14964,7 +15018,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://www.applitrack.com/greeley/onlineapp/default.aspx?AppliTrackJobId=7530&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-11-28",
+"last_seen": "2026-11-29",
 "first_seen": "2026-11-20"
 }
 ]
