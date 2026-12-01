@@ -1,15 +1,15 @@
 {
-"updated": "2026-11-30T05:38-07:00",
+"updated": "2026-12-01T06:38-07:00",
 "sources": {
 "Employer sites": {
 "ok": true,
-"count": 356,
-"ran": "2026-11-30"
+"count": 278,
+"ran": "2026-12-01"
 },
 "Google Jobs": {
-"ok": true,
 "count": 151,
-"ran": "2026-11-30"
+"ran": "2026-11-30",
+"skipped": "only runs Mondays and Thursdays (free plan)"
 }
 },
 "serpapi_usage": {
@@ -46,6 +46,24 @@
 ],
 "jobs": [
 {
+"id": "cfb07e513973",
+"title": "Patient Specialist",
+"company": "Sunrise Community Health",
+"town": "Greeley",
+"type": "Full time",
+"category": "Healthcare",
+"pay": "$19.11–$25.29/hr",
+"pay_sort": 52603.2,
+"posted": "2026-12-01",
+"description": "",
+"via": "Sunrise Community Health",
+"direct": true,
+"source": "Employer sites",
+"apply_url": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=a70b4e51-0f48-41f7-bde6-f9a90b335781&ccId=19000101_000001&lang=en_US&jobId=971234&utm_source=scoutandtell&utm_medium=jobboard",
+"last_seen": "2026-12-01",
+"first_seen": "2026-12-01"
+},
+{
 "id": "d91579fd5ebd",
 "title": "Retail Operations Associate",
 "company": "Target",
@@ -62,6 +80,60 @@
 "source": "Google Jobs",
 "last_seen": "2026-11-30",
 "first_seen": "2026-11-30"
+},
+{
+"id": "f292231792ae",
+"title": "Manager, Network Engineering",
+"company": "City of Fort Collins",
+"town": "Fort Collins",
+"type": "",
+"category": "Office & Admin",
+"pay": "",
+"pay_sort": 0,
+"posted": "2026-11-30",
+"description": "Job Summary This manager directs the engineering, reliability and security of the broadband network by applying advanced knowledge of network architecture, fiber-optic transport, data routing and cybersecurity principles. The position resolves complex and varied challenges, developing new approaches to capacity, resilience and technology lifecycle needs where established procedures do not exist. It makes operational decisions on network design, standards, staffing, vendor selection and budget within approved organizational strategy, and recommends longer-term investments to senior leadership…",
+"via": "City of Fort Collins",
+"direct": true,
+"source": "Employer sites",
+"apply_url": "https://fcgov.csod.com/ux/ats/careersite/12/home/requisition/8689?c=fcgov&utm_source=scoutandtell&utm_medium=jobboard",
+"last_seen": "2026-12-01",
+"first_seen": "2026-12-01"
+},
+{
+"id": "51c86a3c7914",
+"title": "LC Stage Hand",
+"company": "City of Fort Collins",
+"town": "Fort Collins",
+"type": "",
+"category": "Hospitality & Tourism",
+"pay": "",
+"pay_sort": 0,
+"posted": "2026-11-30",
+"description": "SUMMARY: Under the direction of the Lincoln Center Theater Operations Manager , Production Coordinators and House Leads, assists during work calls for load in and load out of large professional touring shows. Duties may expand to technical support for local bookings or running crew positions. Essential Duties: Stage Hands perform duties in support of backstage technical services. Assignments in areas of specialization and experience may be accommodated. · Light crew works with the House Lead Technician or Touring Master Electrician in hang, focus, operation and maintenance of house light plot…",
+"via": "City of Fort Collins",
+"direct": true,
+"source": "Employer sites",
+"apply_url": "https://fcgov.csod.com/ux/ats/careersite/12/home/requisition/8714?c=fcgov&utm_source=scoutandtell&utm_medium=jobboard",
+"last_seen": "2026-12-01",
+"first_seen": "2026-12-01"
+},
+{
+"id": "0c0f561626f4",
+"title": "Custodian Night Lead High School-Fossil Ridge High School",
+"company": "Poudre School District",
+"town": "Fort Collins",
+"type": "",
+"category": "Education & Childcare",
+"pay": "",
+"pay_sort": 0,
+"posted": "2026-11-30",
+"description": "",
+"via": "Poudre School District",
+"direct": true,
+"source": "Employer sites",
+"apply_url": "https://psdschools.schoolspring.com/?jobid=6004384&utm_source=scoutandtell&utm_medium=jobboard",
+"last_seen": "2026-12-01",
+"first_seen": "2026-12-01"
 },
 {
 "id": "67bc71a3247b",
@@ -1252,24 +1324,6 @@
 "first_seen": "2026-11-30"
 },
 {
-"title": "Botany Subject Matter Expert - Fort Polk, LA",
-"company": "Colorado State University",
-"town": "Fort Collins",
-"type": "Full time",
-"category": "Government & Public Service",
-"pay": "$50k–$60k/yr",
-"pay_sort": 60000.0,
-"posted": "2026-11-26",
-"description": "Job Description The Botany Subject Matter Expert (SME) position is a Center for Environmental Management of Military Lands (CEMML) Team member and Colorado State University employee who is stationed at Fort Polk Louisiana. Fort Polk is located in west-central Louisiana among the longleaf pine forests of the Kisatchie National Forest. In this role, the Botany SME position serves as a member of the CEMML team, acting as an independent cooperator providing support for botany fieldwork, database management, and the development and submission of deliverables. This position will support the…",
-"apply_url": "https://csusystem.wd12.myworkdayjobs.com/fortcollins_careers/job/Leesville-LA/Botany-Subject-Matter-Expert---Fort-Polk--LA_R2026107954?utm_source=scoutandtell&utm_medium=jobboard",
-"id": "e88648c3621f",
-"via": "Colorado State University",
-"direct": true,
-"source": "Employer sites",
-"last_seen": "2026-11-28",
-"first_seen": "2026-11-27"
-},
-{
 "id": "e582ba763c34",
 "title": "Babysitter Needed for my Children",
 "company": "Care.com",
@@ -2242,6 +2296,24 @@
 "first_seen": "2026-11-26"
 },
 {
+"id": "4ce5ccb1b3fd",
+"title": "Rep II, Customer Support (Parking Services)",
+"company": "City of Fort Collins",
+"town": "Fort Collins",
+"type": "Full time",
+"category": "Government & Public Service",
+"pay": "",
+"pay_sort": 0,
+"posted": "2026-11-24",
+"description": "Job Summary The City of Fort Collins is seeking a Rep II, Customer Support to join our Parking Services department. This is a full-time salaried position with the City with an anticipated hiring salary range of 43,000-52,000 a year! The Customer Support Representative will serve as the primary point of contact for customers seeking assistance with parking-related inquiries and services. Your responsibilities include addressing customer concerns via phone, email, and in-person interactions, providing accurate information about parking locations, rates, and regulations, and resolving issues…",
+"via": "City of Fort Collins",
+"direct": true,
+"source": "Employer sites",
+"apply_url": "https://fcgov.csod.com/ux/ats/careersite/12/home/requisition/8708?c=fcgov&utm_source=scoutandtell&utm_medium=jobboard",
+"last_seen": "2026-12-01",
+"first_seen": "2026-12-01"
+},
+{
 "id": "8b20264600b4",
 "title": "RESTAURANT LINE COOKS AND PREP COOKS",
 "company": "Texas Roadhouse",
@@ -2364,7 +2436,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://fcgov.csod.com/ux/ats/careersite/12/home/requisition/8705?c=fcgov&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-11-30",
+"last_seen": "2026-12-01",
 "first_seen": "2026-11-25"
 },
 {
@@ -2579,8 +2651,8 @@
 "via": "Salud Family Health",
 "direct": true,
 "source": "Employer sites",
-"apply_url": "https://jobs.smartrecruiters.com/SaludFamilyHealthCenters/744000163342679?utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-11-30",
+"apply_url": "https://jobs.smartrecruiters.com/SaludFamilyHealthCenters/744000164372669?utm_source=scoutandtell&utm_medium=jobboard",
+"last_seen": "2026-12-01",
 "first_seen": "2026-11-24"
 },
 {
@@ -2598,7 +2670,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://fcgov.csod.com/ux/ats/careersite/12/home/requisition/8709?c=fcgov&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-11-30",
+"last_seen": "2026-12-01",
 "first_seen": "2026-11-25"
 },
 {
@@ -2796,7 +2868,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://fcgov.csod.com/ux/ats/careersite/12/home/requisition/8703?c=fcgov&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-11-30",
+"last_seen": "2026-12-01",
 "first_seen": "2026-11-24"
 },
 {
@@ -2850,7 +2922,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://www.applitrack.com/greeley/onlineapp/default.aspx?AppliTrackJobId=16186&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-11-30",
+"last_seen": "2026-12-01",
 "first_seen": "2026-11-24"
 },
 {
@@ -2868,7 +2940,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://www.applitrack.com/greeley/onlineapp/default.aspx?AppliTrackJobId=16185&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-11-30",
+"last_seen": "2026-12-01",
 "first_seen": "2026-11-24"
 },
 {
@@ -2922,7 +2994,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://fcgov.csod.com/ux/ats/careersite/12/home/requisition/8707?c=fcgov&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-11-30",
+"last_seen": "2026-12-01",
 "first_seen": "2026-11-24"
 },
 {
@@ -3426,7 +3498,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://psdschools.schoolspring.com/?jobid=6000222&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-11-30",
+"last_seen": "2026-12-01",
 "first_seen": "2026-11-23"
 },
 {
@@ -3750,7 +3822,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://psdschools.schoolspring.com/?jobid=5911338&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-11-30",
+"last_seen": "2026-12-01",
 "first_seen": "2026-11-24"
 },
 {
@@ -3768,7 +3840,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://psdschools.schoolspring.com/?jobid=5982972&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-11-30",
+"last_seen": "2026-12-01",
 "first_seen": "2026-11-24"
 },
 {
@@ -3822,7 +3894,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://psdschools.schoolspring.com/?jobid=5996229&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-11-30",
+"last_seen": "2026-12-01",
 "first_seen": "2026-11-23"
 },
 {
@@ -3840,7 +3912,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://psdschools.schoolspring.com/?jobid=6001482&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-11-30",
+"last_seen": "2026-12-01",
 "first_seen": "2026-11-24"
 },
 {
@@ -3858,7 +3930,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://psdschools.schoolspring.com/?jobid=6001470&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-11-30",
+"last_seen": "2026-12-01",
 "first_seen": "2026-11-24"
 },
 {
@@ -4978,24 +5050,6 @@
 "first_seen": "2026-11-26"
 },
 {
-"title": "UAV Pilot / Instructor",
-"company": "Colorado State University",
-"town": "Fort Collins",
-"type": "Part time",
-"category": "Healthcare",
-"pay": "",
-"pay_sort": 0,
-"posted": "2026-11-20",
-"description": "Job Description Job Description Summary This position serves as both a UAV pilot and part-time instructor supporting flight line and classroom education on an as-needed basis for our UAV Summer Programs and vocational education seminars across Colorado. Full Consideration date: November 5, 2026 Learn More about the CSU Drone Center here: https://dronecenter.colostate.edu/ Essential Job Duties: Assist in flight line instruction, logistics and program support. Deliver Drone Center curriculum to a wide variety of clients and students pursuant to the CSU and WSCOE mission. Pilot UAV systems in a…",
-"apply_url": "https://csusystem.wd12.myworkdayjobs.com/fortcollins_careers/job/Fort-Collins-CO/UAV-Pilot---Instructor_R2026108417?utm_source=scoutandtell&utm_medium=jobboard",
-"id": "c051d9134832",
-"via": "Colorado State University",
-"direct": true,
-"source": "Employer sites",
-"last_seen": "2026-11-28",
-"first_seen": "2026-11-21"
-},
-{
 "id": "89ad7912435b",
 "title": "Server - Part-Time",
 "company": "Spectrum Retirement Communities, LLC",
@@ -5174,42 +5228,6 @@
 "source": "Google Jobs",
 "last_seen": "2026-11-23",
 "first_seen": "2026-11-23"
-},
-{
-"title": "Research Associate II: Bison Herd Manager",
-"company": "Colorado State University",
-"town": "Fort Collins",
-"type": "Full time",
-"category": "Office & Admin",
-"pay": "$57k–$65k/yr",
-"pay_sort": 65000.0,
-"posted": "2026-11-20",
-"description": "Job Description Position Summary: This position will manage bison and facilities to support research, teaching, and outreach. Primary responsibilities are to manage and coordinate daily care of and operations for the bison herd on the Foothills Campus of CSU, at Soapstone Prairie Natural Area, and a ranch in northern Colorado. This person will be required to maintain the general Institutional Animal Care and Use Committee (IACUC) protocol for animal care as well as enforce IACUC accepted standards for ongoing research protocols. The RA II will oversee and maintain facilities and equipment…",
-"apply_url": "https://csusystem.wd12.myworkdayjobs.com/fortcollins_careers/job/Fort-Collins-CO/Research-Associate-II--Bison-Herd-Manager_R2026107995?utm_source=scoutandtell&utm_medium=jobboard",
-"id": "4fb83f4d7ad6",
-"via": "Colorado State University",
-"direct": true,
-"source": "Employer sites",
-"last_seen": "2026-11-28",
-"first_seen": "2026-11-20"
-},
-{
-"title": "Radiology Technologist - R.T.",
-"company": "Colorado State University",
-"town": "Fort Collins",
-"type": "Full time",
-"category": "Healthcare",
-"pay": "$72k–$82k/yr",
-"pay_sort": 82000.0,
-"posted": "2026-11-20",
-"description": "Job Description Position Summary: The Radiology Technologist — R.T. provides specialized diagnostic imaging support within the Veterinary Diagnostic Imaging section by performing radiographic exams, assisting with fluoroscopic procedures, and ensuring high-quality imaging for clinical care and teaching. The position coordinates patient scheduling maintains imaging systems and records and collaborates with clinicians to support accurate diagnosis and treatment planning. This role also contributes to the hospital’s educational mission by training students, residents, and staff in radiology…",
-"apply_url": "https://csusystem.wd12.myworkdayjobs.com/fortcollins_careers/job/Fort-Collins-CO/Radiology-Technologist---RT_R2026103064?utm_source=scoutandtell&utm_medium=jobboard",
-"id": "b4eb3f93c4d3",
-"via": "Colorado State University",
-"direct": true,
-"source": "Employer sites",
-"last_seen": "2026-11-28",
-"first_seen": "2026-11-20"
 },
 {
 "title": "Principal Product Manager, AI Inference and Agentic Platform",
@@ -5392,24 +5410,6 @@
 "first_seen": "2026-11-23"
 },
 {
-"title": "Government Sales Manager",
-"company": "Woodward",
-"town": "Fort Collins",
-"type": "Full time",
-"category": "Healthcare",
-"pay": "",
-"pay_sort": 0,
-"posted": "2026-11-20",
-"description": "Woodward is committed to creating a great workplace for all team members. Our company and its members are committed to acting with integrity, being respectful and accountable to one another, and staying humble and driven, while maintaining the highest professional and ethical standards. We are steadfastly committed to attracting the best talent across our communities creating a rewarding workplace. Together we are fulfilling our purpose to design and deliver energy control solutions our partners count on to power a clean future. Woodward supports our members’ wellbeing and regularly…",
-"apply_url": "https://woodward.wd5.myworkdayjobs.com/woodward/job/Rockford---Loves-Park-Campus-LPC/Government-Sales-Manager_JR114455-1?utm_source=scoutandtell&utm_medium=jobboard",
-"id": "6807db07f177",
-"via": "Woodward",
-"direct": true,
-"source": "Employer sites",
-"last_seen": "2026-11-28",
-"first_seen": "2026-11-28"
-},
-{
 "id": "7b296c9fa777",
 "title": "General Manager - Restaurant",
 "company": "LS Solutions",
@@ -5444,24 +5444,6 @@
 "source": "Google Jobs",
 "last_seen": "2026-11-26",
 "first_seen": "2026-11-26"
-},
-{
-"title": "Financial Research Project Manager (Level I, II or III) - College of Engineering",
-"company": "Colorado State University",
-"town": "Fort Collins",
-"type": "Full time",
-"category": "Office & Admin",
-"pay": "$71k–$73k/yr",
-"pay_sort": 72825.0,
-"posted": "2026-11-20",
-"description": "Job Description Position Summary: The Financial Research Project Manager (RPM) provides day-to-day budget management of a complex portfolio of scientific research projects working closely with college faculty and senior research scientists to coordinate multiple research projects. The RPM also plays a leading role in the preparation and submission of scientific proposals to external sponsors, including federal, state, and local government agencies, industry, and foundations. A successful RPM will be capable of coordinating complex expenditure planning for multiple research projects…",
-"apply_url": "https://csusystem.wd12.myworkdayjobs.com/fortcollins_careers/job/Fort-Collins-CO/Financial-Research-Project-Manager--Level-I--II-or-III----College-of-Engineering_R2026108559?utm_source=scoutandtell&utm_medium=jobboard",
-"id": "216059ecf8ec",
-"via": "Colorado State University",
-"direct": true,
-"source": "Employer sites",
-"last_seen": "2026-11-28",
-"first_seen": "2026-11-20"
 },
 {
 "id": "9d4d3bb68980",
@@ -5532,26 +5514,8 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://unco.csod.com/ux/ats/careersite/1/home/requisition/1123?c=unco&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-11-30",
+"last_seen": "2026-12-01",
 "first_seen": "2026-11-20"
-},
-{
-"title": "Electronics Spec III (Lead)",
-"company": "Colorado State University",
-"town": "Fort Collins",
-"type": "Full time",
-"category": "Trades & Construction",
-"pay": "$73k–$91k/yr",
-"pay_sort": 90666.0,
-"posted": "2026-11-20",
-"description": "Job Description The position is located Fort Collins, CO, working in the Facilities Management Department. This position has no formal supervisory authority. This full-time, non exempt position will be supervised by Mike Snead. Unit Statement Trades Maintenance Services exist to support Facilities Management, Administration Services Division, and Colorado State University strategic plans. To provide, within the limit of its allocated resources, quality trades maintenance services, which includes all structural, mechanical, and electrical systems, and small construction project management…",
-"apply_url": "https://csusystem.wd12.myworkdayjobs.com/fortcollins_careers/job/Fort-Collins-CO/Electronics-Spec-III--Lead-_R2026108504?utm_source=scoutandtell&utm_medium=jobboard",
-"id": "78a4cc8076d6",
-"via": "Colorado State University",
-"direct": true,
-"source": "Employer sites",
-"last_seen": "2026-11-28",
-"first_seen": "2026-11-21"
 },
 {
 "title": "Director II, CARE Case Management",
@@ -5590,42 +5554,6 @@
 "first_seen": "2026-11-23"
 },
 {
-"title": "Construction Engineering Program Director and Tenured Faculty Position",
-"company": "Colorado State University",
-"town": "Fort Collins",
-"type": "Full time",
-"category": "Trades & Construction",
-"pay": "$140k–$180k/yr",
-"pay_sort": 180000.0,
-"posted": "2026-11-20",
-"description": "Job Description Position Summary: The Department of Civil and Environmental Engineering (CEE) at Colorado State University (CSU) seeks a dynamic leader to become the founding Director of a new Bachelor of Science (BS) degree program in Construction Engineering. The position is a full-time appointment and is expected to be at the level of associate or full professor with tenure in the CEE Department. Colorado State University is building a Construction Engineering program that combines advanced management and business skillsets with technical engineering expertise. Our program has a robust…",
-"apply_url": "https://csusystem.wd12.myworkdayjobs.com/fortcollins_careers/job/Fort-Collins-CO/Construction-Engineering-Program-Director-and-Tenured-Faculty-Position_R2026108589?utm_source=scoutandtell&utm_medium=jobboard",
-"id": "1cf21a85a241",
-"via": "Colorado State University",
-"direct": true,
-"source": "Employer sites",
-"last_seen": "2026-11-28",
-"first_seen": "2026-11-20"
-},
-{
-"title": "Clinical Orthopedic Surgeon Part-time",
-"company": "Colorado State University",
-"town": "Fort Collins",
-"type": "Part time",
-"category": "Healthcare",
-"pay": "$150k–$160k/yr",
-"pay_sort": 160000.0,
-"posted": "2026-11-20",
-"description": "Job Description Position Summary: The Clinical Orthopedic Surgeon provides advanced surgical care for small animals utilizing state-of-the-art surgical and diagnostic technologies to diagnose, treat, and improve patient outcomes. This position is responsible for supervising patient and client care within the Small Animal Orthopedic Surgery Service, developing surgical treatment plans, making critical intraoperative decisions, interpreting diagnostic imaging in collaboration with specialists, and working closely with orthopedic surgery and medicine faculty to deliver comprehensive care. The…",
-"apply_url": "https://csusystem.wd12.myworkdayjobs.com/fortcollins_careers/job/Veterinary-Hospital-and-Education-Complex/Clinical-Orthopedic-Surgeon_R2026108473?utm_source=scoutandtell&utm_medium=jobboard",
-"id": "a83be0876544",
-"via": "Colorado State University",
-"direct": true,
-"source": "Employer sites",
-"last_seen": "2026-11-28",
-"first_seen": "2026-11-21"
-},
-{
 "id": "b72ce9ad08d2",
 "title": "Cafe Associate",
 "company": "Scheels All Sports, Inc.",
@@ -5662,42 +5590,6 @@
 "first_seen": "2026-11-20"
 },
 {
-"title": "Assistant Professor/Instructors - Open Pool",
-"company": "Colorado State University",
-"town": "Fort Collins",
-"type": "Part time",
-"category": "Office & Admin",
-"pay": "$25k–$35k/yr",
-"pay_sort": 35000.0,
-"posted": "2026-11-20",
-"description": "Job Description Position Summary: The Department of Food Science and Human Nutrition is seeking applications for a part-time instructor for the Food Science & Human Nutrition Program. Detailed information on the department is available on the Department Website: https://www.chhs.colostate.edu/fshn/ Salary Range: $25,000 to $35,000 annual - 0.5 FTE Essential Job Duties: Teach one or more courses in one of our three undergraduate programs. Assess student progress. Provide student feedback. Develop new course materials. Conditions of Employment: Pre-employment criminal background check (required…",
-"apply_url": "https://csusystem.wd12.myworkdayjobs.com/fortcollins_careers/job/Fort-Collins-CO/Assistant-Professor-Instructors---Open-Pool_R2026108831?utm_source=scoutandtell&utm_medium=jobboard",
-"id": "663fc0109043",
-"via": "Colorado State University",
-"direct": true,
-"source": "Employer sites",
-"last_seen": "2026-11-28",
-"first_seen": "2026-11-21"
-},
-{
-"title": "Assistant Professor (Tenure Track Faculty) Position – Construction Engineering",
-"company": "Colorado State University",
-"town": "Fort Collins",
-"type": "Full time",
-"category": "Trades & Construction",
-"pay": "$100k–$110k/yr",
-"pay_sort": 110000.0,
-"posted": "2026-11-20",
-"description": "Job Description Position Summary: The Department of Civil and Environmental Engineering (CEE) at Colorado State University (CSU) seeks a full-time tenure track faculty member at the rank of Assistant Professor in the newly developed Construction Engineering Bachelor of Science (BS) program and the existing Civil Engineering program. The successful candidate will develop an externally funded research program in construction engineering; teach technical, industry-focused undergraduate and graduate courses that prepare students for professional careers in the engineering or construction industry…",
-"apply_url": "https://csusystem.wd12.myworkdayjobs.com/fortcollins_careers/job/Fort-Collins-CO/Assistant-Professor--Tenure-Track-Faculty--Position---Construction-Engineering_R2026108578?utm_source=scoutandtell&utm_medium=jobboard",
-"id": "20b0e5f28db9",
-"via": "Colorado State University",
-"direct": true,
-"source": "Employer sites",
-"last_seen": "2026-11-28",
-"first_seen": "2026-11-21"
-},
-{
 "id": "c1f2281f58a9",
 "title": "Assembly Operator",
 "company": "Associated Thermoforming Inc",
@@ -5714,24 +5606,6 @@
 "source": "Google Jobs",
 "last_seen": "2026-11-26",
 "first_seen": "2026-11-26"
-},
-{
-"title": "AgNext Research Associate",
-"company": "Colorado State University",
-"town": "Fort Collins",
-"type": "Full time",
-"category": "Tech & Engineering",
-"pay": "$65k–$78k/yr",
-"pay_sort": 78000.0,
-"posted": "2026-11-20",
-"description": "Job Description Position Summary: The Precision Livestock Research and Feed Systems Specialist supports the planning, coordination, and execution of AgNext feedlot research trials at ARDEC, integrating animal science, feedlot management, precision livestock technologies, greenhouse gas measurement, and research data management. The role ensures compliance with research protocols and accurate collection and validation of data on feed intake, animal performance, methane emissions, and health outcomes. Responsibilities include operating, calibrating, and troubleshooting systems such as C-Lock…",
-"apply_url": "https://csusystem.wd12.myworkdayjobs.com/fortcollins_careers/job/Fort-Collins-CO/AgNext-Research-Associate_R2026108669?utm_source=scoutandtell&utm_medium=jobboard",
-"id": "853c773b6233",
-"via": "Colorado State University",
-"direct": true,
-"source": "Employer sites",
-"last_seen": "2026-11-28",
-"first_seen": "2026-11-20"
 },
 {
 "title": "Aerospace Strategic Capture and Engineering Sales Manager",
@@ -5752,42 +5626,6 @@
 "first_seen": "2026-11-28"
 },
 {
-"title": "Aerospace Propulsion Postdoctoral Fellow",
-"company": "Colorado State University",
-"town": "Fort Collins",
-"type": "Full time",
-"category": "Salons & Wellness",
-"pay": "$55k–$60k/yr",
-"pay_sort": 60000.0,
-"posted": "2026-11-20",
-"description": "Job Description Position Summary: The Postdoctoral Fellow will conduct advanced computational research in laser-matter interactions, nonequilibrium gas dynamics, and aerospace applications within the Aerospace Propulsion and Diagnostics Laboratory (APDL) at Colorado State University. The position will primarily support externally funded research involving the numerical modeling of laser-induced plasmas and continuous optical discharges, including energy deposition, plasma evolution, thermochemical nonequilibrium, and coupled thermal and fluid-dynamic processes. Additional research activities…",
-"apply_url": "https://csusystem.wd12.myworkdayjobs.com/fortcollins_careers/job/Fort-Collins-CO/Aerospace-Propulsion-Postdoctoral-Fellow_R2026108062?utm_source=scoutandtell&utm_medium=jobboard",
-"id": "dad7c7625882",
-"via": "Colorado State University",
-"direct": true,
-"source": "Employer sites",
-"last_seen": "2026-11-28",
-"first_seen": "2026-11-20"
-},
-{
-"title": "Academic Success Coordinator",
-"company": "Colorado State University",
-"town": "Fort Collins",
-"type": "Full time",
-"category": "Office & Admin",
-"pay": "$56k–$58k/yr",
-"pay_sort": 58000.0,
-"posted": "2026-11-20",
-"description": "Job Description Position Summary: The Department of Fish, Wildlife, and Conservation Biology (FWCB) seeks an Academic Success Coordinator to serve as a key member of its advising success team, providing high-quality academic advising, student success and career development instruction, outreach, communication, and student success assessment support for undergraduate students. This full-time, 12-month Administrative Professional position reports to the FWCB Undergraduate Program Coordinator and collaborates closely with the FWCB Advising Team, Curriculum Committee, faculty, and the Warner…",
-"apply_url": "https://csusystem.wd12.myworkdayjobs.com/fortcollins_careers/job/Fort-Collins-CO/Academic-Success-Coordinator_R2026107811?utm_source=scoutandtell&utm_medium=jobboard",
-"id": "583c7c74e72a",
-"via": "Colorado State University",
-"direct": true,
-"source": "Employer sites",
-"last_seen": "2026-11-28",
-"first_seen": "2026-11-21"
-},
-{
 "id": "5cf44fd30f39",
 "title": "2026-27 Teacher Secondary-Business-Fossil Ridge High School",
 "company": "Poudre School District",
@@ -5802,7 +5640,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://psdschools.schoolspring.com/?jobid=6000563&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-11-30",
+"last_seen": "2026-12-01",
 "first_seen": "2026-11-21"
 },
 {
@@ -5820,7 +5658,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://psdschools.schoolspring.com/?jobid=6000561&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-11-30",
+"last_seen": "2026-12-01",
 "first_seen": "2026-11-21"
 },
 {
@@ -5838,7 +5676,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://psdschools.schoolspring.com/?jobid=6000565&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-11-30",
+"last_seen": "2026-12-01",
 "first_seen": "2026-11-21"
 },
 {
@@ -5856,44 +5694,8 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://psdschools.schoolspring.com/?jobid=5960861&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-11-30",
+"last_seen": "2026-12-01",
 "first_seen": "2026-11-21"
-},
-{
-"title": "Veterinary Ophthalmologist",
-"company": "Colorado State University",
-"town": "Fort Collins",
-"type": "Part time",
-"category": "Healthcare",
-"pay": "$80k–$170k/yr",
-"pay_sort": 170000.0,
-"posted": "2026-11-19",
-"description": "Job Description Position Summary: The Veterinary Health System with Colorado State University is offering the opportunity to create your own tailor-made veterinary ophthalmology position. Are you enjoying your private practice but would like to be involved in the team collaboration, advanced diagnostics and teaching in an academic environment? Are you looking for additional experience with support of other ACVO ophthalmologists and the opportunity for continued refinement of knowledge and development of advanced diagnostic and surgical techniques with a diverse caseload? CSU and the…",
-"apply_url": "https://csusystem.wd12.myworkdayjobs.com/fortcollins_careers/job/Veterinary-Hospital-and-Education-Complex/Veterinary-Ophthalmologist_R2026108509?utm_source=scoutandtell&utm_medium=jobboard",
-"id": "a6ec5e7263d4",
-"via": "Colorado State University",
-"direct": true,
-"source": "Employer sites",
-"last_seen": "2026-11-28",
-"first_seen": "2026-11-20"
-},
-{
-"title": "Veterinary Assistant III - Rehabilitation",
-"company": "Colorado State University",
-"town": "Fort Collins",
-"type": "Full time",
-"category": "Healthcare",
-"pay": "$45k–$50k/yr",
-"pay_sort": 50000.0,
-"posted": "2026-11-19",
-"description": "Job Description Position Summary: The Small Animal Rehabilitation Service provides comprehensive rehabilitation and mobility care for a wide range of patients including those recovering from surgery, injury, neurologic conditions, and chronic musculoskeletal disease. The service uses individualized treatment plans that may include therapeutic exercise, gait and mobility training, manual therapies, assistive devices, pain management modalities, and other rehabilitation techniques to improve strength, function, comfort, and quality of life. The rehabilitation team works collaboratively with…",
-"apply_url": "https://csusystem.wd12.myworkdayjobs.com/fortcollins_careers/job/Fort-Collins-CO/Veterinary-Assistant-III---Rehabilitation_R2026107879?utm_source=scoutandtell&utm_medium=jobboard",
-"id": "37e562fb9b3f",
-"via": "Colorado State University",
-"direct": true,
-"source": "Employer sites",
-"last_seen": "2026-11-28",
-"first_seen": "2026-11-20"
 },
 {
 "id": "dd1bc86eddd5",
@@ -5914,24 +5716,6 @@
 "first_seen": "2026-11-26"
 },
 {
-"title": "Tenure-Track Assistant/ Associate Professor-MIP",
-"company": "Colorado State University",
-"town": "Fort Collins",
-"type": "Full time",
-"category": "Office & Admin",
-"pay": "$85k–$110k/yr",
-"pay_sort": 110000.0,
-"posted": "2026-11-19",
-"description": "Job Description Position Summaries: Tenure-Track Assistant/ Associate Professor-MIP: The Department of Microbiology, Immunology and Pathology at Colorado State University are pioneers in education, research, and clinical service programs that distinguishing our department as an international leader in human and animal health. MIP faculty collectively excel in basic and applied science and the integration of all related disciplines through programs in microbiology, immunology, pathology, infectious disease, cancer biology, prion biology, mycobacteria, vector-borne diseases, translational…",
-"apply_url": "https://csusystem.wd12.myworkdayjobs.com/fortcollins_careers/job/Fort-Collins-CO/Tenure-Track-Assistant--Associate-Professor-MIP_R2026108550?utm_source=scoutandtell&utm_medium=jobboard",
-"id": "a1a3f800f743",
-"via": "Colorado State University",
-"direct": true,
-"source": "Employer sites",
-"last_seen": "2026-11-28",
-"first_seen": "2026-11-20"
-},
-{
 "id": "63e88093379c",
 "title": "Teacher Cadet Student Internship (8 positions), Career and Technical Education",
 "company": "Greeley-Evans School District 6",
@@ -5946,7 +5730,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://www.applitrack.com/greeley/onlineapp/default.aspx?AppliTrackJobId=16184&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-11-30",
+"last_seen": "2026-12-01",
 "first_seen": "2026-11-21"
 },
 {
@@ -5986,24 +5770,6 @@
 "first_seen": "2026-11-30"
 },
 {
-"title": "Soil and Crop Sciences Research Scientist/Scholar I - Open Pool",
-"company": "Colorado State University",
-"town": "Fort Collins",
-"type": "",
-"category": "Healthcare",
-"pay": "$62k–$92k/yr",
-"pay_sort": 92000.0,
-"posted": "2026-11-19",
-"description": "Job Description Position Summary: Temporary or special appointment type, part-time or full-time Research Scientist/Scholar I positions may become available throughout the year in the Department of Soil and Crop Sciences. Research areas may include crop breeding and genetics, soil ecology, soil health, agroecology, microbiome science, and biogeochemistry. Salary Range: $62,000 - $92,000 Essential Job Duties: Conduct independent and collaborative research in one or more areas of soil and crop sciences. Design, implement, and manage research projects and experiments. Collect, analyze, and…",
-"apply_url": "https://csusystem.wd12.myworkdayjobs.com/fortcollins_careers/job/Fort-Collins-CO/Soil-and-Crop-Sciences-Research-Scientist-Scholar-I---Open-Pool_R2026108792?utm_source=scoutandtell&utm_medium=jobboard",
-"id": "45dec5405769",
-"via": "Colorado State University",
-"direct": true,
-"source": "Employer sites",
-"last_seen": "2026-11-28",
-"first_seen": "2026-11-20"
-},
-{
 "id": "09c9ed613e6f",
 "title": "Server, Holiday Inn Estes Park - Delaware North",
 "company": "Delaware North",
@@ -6038,24 +5804,6 @@
 "source": "Google Jobs",
 "last_seen": "2026-11-26",
 "first_seen": "2026-11-26"
-},
-{
-"title": "Senior Admissions Counselor for Native American Recruitment",
-"company": "Colorado State University",
-"town": "Fort Collins",
-"type": "Full time",
-"category": "Office & Admin",
-"pay": "",
-"pay_sort": 0,
-"posted": "2026-11-19",
-"description": "Job Description Position Summary: This position reports directly to the Assistant Director of Recruitment -Access and is a member of the Recruitment Team. The Sr. Admissions Counselor for Native American Recruitment is responsible for counseling prospective freshmen applicants and their families, managing a recruitment territory comprised of urban and rural tribal communities, application file review, as well as the point person for Native American recruitment and assisting with targeted recruitment strategy and planning. In this role, you will actively recruit primarily first year & transfer…",
-"apply_url": "https://csusystem.wd12.myworkdayjobs.com/fortcollins_careers/job/Fort-Collins-CO/Senior-Admissions-Counselor-for-Native-American-Recruitment_R2026108107?utm_source=scoutandtell&utm_medium=jobboard",
-"id": "cce7ba1abd42",
-"via": "Colorado State University",
-"direct": true,
-"source": "Employer sites",
-"last_seen": "2026-11-28",
-"first_seen": "2026-11-20"
 },
 {
 "id": "6e24af1af80c",
@@ -6148,24 +5896,6 @@
 "first_seen": "2026-11-23"
 },
 {
-"title": "Research Associates I, II, III or IV - Statistics - Open Pool",
-"company": "Colorado State University",
-"town": "Fort Collins",
-"type": "",
-"category": "Tech & Engineering",
-"pay": "$55k–$80k/yr",
-"pay_sort": 80000.0,
-"posted": "2026-11-19",
-"description": "Job Description Position Summary: The Department of Statistics at Colorado State University currently comprises 19 faculty and over 50 graduate students, and has a network of faculty affiliates at nearby research agencies. Our faculty members have a wide range of expertise and are involved in various interdisciplinary graduate training and research activities. The Department of Statistics at Colorado State University seeks ongoing applications for temporary or special Research Associate I, II, III, or IV positions to support research programs across a broad range of statistical disciplines…",
-"apply_url": "https://csusystem.wd12.myworkdayjobs.com/fortcollins_careers/job/Fort-Collins-CO/Research-Associates-I--II--III-or-IV---Statistics---Open-Pool_R2026108800?utm_source=scoutandtell&utm_medium=jobboard",
-"id": "7f46592f31f9",
-"via": "Colorado State University",
-"direct": true,
-"source": "Employer sites",
-"last_seen": "2026-11-28",
-"first_seen": "2026-11-20"
-},
-{
 "id": "542e90810484",
 "title": "Registered Nurse Palliative Home Care",
 "company": "Banner Health",
@@ -6234,25 +5964,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://psdschools.schoolspring.com/?jobid=5998924&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-11-30",
-"first_seen": "2026-11-20"
-},
-{
-"title": "Program Manager, Northeast Regional Engagement Center (NREC)",
-"company": "Colorado State University",
-"town": "Fort Collins",
-"type": "Full time",
-"category": "Office & Admin",
-"pay": "$60k–$65k/yr",
-"pay_sort": 65000.0,
-"posted": "2026-11-19",
-"description": "Job Description Position Summary: The Program Manager, Northeast Regional Engagement Center (NREC) serves as a key leader for the NREC, advancing Colorado State University’s engagement mission across Northeast Colorado. This position develops, facilitates, and manages regional initiatives that address community-identified priorities and strengthen partnerships among local governments, educational institutions, nonprofit organizations, businesses, healthcare providers, and community leaders. Working closely with the NREC Director, the Program Manager, NREC serves as a trusted connector…",
-"apply_url": "https://csusystem.wd12.myworkdayjobs.com/fortcollins_careers/job/Sterling-CO/Program-Manager--Northeast-Regional-Engagement-Center--NREC-_R2026106915?utm_source=scoutandtell&utm_medium=jobboard",
-"id": "c96ea53f28e3",
-"via": "Colorado State University",
-"direct": true,
-"source": "Employer sites",
-"last_seen": "2026-11-28",
+"last_seen": "2026-12-01",
 "first_seen": "2026-11-20"
 },
 {
@@ -6310,24 +6022,6 @@
 "first_seen": "2026-11-26"
 },
 {
-"title": "Professor & Head, Dept. of Agricultural and Resource Economics",
-"company": "Colorado State University",
-"town": "Fort Collins",
-"type": "Full time",
-"category": "Restaurants & Bars",
-"pay": "$220k–$255k/yr",
-"pay_sort": 255000.0,
-"posted": "2026-11-19",
-"description": "Job Description The Department of Agricultural and Resource Economics (DARE) is one of five academic departments within Colorado State University’s College of Agricultural Sciences and advances the university’s land-grant mission through integrated teaching, research, Extension, engagement, and public service. DARE brings together expertise in agricultural and food systems economics, agribusiness, finance, natural resource and environmental economics, agricultural education, rural development, and public policy. Through foundational, applied, interdisciplinary, and stakeholder-engaged…",
-"apply_url": "https://csusystem.wd12.myworkdayjobs.com/fortcollins_careers/job/Fort-Collins-CO/Professor---Head--Dept-of-Agricultural-and-Resource-Economics_R2026108527?utm_source=scoutandtell&utm_medium=jobboard",
-"id": "87fe091fa98b",
-"via": "Colorado State University",
-"direct": true,
-"source": "Employer sites",
-"last_seen": "2026-11-28",
-"first_seen": "2026-11-20"
-},
-{
 "title": "Principal Product Manager - Private Cloud Edge",
 "company": "Hewlett Packard Enterprise",
 "town": "Fort Collins",
@@ -6344,42 +6038,6 @@
 "source": "Employer sites",
 "last_seen": "2026-11-30",
 "first_seen": "2026-11-30"
-},
-{
-"title": "Postdoctoral Fellows - Statistics - Open Pool",
-"company": "Colorado State University",
-"town": "Fort Collins",
-"type": "",
-"category": "Tech & Engineering",
-"pay": "$55k–$80k/yr",
-"pay_sort": 80000.0,
-"posted": "2026-11-19",
-"description": "Job Description Position Summary: The Department of Statistics at Colorado State University currently comprises 19 faculty and over 50 graduate students, and has a network of faculty affiliates at nearby research agencies. Our faculty members have a wide range of expertise and are involved in various interdisciplinary graduate training and research activities. The Department seeks applicants from individuals who are interested in obtaining postdoctoral research experience in the area of statistics and related areas. Individuals in those positions are expected to conduct a program of research…",
-"apply_url": "https://csusystem.wd12.myworkdayjobs.com/fortcollins_careers/job/Fort-Collins-CO/Postdoctoral-Fellows---Statistics---Open-Pool_R2026108789?utm_source=scoutandtell&utm_medium=jobboard",
-"id": "95e866738da8",
-"via": "Colorado State University",
-"direct": true,
-"source": "Employer sites",
-"last_seen": "2026-11-28",
-"first_seen": "2026-11-20"
-},
-{
-"title": "Postdoctoral Fellow",
-"company": "Colorado State University",
-"town": "Fort Collins",
-"type": "Full time",
-"category": "Government & Public Service",
-"pay": "$65k–$75k/yr",
-"pay_sort": 75000.0,
-"posted": "2026-11-19",
-"description": "Job Description Position Summary: Dr. Tianying Wang in the Department of Statistics at Colorado State University invites applications for two postdoctoral positions in statistical genetics and genomics. The fellow will have the opportunity to work closely with Dr. Gao Wang and his research team in the Department of Neurology at Columbia University. The postdoctoral fellow will work closely with both investigators in a collaborative research environment spanning statistical methodology, statistical genetics, functional genomics, and neuroscience. The research program includes NIH-funded work…",
-"apply_url": "https://csusystem.wd12.myworkdayjobs.com/fortcollins_careers/job/Fort-Collins-CO/Postdoctoral-Fellow_R2026107727?utm_source=scoutandtell&utm_medium=jobboard",
-"id": "a18a06af7152",
-"via": "Colorado State University",
-"direct": true,
-"source": "Employer sites",
-"last_seen": "2026-11-28",
-"first_seen": "2026-11-20"
 },
 {
 "id": "0f61a5226511",
@@ -6436,24 +6094,6 @@
 "first_seen": "2026-11-26"
 },
 {
-"title": "Nutrition Lab Assistant",
-"company": "Colorado State University",
-"town": "Fort Collins",
-"type": "Part time",
-"category": "Office & Admin",
-"pay": "",
-"pay_sort": 0,
-"posted": "2026-11-19",
-"description": "Job Description Position Summary This Position will require the employee to perform tasks that are integral to a research laboratory. This will include, but is not limited to, animal tissue sample collection, sample processing, working with cattle, and data collection. Full Consideration Date For full consideration, applications must be received by October 30, 2026 Brief Work Unit Description The Animal Sciences department at Colorado State University is a key department in the College of Agricultural Sciences. The Department of Animal Sciences is responsible for educating approximately 850…",
-"apply_url": "https://csusystem.wd12.myworkdayjobs.com/fortcollins_careers/job/Fort-Collins-CO/Nutrition-Lab-Assistant_R2026108073?utm_source=scoutandtell&utm_medium=jobboard",
-"id": "2a7e8be9ee82",
-"via": "Colorado State University",
-"direct": true,
-"source": "Employer sites",
-"last_seen": "2026-11-28",
-"first_seen": "2026-11-20"
-},
-{
 "id": "13d6d9903543",
 "title": "Medical Imaging Technologist",
 "company": "Monument Health",
@@ -6490,42 +6130,6 @@
 "first_seen": "2026-11-29"
 },
 {
-"title": "Manager, Financial Aid Reporting & Analysis",
-"company": "Colorado State University",
-"town": "Fort Collins",
-"type": "Full time",
-"category": "Office & Admin",
-"pay": "$75k–$78k/yr",
-"pay_sort": 78000.0,
-"posted": "2026-11-19",
-"description": "Job Description Position Summary: Colorado State University is a Carnegie research-extensive land grant university committed to the ideal that educated and motivated people can make a difference in the world. Colorado State expects its graduates to become active, responsible citizens who excel in a competitive world. The Office of Financial Aid operates under the Division of Enrollment and Access and provides student-centered assistance by working under Federal, State and University guidance to enable students to enroll, manage their finances, achieve their academic goals, and graduate in a…",
-"apply_url": "https://csusystem.wd12.myworkdayjobs.com/fortcollins_careers/job/Fort-Collins-CO/Manager--Financial-Aid-Reporting---Analysis_R2026108703?utm_source=scoutandtell&utm_medium=jobboard",
-"id": "f0f38d0019ab",
-"via": "Colorado State University",
-"direct": true,
-"source": "Employer sites",
-"last_seen": "2026-11-28",
-"first_seen": "2026-11-20"
-},
-{
-"title": "Manager of Student Recruitment (CAS)",
-"company": "Colorado State University",
-"town": "Fort Collins",
-"type": "Full time",
-"category": "Office & Admin",
-"pay": "$67k–$72k/yr",
-"pay_sort": 72000.0,
-"posted": "2026-11-19",
-"description": "Job Description Position Summary: The College of Agricultural Sciences (CAS) is an integral part of the Colorado State University land-grant system. The CAS Dean’s Office is responsible for oversight in fulfilling the land-grant mission for Colorado State University. The CAS Dean’s Office serves the college through executive-level leadership determined by the strategic roadmap. The CAS Dean’s Office Student Success Team provides central coordination of the college’s internal and external student efforts, including recruitment, advising, curriculum oversight, retention, student engagement and…",
-"apply_url": "https://csusystem.wd12.myworkdayjobs.com/fortcollins_careers/job/Fort-Collins-CO/Manager-of-Student-Recruitment--CAS-_R2026108285?utm_source=scoutandtell&utm_medium=jobboard",
-"id": "805ae0a58731",
-"via": "Colorado State University",
-"direct": true,
-"source": "Employer sites",
-"last_seen": "2026-11-28",
-"first_seen": "2026-11-20"
-},
-{
 "id": "72e632d1b22d",
 "title": "Macy's Retail Sales Associate | $15-$26+/Hour",
 "company": "Macy's",
@@ -6542,24 +6146,6 @@
 "source": "Google Jobs",
 "last_seen": "2026-11-23",
 "first_seen": "2026-11-23"
-},
-{
-"title": "MILCON and SRM Program Manager",
-"company": "Colorado State University",
-"town": "Fort Collins",
-"type": "Full time",
-"category": "Office & Admin",
-"pay": "$105k–$150k/yr",
-"pay_sort": 150000.0,
-"posted": "2026-11-19",
-"description": "Job Description Position Summary: Colorado State University is seeking an experienced Engineer to provide professional engineering expertise and program management support for Air National Guard (ANG) facility planning, design, construction, renovation, and infrastructure programs. The position serves as a technical subject matter expert responsible for reviewing project proposals, engineering and architectural design documents, budgets, and construction requirements to ensure compliance with applicable policies, standards, and mission objectives. The successful candidate will support…",
-"apply_url": "https://csusystem.wd12.myworkdayjobs.com/fortcollins_careers/job/Joint-Base-Andrews-MD/MILCON-and-SRM-Program-Manager_R2026108060?utm_source=scoutandtell&utm_medium=jobboard",
-"id": "ace7904b2ad5",
-"via": "Colorado State University",
-"direct": true,
-"source": "Employer sites",
-"last_seen": "2026-11-28",
-"first_seen": "2026-11-20"
 },
 {
 "id": "59c7f05dad5e",
@@ -6598,22 +6184,22 @@
 "first_seen": "2026-11-23"
 },
 {
-"title": "Journey Level Plumber- Pipe/Mech Trades II",
-"company": "Colorado State University",
-"town": "Fort Collins",
-"type": "Full time",
-"category": "Healthcare",
-"pay": "$59k–$66k/yr",
-"pay_sort": 65556.0,
+"id": "f40947abe44e",
+"title": "Head Cross Country Coach, Northridge High School (2027-2028 School Year)",
+"company": "Greeley-Evans School District 6",
+"town": "Greeley",
+"type": "",
+"category": "Education & Childcare",
+"pay": "",
+"pay_sort": 0,
 "posted": "2026-11-19",
-"description": "Job Description This position will close at 11:59 on Oct 20, 2026. Position Summary The Facilities Management department at CSU is responsible for overseeing the maintenance, repair and improvement of all academic, administrative, research and campus infrastructure. For more information, please visit the Facilities Management website. This position will provide maintenance and repair on the campus plumbing systems to include, but not limited to water quality, building plumbing systems (gas, water, sewer), pools/therapeutic spas/water features, deionized and distilled water, cross-connection…",
-"apply_url": "https://csusystem.wd12.myworkdayjobs.com/fortcollins_careers/job/Fort-Collins-CO/Pipe-Mech-Trades-II_R2026106697?utm_source=scoutandtell&utm_medium=jobboard",
-"id": "6cc62c4676ec",
-"via": "Colorado State University",
+"description": "",
+"via": "Greeley-Evans School District 6",
 "direct": true,
 "source": "Employer sites",
-"last_seen": "2026-11-28",
-"first_seen": "2026-11-20"
+"apply_url": "https://www.applitrack.com/greeley/onlineapp/default.aspx?AppliTrackJobId=16182&utm_source=scoutandtell&utm_medium=jobboard",
+"last_seen": "2026-12-01",
+"first_seen": "2026-12-01"
 },
 {
 "title": "HPE Labs – Business Analyst Intern – AI and Data Science",
@@ -6688,42 +6274,6 @@
 "first_seen": "2026-11-26"
 },
 {
-"title": "Extension County Specialist, Agriculture and Natural Resources, Boulder County",
-"company": "Colorado State University",
-"town": "Fort Collins",
-"type": "Full time",
-"category": "Government & Public Service",
-"pay": "$50k–$87k/yr",
-"pay_sort": 87000.0,
-"posted": "2026-11-19",
-"description": "Job Description Position Summary: This is a full-time, twelve (12) month, non-tenure track Extension faculty position. Faculty rank is dependent upon the candidate’s academic credentials and professional experience and is subject to review by the Extension Promotion Committee. The faculty appointment, evaluation, and promotion standards are centered around the three core duties of Extension Faculty – educate, create, and connect and the person in this role divides time accordingly: educate 50%, create 35%, and connect 15%. Candidates are sought with interests that complement and expand upon…",
-"apply_url": "https://csusystem.wd12.myworkdayjobs.com/fortcollins_careers/job/Longmont-CO/Extension-County-Specialist--Agriculture-and-Natural-Resources--Boulder-County_R2026108627-1?utm_source=scoutandtell&utm_medium=jobboard",
-"id": "0d3124390b30",
-"via": "Colorado State University",
-"direct": true,
-"source": "Employer sites",
-"last_seen": "2026-11-28",
-"first_seen": "2026-11-20"
-},
-{
-"title": "Enterprise Program Manager",
-"company": "Woodward",
-"town": "Fort Collins",
-"type": "Full time",
-"category": "Office & Admin",
-"pay": "",
-"pay_sort": 0,
-"posted": "2026-11-19",
-"description": "Woodward is committed to creating a great workplace for all team members. Our company and its members are committed to acting with integrity, being respectful and accountable to one another, and staying humble and driven, while maintaining the highest professional and ethical standards. We are steadfastly committed to attracting the best talent across our communities creating a rewarding workplace. Together we are fulfilling our purpose to design and deliver energy control solutions our partners count on to power a clean future. Woodward supports our members’ wellbeing and regularly…",
-"apply_url": "https://woodward.wd5.myworkdayjobs.com/woodward/job/Fort-Collins---Lincoln-Campus-HQ/Enterprise-Program-Manager_JR114422?utm_source=scoutandtell&utm_medium=jobboard",
-"id": "b74256218cb6",
-"via": "Woodward",
-"direct": true,
-"source": "Employer sites",
-"last_seen": "2026-11-28",
-"first_seen": "2026-11-28"
-},
-{
 "id": "d06d25a7efd9",
 "title": "Engineering Supervisor",
 "company": "Berthoud",
@@ -6742,24 +6292,6 @@
 "first_seen": "2026-11-26"
 },
 {
-"title": "Electron Microscopy and Surface Analysis Research Scientist",
-"company": "Colorado State University",
-"town": "Fort Collins",
-"type": "Full time",
-"category": "Healthcare",
-"pay": "$65k–$75k/yr",
-"pay_sort": 75000.0,
-"posted": "2026-11-19",
-"description": "Job Description The Electron Microscopy and Surface Analysis Research Scientist manages ARC’s SEM, FIB-SEM, and XPS capabilities, ensuring safe, reliable operation and high-quality research support for CSU and external users. The position consults with researchers, develops analytical methods, performs complex full-service analyses, and trains users for independent instrument access. The research scientist also oversees instrument maintenance and troubleshooting and supports the acquisition, installation, and implementation of new capabilities. https://www.research.colostate.edu/arc/…",
-"apply_url": "https://csusystem.wd12.myworkdayjobs.com/fortcollins_careers/job/Fort-Collins-CO/Electron-Microscopy-and-Surface-Analysis-Research-Scientist_R2026108557?utm_source=scoutandtell&utm_medium=jobboard",
-"id": "2e04f1449373",
-"via": "Colorado State University",
-"direct": true,
-"source": "Employer sites",
-"last_seen": "2026-11-28",
-"first_seen": "2026-11-20"
-},
-{
 "id": "c792dffdf346",
 "title": "Driver - Berthoud, Colorado, US",
 "company": "Pioneer Materials West - Berthoud",
@@ -6776,24 +6308,6 @@
 "source": "Google Jobs",
 "last_seen": "2026-11-23",
 "first_seen": "2026-11-23"
-},
-{
-"title": "Director of Assistive Technology & Digital Accessibility",
-"company": "Colorado State University",
-"town": "Fort Collins",
-"type": "Full time",
-"category": "Government & Public Service",
-"pay": "$84k–$96k/yr",
-"pay_sort": 96000.0,
-"posted": "2026-11-19",
-"description": "Job Description Position Summary: Under the direction of the Executive Director within the Accessibility Center, the Director of Assistive Technology & Digital Accessibility provides strategic leadership for digital access services for students and employees with disabilities through appropriate assistive technology accommodations, accessible text accommodations, document remediation, captioning services, and digital accessibility support. The Director serves as the University’s primary subject matter expert on digital access and assistive technology support for students and employees with…",
-"apply_url": "https://csusystem.wd12.myworkdayjobs.com/fortcollins_careers/job/Fort-Collins-CO/Director-of-Assistive-Technology---Digital-Accessibility_R2026108004?utm_source=scoutandtell&utm_medium=jobboard",
-"id": "390cec40babe",
-"via": "Colorado State University",
-"direct": true,
-"source": "Employer sites",
-"last_seen": "2026-11-28",
-"first_seen": "2026-11-20"
 },
 {
 "id": "828d92bd8def",
@@ -6832,24 +6346,6 @@
 "first_seen": "2026-11-20"
 },
 {
-"title": "Commercial Kitchen Service Manager",
-"company": "Colorado State University",
-"town": "Fort Collins",
-"type": "Full time",
-"category": "Restaurants & Bars",
-"pay": "$90k–$100k/yr",
-"pay_sort": 100000.0,
-"posted": "2026-11-19",
-"description": "Job Description Position Summary: Reporting to the Assistant Director of Maintenance, the Commercial Kitchen Service Manager directs and oversees daily maintenance and repair operations across all university commercial kitchens and food service venues. This role directly supervises skilled commercial kitchen technicians, establishes and oversees preventive maintenance programs, prioritizes work orders, and coordinates external service contractors and warranty providers. The Supervisor acts as the primary technical expert for commercial hot-side, cold-side, ware washing, and food prep…",
-"apply_url": "https://csusystem.wd12.myworkdayjobs.com/fortcollins_careers/job/Fort-Collins-CO/Commercial-Kitchen-Service-Manager_R2026108486?utm_source=scoutandtell&utm_medium=jobboard",
-"id": "20690b1a93e4",
-"via": "Colorado State University",
-"direct": true,
-"source": "Employer sites",
-"last_seen": "2026-11-28",
-"first_seen": "2026-11-20"
-},
-{
 "id": "b05ae07826c9",
 "title": "Coach-Head Middle School Wrestling-Blevins Middle School",
 "company": "Poudre School District",
@@ -6864,7 +6360,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://psdschools.schoolspring.com/?jobid=5981374&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-11-30",
+"last_seen": "2026-12-01",
 "first_seen": "2026-11-20"
 },
 {
@@ -6882,7 +6378,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://psdschools.schoolspring.com/?jobid=5981366&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-11-30",
+"last_seen": "2026-12-01",
 "first_seen": "2026-11-20"
 },
 {
@@ -6958,96 +6454,6 @@
 "first_seen": "2026-11-20"
 },
 {
-"title": "Associate Director, Campus Activities",
-"company": "Colorado State University",
-"town": "Fort Collins",
-"type": "Full time",
-"category": "Hospitality & Tourism",
-"pay": "$85k–$95k/yr",
-"pay_sort": 95000.0,
-"posted": "2026-11-19",
-"description": "Job Description Position Summary: The Associate Director of Campus Activities provides strategic and operational leadership for assigned areas within Campus Activities, with direct oversight of Campus Information and leadership for RamEvents, department-wide event management, risk management and policy compliance, personnel supervision, fiscal oversight, and assessment. Reporting to the Director of Campus Activities, the position leads the implementation of departmental priorities and develops systems, practices, and resources that support effective operations, student development, and…",
-"apply_url": "https://csusystem.wd12.myworkdayjobs.com/fortcollins_careers/job/Fort-Collins-CO/Associate-Director--Campus-Activities_R2026108124?utm_source=scoutandtell&utm_medium=jobboard",
-"id": "8a6dce0f3d11",
-"via": "Colorado State University",
-"direct": true,
-"source": "Employer sites",
-"last_seen": "2026-11-28",
-"first_seen": "2026-11-20"
-},
-{
-"title": "Assistant or Associate Professor - Agricultural Education",
-"company": "Colorado State University",
-"town": "Fort Collins",
-"type": "Full time",
-"category": "Education & Childcare",
-"pay": "$77k–$87k/yr",
-"pay_sort": 87000.0,
-"posted": "2026-11-19",
-"description": "Job Description Position Summary: The Assistant or Associate Professor position is a full-time, 9-month, tenure-track faculty position. This role is expected to develop an internationally recognized research program, teach undergraduate and graduate courses, advise students, and provide service to the university and profession. The role will demonstrate a commitment to CSU’s mission and focus efforts on developing research, outreach and teaching programs in agricultural education and leadership. The Agricultural Education program at Colorado State University invites applications for a…",
-"apply_url": "https://csusystem.wd12.myworkdayjobs.com/fortcollins_careers/job/Fort-Collins-CO/Assistant-or-Associate-Professor---Agricultural-Education_R2026108173?utm_source=scoutandtell&utm_medium=jobboard",
-"id": "af99d2613618",
-"via": "Colorado State University",
-"direct": true,
-"source": "Employer sites",
-"last_seen": "2026-11-28",
-"first_seen": "2026-11-20"
-},
-{
-"title": "Assistant Professor of Practice of Music Education",
-"company": "Colorado State University",
-"town": "Fort Collins",
-"type": "Full time",
-"category": "Education & Childcare",
-"pay": "$58k–$62k/yr",
-"pay_sort": 62000.0,
-"posted": "2026-11-19",
-"description": "Job Description Position Summary: The School of Music, Theatre, and Dance (SMTD) seeks an Assistant Professor of Practice of Music Education, specializing in Music Education (K-12 General Music). This full-time, non-tenure-track position will contribute to the leadership, direction, and growth of well-established undergraduate and graduate degree programs in music education. This faculty position is dedicated to teaching two upper-division methods courses in elementary music education, student teacher observation, and student teacher seminar. In addition to these classes, other potential…",
-"apply_url": "https://csusystem.wd12.myworkdayjobs.com/fortcollins_careers/job/Fort-Collins-CO/Assistant-Professor-of-Practice-of-Music-Education_R2026108493?utm_source=scoutandtell&utm_medium=jobboard",
-"id": "74a23facdfc6",
-"via": "Colorado State University",
-"direct": true,
-"source": "Employer sites",
-"last_seen": "2026-11-28",
-"first_seen": "2026-11-20"
-},
-{
-"title": "Assistant Professor of Music Therapy",
-"company": "Colorado State University",
-"town": "Fort Collins",
-"type": "Full time",
-"category": "Healthcare",
-"pay": "$68k–$72k/yr",
-"pay_sort": 72000.0,
-"posted": "2026-11-19",
-"description": "Job Description Position Summary: The School of Music, Theatre, and Dance (SMTD) seeks a tenure-track Assistant Professor of Music Therapy. The successful candidate will be appointed at the rank of Assistant Professor. This is a full-time, 9-month position. The successful candidate will contribute to the teaching, research, clinical, and service missions of SMTD and Colorado State University. The candidate will also contribute to College of Liberal Arts (CLA) signature initiatives, including the Future of Creativity, Sustainable Rural Futures, and/or Strengthening Democracy, as aligned with…",
-"apply_url": "https://csusystem.wd12.myworkdayjobs.com/fortcollins_careers/job/Fort-Collins-CO/Assistant-Professor-of-Music-Therapy_R2026108522-1?utm_source=scoutandtell&utm_medium=jobboard",
-"id": "cd0ee7364e03",
-"via": "Colorado State University",
-"direct": true,
-"source": "Employer sites",
-"last_seen": "2026-11-28",
-"first_seen": "2026-11-20"
-},
-{
-"title": "Assistant Professor",
-"company": "Colorado State University",
-"town": "Fort Collins",
-"type": "Full time",
-"category": "Office & Admin",
-"pay": "$100k–$125k/yr",
-"pay_sort": 125000.0,
-"posted": "2026-11-19",
-"description": "Job Description Position Summary: The Department of Systems Engineering is currently the largest Doctoral program at Colorado State University , with over 300 master’s and doctoral students. In support of this growth, the Department invites applications for one 9-month tenure track faculty position at the Assistant Professor rank. This search seeks candidates with a systems-centric research and teaching record who will strengthen the complementary systems engineering research areas in the department. Areas of particular interest include, but are not limited to: Systems design, optimization…",
-"apply_url": "https://csusystem.wd12.myworkdayjobs.com/fortcollins_careers/job/Fort-Collins-CO/Assistant-Professor_R2026108108?utm_source=scoutandtell&utm_medium=jobboard",
-"id": "8ab23ce85352",
-"via": "Colorado State University",
-"direct": true,
-"source": "Employer sites",
-"last_seen": "2026-11-28",
-"first_seen": "2026-11-20"
-},
-{
 "title": "Assembly & Test Technician - 1st Shift AWS",
 "company": "Woodward",
 "town": "Fort Collins",
@@ -7116,7 +6522,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://psdschools.schoolspring.com/?jobid=5998561&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-11-30",
+"last_seen": "2026-12-01",
 "first_seen": "2026-11-20"
 },
 {
@@ -7134,7 +6540,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://psdschools.schoolspring.com/?jobid=5999070&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-11-30",
+"last_seen": "2026-12-01",
 "first_seen": "2026-11-20"
 },
 {
@@ -7152,7 +6558,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://psdschools.schoolspring.com/?jobid=5998820&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-11-30",
+"last_seen": "2026-12-01",
 "first_seen": "2026-11-20"
 },
 {
@@ -7170,7 +6576,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://psdschools.schoolspring.com/?jobid=5998804&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-11-30",
+"last_seen": "2026-12-01",
 "first_seen": "2026-11-20"
 },
 {
@@ -7188,7 +6594,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://psdschools.schoolspring.com/?jobid=5998719&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-11-30",
+"last_seen": "2026-12-01",
 "first_seen": "2026-11-20"
 },
 {
@@ -7246,24 +6652,6 @@
 "first_seen": "2026-11-26"
 },
 {
-"title": "Statistics Instructors - Open Pool",
-"company": "Colorado State University",
-"town": "Fort Collins",
-"type": "",
-"category": "Tech & Engineering",
-"pay": "$44k–$75k/yr",
-"pay_sort": 75000.0,
-"posted": "2026-11-18",
-"description": "Job Description Position Summary: The Department of Statistics at Colorado State University currently comprises 19 faculty and over 50 graduate students, and has a network of faculty affiliates at nearby research agencies. Our faculty members have a wide range of expertise and are involved in various interdisciplinary graduate training and research activities. The Department of Statistics seeks ongoing applications from individuals who are interested in obtaining temporary, non-tenure track teaching positions within the department. Annual terms and reappointment may depend on performance…",
-"apply_url": "https://csusystem.wd12.myworkdayjobs.com/fortcollins_careers/job/Fort-Collins-CO/Statistics-Instructors---Open-Pool_R2026108757-1?utm_source=scoutandtell&utm_medium=jobboard",
-"id": "c82fc163b2c6",
-"via": "Colorado State University",
-"direct": true,
-"source": "Employer sites",
-"last_seen": "2026-11-28",
-"first_seen": "2026-11-25"
-},
-{
 "title": "Sr. Payroll Analyst",
 "company": "Woodward",
 "town": "Fort Collins",
@@ -7298,24 +6686,6 @@
 "source": "Employer sites",
 "last_seen": "2026-11-30",
 "first_seen": "2026-11-30"
-},
-{
-"title": "Senior Program Manager, Southwest CO Workforce Development",
-"company": "Colorado State University",
-"town": "Fort Collins",
-"type": "Full time",
-"category": "Office & Admin",
-"pay": "$95k–$101k/yr",
-"pay_sort": 101000.0,
-"posted": "2026-11-18",
-"description": "Job Description Position Summary: The Senior Program Manager of the SW Colorado Workforce Development Project is a full-time, 12-month, special Administrative Professional position reporting to the Director of Workforce Development for Specialized Learning Communities in the Office of Engagement and Extension. The primary office location for this position will be located at Pueblo Community College Southwest. While this position is eligible for hybrid work arrangement, the individual in this position is expected to report for work at PCCSW a minimum of two days per week to effectively carry…",
-"apply_url": "https://csusystem.wd12.myworkdayjobs.com/fortcollins_careers/job/Mancos-CO/Senior-Program-Manager--Southwest-CO-Workforce-Development_R2026107720?utm_source=scoutandtell&utm_medium=jobboard",
-"id": "8dc9ef34dacf",
-"via": "Colorado State University",
-"direct": true,
-"source": "Employer sites",
-"last_seen": "2026-11-28",
-"first_seen": "2026-11-25"
 },
 {
 "id": "f2a0f3b35116",
@@ -7426,42 +6796,6 @@
 "first_seen": "2026-11-23"
 },
 {
-"title": "Postdoctoral Fellow – Integrated Photonics and Optoelectronic Systems",
-"company": "Colorado State University",
-"town": "Fort Collins",
-"type": "Full time",
-"category": "Trades & Construction",
-"pay": "$65k–$70k/yr",
-"pay_sort": 70000.0,
-"posted": "2026-11-18",
-"description": "Job Description Position Summary: The Postdoctoral Fellow will conduct research at the intersection of integrated photonics, mixed-signal electronics, and optical interconnects. The primary function of the position is to design, simulate, and analyze silicon-photonic devices and optoelectronic circuits (e.g., modulators, photodetectors, resonators, WDM components, driver and receiver front-ends), to develop end-to-end models of optical links, and to evaluate system-level performance metrics such as bandwidth, energy per bit, latency, crosstalk, and bit-error rate. The Fellow will contribute…",
-"apply_url": "https://csusystem.wd12.myworkdayjobs.com/fortcollins_careers/job/Fort-Collins-CO/Postdoctoral-Fellow---Integrated-Photonics-and-Optoelectronic-Systems_R2026108719-1?utm_source=scoutandtell&utm_medium=jobboard",
-"id": "19db200c63dc",
-"via": "Colorado State University",
-"direct": true,
-"source": "Employer sites",
-"last_seen": "2026-11-28",
-"first_seen": "2026-11-25"
-},
-{
-"title": "Payroll Supervisor",
-"company": "Colorado State University",
-"town": "Fort Collins",
-"type": "Full time",
-"category": "Office & Admin",
-"pay": "",
-"pay_sort": 0,
-"posted": "2026-11-18",
-"description": "Job Description Position Summary The Payroll Supervisor oversees the daily work of Payroll within Shared Services, supporting accurate, timely, compliant, and responsive payroll services. Reporting to the Director, Shared Services, this hands-on role assigns work, coaches staff, monitors payroll cycles and service standards, and participates in payroll processing and accounting activities in Workday and the financial system. The Supervisor applies established policies and procedures to resolve operational issues, coordinates with payroll subject matter experts and campus partners, and…",
-"apply_url": "https://csusystem.wd12.myworkdayjobs.com/fortcollins_careers/job/Fort-Collins-CO/Payroll-Supervisor_R2026108569?utm_source=scoutandtell&utm_medium=jobboard",
-"id": "4e17c902feee",
-"via": "Colorado State University",
-"direct": true,
-"source": "Employer sites",
-"last_seen": "2026-11-28",
-"first_seen": "2026-11-25"
-},
-{
 "id": "edd01ba4eec8",
 "title": "Part Time - Sales Associate - Flexible",
 "company": "Lowes",
@@ -7494,7 +6828,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://fcgov.csod.com/ux/ats/careersite/12/home/requisition/8690?c=fcgov&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-11-30",
+"last_seen": "2026-12-01",
 "first_seen": "2026-11-20"
 },
 {
@@ -7514,42 +6848,6 @@
 "source": "Google Jobs",
 "last_seen": "2026-11-23",
 "first_seen": "2026-11-23"
-},
-{
-"title": "Mental Health Counselor - Academic Year",
-"company": "Colorado State University",
-"town": "Fort Collins",
-"type": "Full time",
-"category": "Healthcare",
-"pay": "$78k–$92k/yr",
-"pay_sort": 92475.0,
-"posted": "2026-11-18",
-"description": "Job Description Position Summary: The CSU Health Network at Colorado State University provides a full range of cost-effective mental health and primary care medical services on campus, referral for community specialty care, and comprehensive health education and prevention services programming. The CSU Health Network is active in creating a healthy campus environment to support learning and success. For more information about the CSU Health Network, see https://health.colostate.edu/. The Mental Health Counselor – Academic Year position provides mental health counseling for Colorado State…",
-"apply_url": "https://csusystem.wd12.myworkdayjobs.com/fortcollins_careers/job/Fort-Collins-CO/Mental-Health-Counselor---Academic-Year_R2026108380?utm_source=scoutandtell&utm_medium=jobboard",
-"id": "237825ac6bf8",
-"via": "Colorado State University",
-"direct": true,
-"source": "Employer sites",
-"last_seen": "2026-11-28",
-"first_seen": "2026-11-25"
-},
-{
-"title": "Medical Lead of Oncology Clinical Trials",
-"company": "Colorado State University",
-"town": "Fort Collins",
-"type": "Full time",
-"category": "Healthcare",
-"pay": "$120k–$140k/yr",
-"pay_sort": 140000.0,
-"posted": "2026-11-18",
-"description": "Job Description The Department of Clinical Sciences mission is to assure the health and productivity of animals to meet societal needs through high quality educational programs for professional veterinary medical students, graduate veterinarians, and the public through a faculty and veterinary medical center of excellence, and to advance and disseminate comparative biomedical knowledge in an environment of interdisciplinary collaboration. The mission of the Flint Animal Cancer Center (FACC) is to improve the prevention, diagnosis, and treatment of cancer in pet animals, translating our…",
-"apply_url": "https://csusystem.wd12.myworkdayjobs.com/fortcollins_careers/job/Fort-Collins-CO/Medical-Lead-of-Oncology-Clinical-Trials_R2026108720?utm_source=scoutandtell&utm_medium=jobboard",
-"id": "48e7a5d7034c",
-"via": "Colorado State University",
-"direct": true,
-"source": "Employer sites",
-"last_seen": "2026-11-28",
-"first_seen": "2026-11-25"
 },
 {
 "title": "Large-Scale Integrated Photonics Lab Research Associate Intern",
@@ -7604,24 +6902,6 @@
 "source": "Google Jobs",
 "last_seen": "2026-11-23",
 "first_seen": "2026-11-23"
-},
-{
-"title": "Heavy Equipment Operator (HEO) - Camp Bullis, TX",
-"company": "Colorado State University",
-"town": "Fort Collins",
-"type": "Full time",
-"category": "Trades & Construction",
-"pay": "$55k–$60k/yr",
-"pay_sort": 60000.0,
-"posted": "2026-11-18",
-"description": "Job Description Position Summary: A Heavy Equipment Operator position is available with Colorado State University (CSU) and the Center for Environmental Management of Military Lands (CEMML) at Camp Bullis, Texas . This position operates heavy equipment to complete Land Rehabilitation and Maintenance (LRAM) projects supporting Army training missions. Primary responsibilities include soil stabilization, road maintenance, vegetation management, equipment maintenance, and tracking project activities for monthly and quarterly reports. Equipment includes 10- to 25-ton dump trucks, dozers, motor…",
-"apply_url": "https://csusystem.wd12.myworkdayjobs.com/fortcollins_careers/job/San-Antonio-TX/Heavy-Equipment-Operator--HEO----Camp-Bullis--TX_R2026108670?utm_source=scoutandtell&utm_medium=jobboard",
-"id": "870732229c77",
-"via": "Colorado State University",
-"direct": true,
-"source": "Employer sites",
-"last_seen": "2026-11-28",
-"first_seen": "2026-11-25"
 },
 {
 "id": "5b2738f58fde",
@@ -7746,7 +7026,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=efc2917c-9851-47b5-9929-8d0a710b4ca2&ccId=19000101_000001&lang=en_US&jobId=588600&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-11-30",
+"last_seen": "2026-12-01",
 "first_seen": "2026-11-20"
 },
 {
@@ -7818,7 +7098,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://psdschools.schoolspring.com/?jobid=5997645&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-11-30",
+"last_seen": "2026-12-01",
 "first_seen": "2026-11-20"
 },
 {
@@ -7858,42 +7138,6 @@
 "first_seen": "2026-11-23"
 },
 {
-"title": "Athletic Trainer",
-"company": "Colorado State University",
-"town": "Fort Collins",
-"type": "Full time",
-"category": "Salons & Wellness",
-"pay": "",
-"pay_sort": 0,
-"posted": "2026-11-18",
-"description": "Job Description Position Summary: The Athletic Trainer position is responsible for the day-to-day oversight of athletic training and sports medicine services for an NCAA Division I intercollegiate athletics program with secondary sport coverage as determine by the Assistant Athletic Director for Sports Medicine. Located in the beautiful city of Fort Collins, Colorado State University is a premier land-grant university with world-class programs in education, outreach, and research. CSU has a student body of over 34,000 students, 7,400 employees, 258,000 living alumni, and annual research…",
-"apply_url": "https://csusystem.wd12.myworkdayjobs.com/fortcollins_careers/job/Fort-Collins-CO/Athletic-Trainer_R2026104615-1?utm_source=scoutandtell&utm_medium=jobboard",
-"id": "c3478b15cbb2",
-"via": "Colorado State University",
-"direct": true,
-"source": "Employer sites",
-"last_seen": "2026-11-28",
-"first_seen": "2026-11-25"
-},
-{
-"title": "Archaeologist - Guam",
-"company": "Colorado State University",
-"town": "Fort Collins",
-"type": "Full time",
-"category": "Trades & Construction",
-"pay": "$24.50–$60/hr",
-"pay_sort": 124800.0,
-"posted": "2026-11-18",
-"description": "Job Description Position Summary An Archaeologist(s) technician will be duty stationed on Guam to provide on-site technical support and assistance to the Joint Region Marianas (JRM) Cultural Resources Manager (CRM) and actions related to the Programmatic Agreement between the Commander, Joint Region Marianas and the Guam State Historic Preservation Officer, Regarding Military Training and Testing on and within the Surrounding Waters of the Island of Guam , including research and assessment of potential impacts to cultural resources by military training and testing within the JRM Area of…",
-"apply_url": "https://csusystem.wd12.myworkdayjobs.com/fortcollins_careers/job/Santa-Rita-GU/Archaeologist---Guam_R2026108736?utm_source=scoutandtell&utm_medium=jobboard",
-"id": "cc8f5d81b09b",
-"via": "Colorado State University",
-"direct": true,
-"source": "Employer sites",
-"last_seen": "2026-11-28",
-"first_seen": "2026-11-25"
-},
-{
 "id": "64cee24173d6",
 "title": "Administrative Level II - Utility Billing",
 "company": "Windsor Gov",
@@ -7909,24 +7153,6 @@
 "direct": true,
 "source": "Google Jobs",
 "last_seen": "2026-11-23",
-"first_seen": "2026-11-20"
-},
-{
-"title": "Administrative Assistant, Garfield County (.8 FTE)",
-"company": "Colorado State University",
-"town": "Fort Collins",
-"type": "Part time",
-"category": "Office & Admin",
-"pay": "$34k–$42k/yr",
-"pay_sort": 42000.0,
-"posted": "2026-11-18",
-"description": "Job Description This part-time position provides administrative, personnel, financial and technical support for the Garfield County CSU Extension Office. The Garfield County CSU Extension Office is made up of the County Director with Family & Consumer Science responsibilities, an Extension Specialist with Agriculture responsibilities, an Extension Specialist with Enrichment Education, Colorado Master Gardener and Natural Resource responsibilities and a 4-H Youth Development Extension Specialist. This position acts as a liaison to the county staff and administration, CSU Extension personnel…",
-"apply_url": "https://csusystem.wd12.myworkdayjobs.com/fortcollins_careers/job/Rifle-CO/Administrative-Assistant--Garfield-County--8-FTE-_R2026107790?utm_source=scoutandtell&utm_medium=jobboard",
-"id": "7287e84911cf",
-"via": "Colorado State University",
-"direct": true,
-"source": "Employer sites",
-"last_seen": "2026-11-28",
 "first_seen": "2026-11-20"
 },
 {
@@ -7980,7 +7206,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://psdschools.schoolspring.com/?jobid=5997496&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-11-30",
+"last_seen": "2026-12-01",
 "first_seen": "2026-11-20"
 },
 {
@@ -7998,44 +7224,8 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://psdschools.schoolspring.com/?jobid=5997586&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-11-30",
+"last_seen": "2026-12-01",
 "first_seen": "2026-11-20"
-},
-{
-"title": "1678: CE Digital Marketing and Content Coordinator",
-"company": "Colorado State University",
-"town": "Fort Collins",
-"type": "Full time",
-"category": "Office & Admin",
-"pay": "$60k–$65k/yr",
-"pay_sort": 65000.0,
-"posted": "2026-11-18",
-"description": "Job Description Position Summary: The Department of Clinical Sciences mission is to assure the health and productivity of animals to meet societal needs through high quality educational programs for professional veterinary medical students, graduate veterinarians, and the public through a faculty and veterinary medical center of excellence, and to advance and disseminate comparative biomedical knowledge in an environment of interdisciplinary collaboration. Colorado State University's Veterinary Continuing Education program (CSUVetCE) seeks a creative marketing and digital content professional…",
-"apply_url": "https://csusystem.wd12.myworkdayjobs.com/fortcollins_careers/job/Fort-Collins-CO/XMLNAME-1678--CE-Digital-Marketing-and-Content-Coordinator_R2026106802?utm_source=scoutandtell&utm_medium=jobboard",
-"id": "ed93369c37d8",
-"via": "Colorado State University",
-"direct": true,
-"source": "Employer sites",
-"last_seen": "2026-11-28",
-"first_seen": "2026-11-25"
-},
-{
-"title": "Tissue Trimming Laboratory Manager",
-"company": "Colorado State University",
-"town": "Fort Collins",
-"type": "Full time",
-"category": "Office & Admin",
-"pay": "$58k–$65k/yr",
-"pay_sort": 65000.0,
-"posted": "2026-11-17",
-"description": "Job Description Position Summary: This position will serve as the Tissue Trimming Laboratory Manager. This position is full-time and in-person, in Fort Collins, Colorado. This position is full-time with a schedule based on section needs. This position may require after-hours and weekend work, based on caseload and urgent testing or laboratory needs. This is an essential position, and the employee may be required to report to work, without delay, on some weather closure days and various holidays throughout the year. This position will be required to report to work for emergency disease…",
-"apply_url": "https://csusystem.wd12.myworkdayjobs.com/fortcollins_careers/job/Veterinary-Diagnostic-Laboratory/Tissue-Trimming-Laboratory-Manager_R2026108420?utm_source=scoutandtell&utm_medium=jobboard",
-"id": "719a0beac4a2",
-"via": "Colorado State University",
-"direct": true,
-"source": "Employer sites",
-"last_seen": "2026-11-28",
-"first_seen": "2026-11-25"
 },
 {
 "id": "1e47892b06bf",
@@ -8070,26 +7260,8 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://www.applitrack.com/greeley/onlineapp/default.aspx?AppliTrackJobId=16179&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-11-30",
+"last_seen": "2026-12-01",
 "first_seen": "2026-11-20"
-},
-{
-"title": "Small Animal Rehabilitation Veterinary Assistant",
-"company": "Colorado State University",
-"town": "Fort Collins",
-"type": "Full time",
-"category": "Healthcare",
-"pay": "$17–$20/hr",
-"pay_sort": 41600.0,
-"posted": "2026-11-17",
-"description": "Job Description Position Summary CSU’s Small Animal Rehabilitation service is seeking a veterinary assistant to support the daily operations and patient care within the Rehabilitation department. Our team is dedicated to enhancing mobility and quality of life for companion animals through personalized therapeutic treatments, including the use of underwater treadmill therapy, laser, therapeutic exercise, and other rehab modalities. This position is responsible for coordinating daily rehabilitation workflow, ensuring patients, documentation and treatment areas are prepared and maintained…",
-"apply_url": "https://csusystem.wd12.myworkdayjobs.com/fortcollins_careers/job/Veterinary-Hospital-and-Education-Complex/Small-Animal-Rehabilitation-Veterinary-Assistant_R2026108419?utm_source=scoutandtell&utm_medium=jobboard",
-"id": "02681432f3e1",
-"via": "Colorado State University",
-"direct": true,
-"source": "Employer sites",
-"last_seen": "2026-11-28",
-"first_seen": "2026-11-25"
 },
 {
 "title": "Senior/Staff Manufacturing Engineer",
@@ -8125,24 +7297,6 @@
 "direct": true,
 "source": "Google Jobs",
 "last_seen": "2026-11-23",
-"first_seen": "2026-11-20"
-},
-{
-"title": "Senior Specialist, Experiences, Outreach, and Events",
-"company": "Colorado State University",
-"town": "Fort Collins",
-"type": "Full time",
-"category": "Hospitality & Tourism",
-"pay": "$70k–$80k/yr",
-"pay_sort": 80000.0,
-"posted": "2026-11-17",
-"description": "Job Description Position Summary: The Senior Specialist, Experiences, Outreach & Events designs and delivers high-quality experiences that help connect learners, partners, employers, alumni, faculty, and community stakeholders to the Division of Learning Innovation at Colorado State University. This position plays an important role in bringing the division’s mission to life through thoughtful events, outreach initiatives, and engagement experiences that support learner recruitment, partnership development, visibility, and growth. The Division of Learning Innovation is a university-wide…",
-"apply_url": "https://csusystem.wd12.myworkdayjobs.com/fortcollins_careers/job/Fort-Collins-CO/Senior-Specialist--Experiences--Outreach--and-Events_R2026108536?utm_source=scoutandtell&utm_medium=jobboard",
-"id": "8a96b64843c8",
-"via": "Colorado State University",
-"direct": true,
-"source": "Employer sites",
-"last_seen": "2026-11-28",
 "first_seen": "2026-11-20"
 },
 {
@@ -8326,24 +7480,6 @@
 "first_seen": "2026-11-23"
 },
 {
-"title": "New World Screwworm Post Doctoral Fellow",
-"company": "Colorado State University",
-"town": "Fort Collins",
-"type": "Full time",
-"category": "Government & Public Service",
-"pay": "$75k–$80k/yr",
-"pay_sort": 80000.0,
-"posted": "2026-11-17",
-"description": "Job Description Position Summary: The purpose of this project is to develop lures with improved specificity for trapping the New World Screwworm blowfly (NWS, Cochliomyia hominivorax) with the goal of delivering bacteria and bacterial-produced volatiles that are specifically attractive to NWS flies across life stages. The post-doctoral position will oversee and coordinate activities for Objective 1 to: 1) Connect networks of stakeholders across the regional southwestern United States for project support and information exchange; and 2) Develop a project communication plan that includes…",
-"apply_url": "https://csusystem.wd12.myworkdayjobs.com/fortcollins_careers/job/Fort-Collins-CO/New-World-Screwworm-Post-Doctoral-Fellow_R2026108643?utm_source=scoutandtell&utm_medium=jobboard",
-"id": "525f64587798",
-"via": "Colorado State University",
-"direct": true,
-"source": "Employer sites",
-"last_seen": "2026-11-28",
-"first_seen": "2026-11-25"
-},
-{
 "id": "7b0ab0e4bea0",
 "title": "Laborer, Trades ​/ Skilled Labor, Maintenance Worker",
 "company": "BT Construction, Inc.",
@@ -8378,24 +7514,6 @@
 "source": "Google Jobs",
 "last_seen": "2026-11-23",
 "first_seen": "2026-11-20"
-},
-{
-"title": "Human-Animal Bond in Colorado (HABIC) Center Director",
-"company": "Colorado State University",
-"town": "Fort Collins",
-"type": "Full time",
-"category": "Education & Childcare",
-"pay": "$70k–$75k/yr",
-"pay_sort": 75000.0,
-"posted": "2026-11-17",
-"description": "Job Description Position Summary: The Director of the Human-Animal Bond in Colorado (HABIC) Center provides strategic and operational leadership for community engagement, fundraising, grant development, research collaboration, and student education and training. The Director advances HABIC’s mission as an educational and research resource by developing partnerships, securing sustainable funding, overseeing programs and budgets, and supporting human-animal interaction initiatives aligned with the School of Social Work’s mission of research, teaching, and service. The Director collaborates with…",
-"apply_url": "https://csusystem.wd12.myworkdayjobs.com/fortcollins_careers/job/Fort-Collins-CO/Human-Animal-Bond-in-Colorado--HABIC--Center-Director_R2026108637?utm_source=scoutandtell&utm_medium=jobboard",
-"id": "56d2456171a3",
-"via": "Colorado State University",
-"direct": true,
-"source": "Employer sites",
-"last_seen": "2026-11-28",
-"first_seen": "2026-11-25"
 },
 {
 "id": "3f57fb75458a",
@@ -8452,24 +7570,6 @@
 "first_seen": "2026-11-23"
 },
 {
-"title": "HABIC Community Engagement Coordinator",
-"company": "Colorado State University",
-"town": "Fort Collins",
-"type": "Part time",
-"category": "Office & Admin",
-"pay": "$20–$25/hr",
-"pay_sort": 52000.0,
-"posted": "2026-11-17",
-"description": "Job Description Position Summary The Community Outreach Coordinator will use motivational and inspirational skills set for developing relationships with both volunteers and agency partners to join HBIC in our mission of improving quality of life for people of all ages through the therapeutic benefits of companion animals Work Unit Description Human-Animal Bond in Colorado (HABIC), a center in the School of Social Work since 1993, improves quality of life for people of all ages through the therapeutic benefits of companion animals. Application Deadline November 30, 2026 Full Consideration Date…",
-"apply_url": "https://csusystem.wd12.myworkdayjobs.com/fortcollins_careers/job/Fort-Collins-CO/HABIC-Community-Engagement-Coordinator_R2026108712?utm_source=scoutandtell&utm_medium=jobboard",
-"id": "538bef519277",
-"via": "Colorado State University",
-"direct": true,
-"source": "Employer sites",
-"last_seen": "2026-11-28",
-"first_seen": "2026-11-25"
-},
-{
 "id": "cf46d484e1c7",
 "title": "Food Service Supervisor - Paid Training",
 "company": "Burger King",
@@ -8524,24 +7624,6 @@
 "first_seen": "2026-11-23"
 },
 {
-"title": "Fire Suppression Technician I",
-"company": "Colorado State University",
-"town": "Fort Collins",
-"type": "Full time",
-"category": "Trades & Construction",
-"pay": "$52k–$64k/yr",
-"pay_sort": 64446.0,
-"posted": "2026-11-17",
-"description": "Job Description The position is located Fort Collins, CO, working in the Facilities Management Department. This position does not have formal supervisory authority. This full time nonexempt position. Unit Statement Trades Maintenance Services exist to support Facilities Management, Administration Services Division, and Colorado State University strategic plans. To provide, within the limit of its allocated resources, quality trades maintenance services, which includes all structural, mechanical, and electrical systems, and small construction project management. These services are to create…",
-"apply_url": "https://csusystem.wd12.myworkdayjobs.com/fortcollins_careers/job/Fort-Collins-CO/Fire-Suppression-Technician-I_R2026107467?utm_source=scoutandtell&utm_medium=jobboard",
-"id": "d9f1e78403bb",
-"via": "Colorado State University",
-"direct": true,
-"source": "Employer sites",
-"last_seen": "2026-11-28",
-"first_seen": "2026-11-25"
-},
-{
 "id": "f9666e96c2f2",
 "title": "Facilities Trades : Carpentry, Painting & HVAC",
 "company": "State of Colorado",
@@ -8592,7 +7674,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://www.applitrack.com/greeley/onlineapp/default.aspx?AppliTrackJobId=16181&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-11-30",
+"last_seen": "2026-12-01",
 "first_seen": "2026-11-20"
 },
 {
@@ -8628,7 +7710,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=efc2917c-9851-47b5-9929-8d0a710b4ca2&ccId=19000101_000001&lang=en_US&jobId=594351&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-11-30",
+"last_seen": "2026-12-01",
 "first_seen": "2026-11-20"
 },
 {
@@ -8682,7 +7764,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://www.applitrack.com/greeley/onlineapp/default.aspx?AppliTrackJobId=16180&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-11-30",
+"last_seen": "2026-12-01",
 "first_seen": "2026-11-20"
 },
 {
@@ -8809,24 +7891,6 @@
 "direct": true,
 "source": "Google Jobs",
 "last_seen": "2026-11-30",
-"first_seen": "2026-11-20"
-},
-{
-"id": "6468adbc3e86",
-"title": "Retail Lead - Open Pool",
-"company": "Colorado State University",
-"town": "Fort Collins",
-"type": "Full time",
-"category": "Retail",
-"pay": "$47k–$49k/yr",
-"pay_sort": 49200.0,
-"posted": "2026-11-16",
-"description": "Job DescriptionPosition Summary:The Retail Lead serves as a working leader within a designated retail area of the foodservice operation, ensuring high standards of customer service, food and beverage quality, and safety. This role oversees a wide range of retail products, including display, ordering, and inventory, and prepares a wide range of beverages in a coffee shop. The Retail Lead upholds food safety and cleanliness standards and supports ordering and inventory processes. Additionally, the position provides indirect supervision, coaching, training, and scheduling support to student…",
-"apply_url": "https://www.tealhq.com/job/retail-lead_7ea1ad5c9cdc6b047ed9a17d54b3725d42cea?utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic",
-"via": "Colorado State University",
-"direct": true,
-"source": "Employer sites",
-"last_seen": "2026-11-28",
 "first_seen": "2026-11-20"
 },
 {
@@ -9172,24 +8236,6 @@
 "first_seen": "2026-11-20"
 },
 {
-"title": "Employer Relations and Co-op Coordinator for Walter Scott, Jr. College of Engineering",
-"company": "Colorado State University",
-"town": "Fort Collins",
-"type": "Full time",
-"category": "Office & Admin",
-"pay": "$58k–$61k/yr",
-"pay_sort": 61000.0,
-"posted": "2026-11-16",
-"description": "Job Description Position Summary: The Employer Relations and Co-op Coordinator is a full-time position shared by the Career Center and The Walter Scott, Jr. College of Engineering (WSCOE) that reports directly to the Assistant Director of Career Education for WSCOE. This position will be responsible for supporting employer and events engagement for WSCOE. This role is also responsible for developing and maintaining relationships with WSCOE-related employers recruiting CSU students for jobs, co-ops, and internships, and creating employer outreach strategies. The coordinator will leverage the…",
-"apply_url": "https://csusystem.wd12.myworkdayjobs.com/fortcollins_careers/job/Fort-Collins-CO/Employer-Relations-and-Co-op-Coordinator-for-Walter-Scott--Jr-College-of-Engineering_R2026108398?utm_source=scoutandtell&utm_medium=jobboard",
-"id": "7d65f6fd24f5",
-"via": "Colorado State University",
-"direct": true,
-"source": "Employer sites",
-"last_seen": "2026-11-28",
-"first_seen": "2026-11-25"
-},
-{
 "id": "ac85c28fb21a",
 "title": "Child Nutrition Team Member-Bamford Elementary School",
 "company": "Poudre School District",
@@ -9204,26 +8250,8 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://psdschools.schoolspring.com/?jobid=5979848&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-11-30",
+"last_seen": "2026-12-01",
 "first_seen": "2026-11-20"
-},
-{
-"title": "Career Education Manager, Career Center and College of Agricultural Sciences",
-"company": "Colorado State University",
-"town": "Fort Collins",
-"type": "Full time",
-"category": "Education & Childcare",
-"pay": "$69k–$72k/yr",
-"pay_sort": 72000.0,
-"posted": "2026-11-16",
-"description": "Job Description Position Summary: The Career Education Manager is a full-time, year-round position that serves as the Career Center’s lead for career education in the College of Agricultural Sciences (CAS). The Career Education Manager designs, coordinates, and delivers career curriculum to: educate all CSU students (with a focus on CAS students) about career paths; engage them in experiential learning opportunities and career planning; prepare them for their job search; and connect them with potential employers. The Career Education Manager establishes and maintains successful relationships…",
-"apply_url": "https://csusystem.wd12.myworkdayjobs.com/fortcollins_careers/job/Fort-Collins-CO/Career-Education-Manager--Career-Center-and-College_R2026108404?utm_source=scoutandtell&utm_medium=jobboard",
-"id": "9c7a074a12ed",
-"via": "Colorado State University",
-"direct": true,
-"source": "Employer sites",
-"last_seen": "2026-11-28",
-"first_seen": "2026-11-25"
 },
 {
 "title": "Calibration Technician III",
@@ -9260,24 +8288,6 @@
 "source": "Google Jobs",
 "last_seen": "2026-11-23",
 "first_seen": "2026-11-20"
-},
-{
-"title": "Assistant Professor of Occupational Therapy (Tenure-Track)",
-"company": "Colorado State University",
-"town": "Fort Collins",
-"type": "Full time",
-"category": "Healthcare",
-"pay": "$75k–$85k/yr",
-"pay_sort": 85000.0,
-"posted": "2026-11-16",
-"description": "Job Description Position Summary: The Department of Occupational Therapy is seeking two (2) nine-month, tenure track regular full-time faculty members at the rank of Assistant Professor to conduct and disseminate research; teach and mentor occupational therapy graduate (OTD & PhD) students and provide service to the Department, College and University. Brief Description of Academic Unit: The occupational therapy department seeks to optimize human performance and participation in everyday occupations, across all contexts and throughout the lifespan. We do this through excellence in teaching…",
-"apply_url": "https://csusystem.wd12.myworkdayjobs.com/fortcollins_careers/job/Fort-Collins-CO/Assistant-Professor_R2026107703?utm_source=scoutandtell&utm_medium=jobboard",
-"id": "a4ba6310ea13",
-"via": "Colorado State University",
-"direct": true,
-"source": "Employer sites",
-"last_seen": "2026-11-28",
-"first_seen": "2026-11-25"
 },
 {
 "title": "Senior Engineering and Security Program Manager, Security COE (San Jose, CA & FT. Collins, CO)",
@@ -9347,8 +8357,8 @@
 "via": "Greeley-Evans School District 6",
 "direct": true,
 "source": "Employer sites",
-"apply_url": "https://www.applitrack.com/greeley/onlineapp/default.aspx?AppliTrackJobId=16174&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-11-30",
+"apply_url": "https://www.applitrack.com/greeley/onlineapp/default.aspx?AppliTrackJobId=16187&utm_source=scoutandtell&utm_medium=jobboard",
+"last_seen": "2026-12-01",
 "first_seen": "2026-11-20"
 },
 {
@@ -9438,7 +8448,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://fcgov.csod.com/ux/ats/careersite/12/home/requisition/8697?c=fcgov&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-11-30",
+"last_seen": "2026-12-01",
 "first_seen": "2026-11-20"
 },
 {
@@ -9456,7 +8466,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://fcgov.csod.com/ux/ats/careersite/12/home/requisition/8698?c=fcgov&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-11-30",
+"last_seen": "2026-12-01",
 "first_seen": "2026-11-20"
 },
 {
@@ -9528,26 +8538,8 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=a70b4e51-0f48-41f7-bde6-f9a90b335781&ccId=19000101_000001&lang=en_US&jobId=970938&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-11-30",
+"last_seen": "2026-12-01",
 "first_seen": "2026-11-20"
-},
-{
-"id": "20bb6e423bf6",
-"title": "DHH Educational Interpreter Tutor, Chappelow K-8 Arts Magnet School'); document.write('",
-"company": "Greeley-Evans School District 6",
-"town": "Greeley",
-"type": "",
-"category": "Education & Childcare",
-"pay": "",
-"pay_sort": 0,
-"posted": "2026-11-12",
-"description": "",
-"via": "Greeley-Evans School District 6",
-"direct": true,
-"source": "Employer sites",
-"apply_url": "https://www.applitrack.com/greeley/onlineapp/default.aspx?AppliTrackJobId=16167&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-11-28",
-"first_seen": "2026-11-28"
 },
 {
 "id": "ddb74e47c1fd",
@@ -9564,7 +8556,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://www.applitrack.com/greeley/onlineapp/default.aspx?AppliTrackJobId=16167&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-11-30",
+"last_seen": "2026-12-01",
 "first_seen": "2026-11-20"
 },
 {
@@ -9600,7 +8592,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://psdschools.schoolspring.com/?jobid=5991326&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-11-30",
+"last_seen": "2026-12-01",
 "first_seen": "2026-11-20"
 },
 {
@@ -9618,7 +8610,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://psdschools.schoolspring.com/?jobid=5972478&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-11-30",
+"last_seen": "2026-12-01",
 "first_seen": "2026-11-20"
 },
 {
@@ -9726,7 +8718,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://psdschools.schoolspring.com/?jobid=5989725&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-11-30",
+"last_seen": "2026-12-01",
 "first_seen": "2026-11-20"
 },
 {
@@ -9744,7 +8736,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=efc2917c-9851-47b5-9929-8d0a710b4ca2&ccId=19000101_000001&lang=en_US&jobId=599355&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-11-30",
+"last_seen": "2026-12-01",
 "first_seen": "2026-11-20"
 },
 {
@@ -9780,7 +8772,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://psdschools.schoolspring.com/?jobid=5936573&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-11-30",
+"last_seen": "2026-12-01",
 "first_seen": "2026-11-20"
 },
 {
@@ -9798,7 +8790,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://psdschools.schoolspring.com/?jobid=5969688&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-11-30",
+"last_seen": "2026-12-01",
 "first_seen": "2026-11-20"
 },
 {
@@ -9816,7 +8808,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://psdschools.schoolspring.com/?jobid=5989935&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-11-30",
+"last_seen": "2026-12-01",
 "first_seen": "2026-11-20"
 },
 {
@@ -9834,7 +8826,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://www.applitrack.com/greeley/onlineapp/default.aspx?AppliTrackJobId=16170&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-11-30",
+"last_seen": "2026-12-01",
 "first_seen": "2026-11-20"
 },
 {
@@ -9870,7 +8862,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://www.applitrack.com/greeley/onlineapp/default.aspx?AppliTrackJobId=16169&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-11-30",
+"last_seen": "2026-12-01",
 "first_seen": "2026-11-20"
 },
 {
@@ -9888,7 +8880,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://psdschools.schoolspring.com/?jobid=5826080&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-11-30",
+"last_seen": "2026-12-01",
 "first_seen": "2026-11-20"
 },
 {
@@ -9906,7 +8898,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://unco.csod.com/ux/ats/careersite/1/home/requisition/1116?c=unco&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-11-30",
+"last_seen": "2026-12-01",
 "first_seen": "2026-11-20"
 },
 {
@@ -9924,7 +8916,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://psdschools.schoolspring.com/?jobid=5903255&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-11-30",
+"last_seen": "2026-12-01",
 "first_seen": "2026-11-20"
 },
 {
@@ -9960,7 +8952,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://www.applitrack.com/greeley/onlineapp/default.aspx?AppliTrackJobId=16168&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-11-28",
+"last_seen": "2026-12-01",
 "first_seen": "2026-11-20"
 },
 {
@@ -9996,7 +8988,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://www.applitrack.com/greeley/onlineapp/default.aspx?AppliTrackJobId=16165&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-11-30",
+"last_seen": "2026-12-01",
 "first_seen": "2026-11-20"
 },
 {
@@ -10014,7 +9006,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://unco.csod.com/ux/ats/careersite/1/home/requisition/1112?c=unco&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-11-30",
+"last_seen": "2026-12-01",
 "first_seen": "2026-11-20"
 },
 {
@@ -10032,7 +9024,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://unco.csod.com/ux/ats/careersite/1/home/requisition/1119?c=unco&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-11-30",
+"last_seen": "2026-12-01",
 "first_seen": "2026-11-20"
 },
 {
@@ -10050,7 +9042,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://psdschools.schoolspring.com/?jobid=5928516&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-11-30",
+"last_seen": "2026-12-01",
 "first_seen": "2026-11-20"
 },
 {
@@ -10068,7 +9060,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=a70b4e51-0f48-41f7-bde6-f9a90b335781&ccId=19000101_000001&lang=en_US&jobId=970806&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-11-30",
+"last_seen": "2026-12-01",
 "first_seen": "2026-11-20"
 },
 {
@@ -10086,7 +9078,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=a70b4e51-0f48-41f7-bde6-f9a90b335781&ccId=19000101_000001&lang=en_US&jobId=970805&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-11-30",
+"last_seen": "2026-12-01",
 "first_seen": "2026-11-20"
 },
 {
@@ -10104,7 +9096,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=a70b4e51-0f48-41f7-bde6-f9a90b335781&ccId=19000101_000001&lang=en_US&jobId=970760&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-11-30",
+"last_seen": "2026-12-01",
 "first_seen": "2026-11-20"
 },
 {
@@ -10122,7 +9114,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://fcgov.csod.com/ux/ats/careersite/12/home/requisition/8686?c=fcgov&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-11-30",
+"last_seen": "2026-12-01",
 "first_seen": "2026-11-20"
 },
 {
@@ -10176,7 +9168,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://unco.csod.com/ux/ats/careersite/1/home/requisition/1117?c=unco&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-11-30",
+"last_seen": "2026-12-01",
 "first_seen": "2026-11-20"
 },
 {
@@ -10194,7 +9186,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://www.applitrack.com/greeley/onlineapp/default.aspx?AppliTrackJobId=16164&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-11-30",
+"last_seen": "2026-12-01",
 "first_seen": "2026-11-20"
 },
 {
@@ -10212,7 +9204,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://psdschools.schoolspring.com/?jobid=5497752&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-11-30",
+"last_seen": "2026-12-01",
 "first_seen": "2026-11-20"
 },
 {
@@ -10230,7 +9222,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://psdschools.schoolspring.com/?jobid=5986041&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-11-30",
+"last_seen": "2026-12-01",
 "first_seen": "2026-11-20"
 },
 {
@@ -10248,7 +9240,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://psdschools.schoolspring.com/?jobid=5954813&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-11-30",
+"last_seen": "2026-12-01",
 "first_seen": "2026-11-20"
 },
 {
@@ -10302,7 +9294,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://www.applitrack.com/greeley/onlineapp/default.aspx?AppliTrackJobId=16163&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-11-28",
+"last_seen": "2026-12-01",
 "first_seen": "2026-11-20"
 },
 {
@@ -10374,7 +9366,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://www.applitrack.com/greeley/onlineapp/default.aspx?AppliTrackJobId=16162&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-11-30",
+"last_seen": "2026-12-01",
 "first_seen": "2026-11-20"
 },
 {
@@ -10392,7 +9384,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://www.applitrack.com/greeley/onlineapp/default.aspx?AppliTrackJobId=16161&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-11-30",
+"last_seen": "2026-12-01",
 "first_seen": "2026-11-20"
 },
 {
@@ -10410,7 +9402,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://fcgov.csod.com/ux/ats/careersite/12/home/requisition/7980?c=fcgov&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-11-30",
+"last_seen": "2026-12-01",
 "first_seen": "2026-11-20"
 },
 {
@@ -10446,7 +9438,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://psdschools.schoolspring.com/?jobid=5972416&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-11-30",
+"last_seen": "2026-12-01",
 "first_seen": "2026-11-20"
 },
 {
@@ -10464,7 +9456,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://psdschools.schoolspring.com/?jobid=5972415&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-11-30",
+"last_seen": "2026-12-01",
 "first_seen": "2026-11-20"
 },
 {
@@ -10482,7 +9474,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=efc2917c-9851-47b5-9929-8d0a710b4ca2&ccId=19000101_000001&lang=en_US&jobId=490069&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-11-30",
+"last_seen": "2026-12-01",
 "first_seen": "2026-11-20"
 },
 {
@@ -10554,7 +9546,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=efc2917c-9851-47b5-9929-8d0a710b4ca2&ccId=19000101_000001&lang=en_US&jobId=596203&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-11-30",
+"last_seen": "2026-12-01",
 "first_seen": "2026-11-20"
 },
 {
@@ -10571,8 +9563,8 @@
 "via": "Salud Family Health",
 "direct": true,
 "source": "Employer sites",
-"apply_url": "https://jobs.smartrecruiters.com/SaludFamilyHealthCenters/744000159660849?utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-11-30",
+"apply_url": "https://jobs.smartrecruiters.com/SaludFamilyHealthCenters/744000164407439?utm_source=scoutandtell&utm_medium=jobboard",
+"last_seen": "2026-12-01",
 "first_seen": "2026-11-20"
 },
 {
@@ -10590,7 +9582,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://psdschools.schoolspring.com/?jobid=5982903&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-11-30",
+"last_seen": "2026-12-01",
 "first_seen": "2026-11-20"
 },
 {
@@ -10608,7 +9600,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://psdschools.schoolspring.com/?jobid=5751706&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-11-30",
+"last_seen": "2026-12-01",
 "first_seen": "2026-11-20"
 },
 {
@@ -10734,7 +9726,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=a70b4e51-0f48-41f7-bde6-f9a90b335781&ccId=19000101_000001&lang=en_US&jobId=970539&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-11-30",
+"last_seen": "2026-12-01",
 "first_seen": "2026-11-20"
 },
 {
@@ -10770,7 +9762,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://psdschools.schoolspring.com/?jobid=5979668&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-11-30",
+"last_seen": "2026-12-01",
 "first_seen": "2026-11-20"
 },
 {
@@ -10788,7 +9780,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=a70b4e51-0f48-41f7-bde6-f9a90b335781&ccId=19000101_000001&lang=en_US&jobId=970527&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-11-30",
+"last_seen": "2026-12-01",
 "first_seen": "2026-11-20"
 },
 {
@@ -10806,7 +9798,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=a70b4e51-0f48-41f7-bde6-f9a90b335781&ccId=19000101_000001&lang=en_US&jobId=970533&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-11-30",
+"last_seen": "2026-12-01",
 "first_seen": "2026-11-20"
 },
 {
@@ -10824,7 +9816,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=a70b4e51-0f48-41f7-bde6-f9a90b335781&ccId=19000101_000001&lang=en_US&jobId=970531&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-11-30",
+"last_seen": "2026-12-01",
 "first_seen": "2026-11-20"
 },
 {
@@ -10842,7 +9834,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=a70b4e51-0f48-41f7-bde6-f9a90b335781&ccId=19000101_000001&lang=en_US&jobId=970534&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-11-30",
+"last_seen": "2026-12-01",
 "first_seen": "2026-11-20"
 },
 {
@@ -10860,7 +9852,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=a70b4e51-0f48-41f7-bde6-f9a90b335781&ccId=19000101_000001&lang=en_US&jobId=970529&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-11-30",
+"last_seen": "2026-12-01",
 "first_seen": "2026-11-20"
 },
 {
@@ -10878,7 +9870,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=a70b4e51-0f48-41f7-bde6-f9a90b335781&ccId=19000101_000001&lang=en_US&jobId=970248&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-11-30",
+"last_seen": "2026-12-01",
 "first_seen": "2026-11-20"
 },
 {
@@ -10896,7 +9888,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://www.applitrack.com/greeley/onlineapp/default.aspx?AppliTrackJobId=16157&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-11-30",
+"last_seen": "2026-12-01",
 "first_seen": "2026-11-20"
 },
 {
@@ -10914,7 +9906,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://psdschools.schoolspring.com/?jobid=5948683&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-11-30",
+"last_seen": "2026-12-01",
 "first_seen": "2026-11-20"
 },
 {
@@ -10949,8 +9941,8 @@
 "via": "Salud Family Health",
 "direct": true,
 "source": "Employer sites",
-"apply_url": "https://jobs.smartrecruiters.com/SaludFamilyHealthCenters/744000158606074?utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-11-30",
+"apply_url": "https://jobs.smartrecruiters.com/SaludFamilyHealthCenters/744000164399219?utm_source=scoutandtell&utm_medium=jobboard",
+"last_seen": "2026-12-01",
 "first_seen": "2026-11-20"
 },
 {
@@ -10985,8 +9977,8 @@
 "via": "Salud Family Health",
 "direct": true,
 "source": "Employer sites",
-"apply_url": "https://jobs.smartrecruiters.com/SaludFamilyHealthCenters/744000158584799?utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-11-30",
+"apply_url": "https://jobs.smartrecruiters.com/SaludFamilyHealthCenters/744000164381299?utm_source=scoutandtell&utm_medium=jobboard",
+"last_seen": "2026-12-01",
 "first_seen": "2026-11-20"
 },
 {
@@ -11004,7 +9996,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://www.applitrack.com/greeley/onlineapp/default.aspx?AppliTrackJobId=16154&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-11-30",
+"last_seen": "2026-12-01",
 "first_seen": "2026-11-20"
 },
 {
@@ -11021,8 +10013,8 @@
 "via": "Salud Family Health",
 "direct": true,
 "source": "Employer sites",
-"apply_url": "https://jobs.smartrecruiters.com/SaludFamilyHealthCenters/744000158606899?utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-11-30",
+"apply_url": "https://jobs.smartrecruiters.com/SaludFamilyHealthCenters/744000164387359?utm_source=scoutandtell&utm_medium=jobboard",
+"last_seen": "2026-12-01",
 "first_seen": "2026-11-20"
 },
 {
@@ -11040,7 +10032,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://www.applitrack.com/greeley/onlineapp/default.aspx?AppliTrackJobId=16156&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-11-30",
+"last_seen": "2026-12-01",
 "first_seen": "2026-11-20"
 },
 {
@@ -11094,7 +10086,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://www.applitrack.com/greeley/onlineapp/default.aspx?AppliTrackJobId=16155&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-11-30",
+"last_seen": "2026-12-01",
 "first_seen": "2026-11-20"
 },
 {
@@ -11112,7 +10104,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://psdschools.schoolspring.com/?jobid=5976674&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-11-30",
+"last_seen": "2026-12-01",
 "first_seen": "2026-11-20"
 },
 {
@@ -11130,7 +10122,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=efc2917c-9851-47b5-9929-8d0a710b4ca2&ccId=19000101_000001&lang=en_US&jobId=599859&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-11-30",
+"last_seen": "2026-12-01",
 "first_seen": "2026-11-20"
 },
 {
@@ -11148,7 +10140,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://psdschools.schoolspring.com/?jobid=5960856&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-11-30",
+"last_seen": "2026-12-01",
 "first_seen": "2026-11-20"
 },
 {
@@ -11166,7 +10158,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://psdschools.schoolspring.com/?jobid=5975411&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-11-30",
+"last_seen": "2026-12-01",
 "first_seen": "2026-11-24"
 },
 {
@@ -11206,24 +10198,6 @@
 "first_seen": "2026-11-20"
 },
 {
-"title": "Manager, Engineering",
-"company": "Water Pik",
-"town": "Fort Collins",
-"type": "",
-"category": "Office & Admin",
-"pay": "",
-"pay_sort": 0,
-"posted": "2026-10-27",
-"description": "",
-"apply_url": "https://churchdwight.wd1.myworkdayjobs.com/waterpikcareers/job/USA-Fort-Collins-CO/Manager--Engineering_R2026-15058?utm_source=scoutandtell&utm_medium=jobboard",
-"id": "1a620ab6cde7",
-"via": "Water Pik",
-"direct": true,
-"source": "Employer sites",
-"last_seen": "2026-11-28",
-"first_seen": "2026-11-26"
-},
-{
 "id": "b35911ff8085",
 "title": "Early Childhood Teacher (2 Positions), Scott Elementary School",
 "company": "Greeley-Evans School District 6",
@@ -11238,7 +10212,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://www.applitrack.com/greeley/onlineapp/default.aspx?AppliTrackJobId=16152&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-11-30",
+"last_seen": "2026-12-01",
 "first_seen": "2026-11-20"
 },
 {
@@ -11274,7 +10248,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://www.applitrack.com/greeley/onlineapp/default.aspx?AppliTrackJobId=16150&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-11-30",
+"last_seen": "2026-12-01",
 "first_seen": "2026-11-20"
 },
 {
@@ -11310,7 +10284,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://psdschools.schoolspring.com/?jobid=5895695&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-11-30",
+"last_seen": "2026-12-01",
 "first_seen": "2026-11-20"
 },
 {
@@ -11328,7 +10302,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=a70b4e51-0f48-41f7-bde6-f9a90b335781&ccId=19000101_000001&lang=en_US&jobId=970235&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-11-30",
+"last_seen": "2026-12-01",
 "first_seen": "2026-11-20"
 },
 {
@@ -11346,7 +10320,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=a70b4e51-0f48-41f7-bde6-f9a90b335781&ccId=19000101_000001&lang=en_US&jobId=970234&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-11-30",
+"last_seen": "2026-12-01",
 "first_seen": "2026-11-20"
 },
 {
@@ -11364,7 +10338,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://www.applitrack.com/greeley/onlineapp/default.aspx?AppliTrackJobId=16151&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-11-30",
+"last_seen": "2026-12-01",
 "first_seen": "2026-11-20"
 },
 {
@@ -11382,7 +10356,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://unco.csod.com/ux/ats/careersite/1/home/requisition/1103?c=unco&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-11-30",
+"last_seen": "2026-12-01",
 "first_seen": "2026-11-20"
 },
 {
@@ -11400,7 +10374,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://psdschools.schoolspring.com/?jobid=5885746&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-11-30",
+"last_seen": "2026-12-01",
 "first_seen": "2026-11-20"
 },
 {
@@ -11418,26 +10392,8 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://unco.csod.com/ux/ats/careersite/1/home/requisition/1109?c=unco&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-11-30",
+"last_seen": "2026-12-01",
 "first_seen": "2026-11-20"
-},
-{
-"id": "cc71bd814ed4",
-"title": "Assistant Building Manager, Tointon Academy of Pre-Enigineering",
-"company": "Greeley-Evans School District 6",
-"town": "Greeley",
-"type": "",
-"category": "Office & Admin",
-"pay": "",
-"pay_sort": 0,
-"posted": "2026-10-23",
-"description": "",
-"via": "Greeley-Evans School District 6",
-"direct": true,
-"source": "Employer sites",
-"apply_url": "https://www.applitrack.com/greeley/onlineapp/default.aspx?AppliTrackJobId=16149&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-11-28",
-"first_seen": "2026-11-24"
 },
 {
 "id": "d3f5ba072b0d",
@@ -11508,7 +10464,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://unco.csod.com/ux/ats/careersite/1/home/requisition/1107?c=unco&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-11-30",
+"last_seen": "2026-12-01",
 "first_seen": "2026-11-20"
 },
 {
@@ -11544,25 +10500,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://www.applitrack.com/greeley/onlineapp/default.aspx?AppliTrackJobId=16147&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-11-30",
-"first_seen": "2026-11-20"
-},
-{
-"title": "Client Care Coordinator - Overnights",
-"company": "Colorado State University",
-"town": "Fort Collins",
-"type": "",
-"category": "Healthcare",
-"pay": "",
-"pay_sort": 0,
-"posted": "2026-10-21",
-"description": "",
-"apply_url": "https://csusystem.wd12.myworkdayjobs.com/fortcollins_careers/job/Fort-Collins-CO/Client-Care-Coordinator---Overnights_R2026107765?utm_source=scoutandtell&utm_medium=jobboard",
-"id": "1053158899f5",
-"via": "Colorado State University",
-"direct": true,
-"source": "Employer sites",
-"last_seen": "2026-11-28",
+"last_seen": "2026-12-01",
 "first_seen": "2026-11-20"
 },
 {
@@ -11580,7 +10518,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://unco.csod.com/ux/ats/careersite/1/home/requisition/1105?c=unco&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-11-30",
+"last_seen": "2026-12-01",
 "first_seen": "2026-11-20"
 },
 {
@@ -11652,7 +10590,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://psdschools.schoolspring.com/?jobid=5889006&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-11-30",
+"last_seen": "2026-12-01",
 "first_seen": "2026-11-20"
 },
 {
@@ -11688,7 +10626,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://www.applitrack.com/greeley/onlineapp/default.aspx?AppliTrackJobId=16145&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-11-30",
+"last_seen": "2026-12-01",
 "first_seen": "2026-11-20"
 },
 {
@@ -11710,6 +10648,24 @@
 "first_seen": "2026-11-30"
 },
 {
+"id": "2da9a9424348",
+"title": "Head Volleyball Coach, Northridge High School (2027-2028 School Year)",
+"company": "Greeley-Evans School District 6",
+"town": "Greeley",
+"type": "",
+"category": "Education & Childcare",
+"pay": "",
+"pay_sort": 0,
+"posted": "2026-10-20",
+"description": "",
+"via": "Greeley-Evans School District 6",
+"direct": true,
+"source": "Employer sites",
+"apply_url": "https://www.applitrack.com/greeley/onlineapp/default.aspx?AppliTrackJobId=16146&utm_source=scoutandtell&utm_medium=jobboard",
+"last_seen": "2026-12-01",
+"first_seen": "2026-12-01"
+},
+{
 "id": "84811d717b29",
 "title": "Assistant Technical Director Campus Commons",
 "company": "University of Northern Colorado",
@@ -11724,7 +10680,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://unco.csod.com/ux/ats/careersite/1/home/requisition/1106?c=unco&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-11-30",
+"last_seen": "2026-12-01",
 "first_seen": "2026-11-20"
 },
 {
@@ -11760,7 +10716,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://www.applitrack.com/greeley/onlineapp/default.aspx?AppliTrackJobId=16140&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-11-30",
+"last_seen": "2026-12-01",
 "first_seen": "2026-11-20"
 },
 {
@@ -11778,7 +10734,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://psdschools.schoolspring.com/?jobid=5905086&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-11-30",
+"last_seen": "2026-12-01",
 "first_seen": "2026-11-20"
 },
 {
@@ -11814,7 +10770,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=a70b4e51-0f48-41f7-bde6-f9a90b335781&ccId=19000101_000001&lang=en_US&jobId=969913&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-11-30",
+"last_seen": "2026-12-01",
 "first_seen": "2026-11-20"
 },
 {
@@ -11832,7 +10788,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=a70b4e51-0f48-41f7-bde6-f9a90b335781&ccId=19000101_000001&lang=en_US&jobId=969908&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-11-30",
+"last_seen": "2026-12-01",
 "first_seen": "2026-11-20"
 },
 {
@@ -11850,7 +10806,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://www.applitrack.com/greeley/onlineapp/default.aspx?AppliTrackJobId=16138&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-11-30",
+"last_seen": "2026-12-01",
 "first_seen": "2026-11-20"
 },
 {
@@ -11868,7 +10824,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=efc2917c-9851-47b5-9929-8d0a710b4ca2&ccId=19000101_000001&lang=en_US&jobId=599353&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-11-30",
+"last_seen": "2026-12-01",
 "first_seen": "2026-11-20"
 },
 {
@@ -11904,7 +10860,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://www.applitrack.com/greeley/onlineapp/default.aspx?AppliTrackJobId=16136&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-11-28",
+"last_seen": "2026-12-01",
 "first_seen": "2026-11-28"
 },
 {
@@ -11940,7 +10896,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://psdschools.schoolspring.com/?jobid=5909864&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-11-30",
+"last_seen": "2026-12-01",
 "first_seen": "2026-11-20"
 },
 {
@@ -11958,7 +10914,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://psdschools.schoolspring.com/?jobid=5900723&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-11-30",
+"last_seen": "2026-12-01",
 "first_seen": "2026-11-20"
 },
 {
@@ -12030,7 +10986,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=efc2917c-9851-47b5-9929-8d0a710b4ca2&ccId=19000101_000001&lang=en_US&jobId=599306&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-11-30",
+"last_seen": "2026-12-01",
 "first_seen": "2026-11-20"
 },
 {
@@ -12084,7 +11040,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=efc2917c-9851-47b5-9929-8d0a710b4ca2&ccId=19000101_000001&lang=en_US&jobId=597652&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-11-30",
+"last_seen": "2026-12-01",
 "first_seen": "2026-11-20"
 },
 {
@@ -12102,7 +11058,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://www.applitrack.com/greeley/onlineapp/default.aspx?AppliTrackJobId=16134&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-11-30",
+"last_seen": "2026-12-01",
 "first_seen": "2026-11-24"
 },
 {
@@ -12124,24 +11080,6 @@
 "first_seen": "2026-11-30"
 },
 {
-"title": "SAP Basis and Security Administrator",
-"company": "Woodward",
-"town": "Fort Collins",
-"type": "Full time",
-"category": "Office & Admin",
-"pay": "",
-"pay_sort": 0,
-"posted": "2026-10-08",
-"description": "Woodward is committed to creating a great workplace for all team members. Our company and its members are committed to acting with integrity, being respectful and accountable to one another, and staying humble and driven, while maintaining the highest professional and ethical standards. We are steadfastly committed to attracting the best talent across our communities creating a rewarding workplace. Together we are fulfilling our purpose to design and deliver energy control solutions our partners count on to power a clean future. Woodward supports our members’ wellbeing and regularly…",
-"apply_url": "https://woodward.wd5.myworkdayjobs.com/woodward/job/Niles-IL-US/SAP-Basis-and-Security-Administrator_JR110796?utm_source=scoutandtell&utm_medium=jobboard",
-"id": "14072931e6fd",
-"via": "Woodward",
-"direct": true,
-"source": "Employer sites",
-"last_seen": "2026-11-28",
-"first_seen": "2026-11-28"
-},
-{
 "id": "a2bcd5dcaa7f",
 "title": "Paramedic – Behavioral Health",
 "company": "SummitStone Health Partners",
@@ -12156,7 +11094,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=efc2917c-9851-47b5-9929-8d0a710b4ca2&ccId=19000101_000001&lang=en_US&jobId=576361&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-11-30",
+"last_seen": "2026-12-01",
 "first_seen": "2026-11-20"
 },
 {
@@ -12174,7 +11112,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://fcgov.csod.com/ux/ats/careersite/12/home/requisition/8207?c=fcgov&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-11-30",
+"last_seen": "2026-12-01",
 "first_seen": "2026-11-20"
 },
 {
@@ -12192,7 +11130,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://psdschools.schoolspring.com/?jobid=5955350&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-11-30",
+"last_seen": "2026-12-01",
 "first_seen": "2026-11-20"
 },
 {
@@ -12210,7 +11148,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=efc2917c-9851-47b5-9929-8d0a710b4ca2&ccId=19000101_000001&lang=en_US&jobId=595733&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-11-30",
+"last_seen": "2026-12-01",
 "first_seen": "2026-11-20"
 },
 {
@@ -12228,7 +11166,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://www.applitrack.com/greeley/onlineapp/default.aspx?AppliTrackJobId=16132&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-11-30",
+"last_seen": "2026-12-01",
 "first_seen": "2026-11-20"
 },
 {
@@ -12246,7 +11184,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://www.applitrack.com/greeley/onlineapp/default.aspx?AppliTrackJobId=16133&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-11-30",
+"last_seen": "2026-12-01",
 "first_seen": "2026-11-29"
 },
 {
@@ -12264,7 +11202,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://www.applitrack.com/greeley/onlineapp/default.aspx?AppliTrackJobId=16130&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-11-28",
+"last_seen": "2026-12-01",
 "first_seen": "2026-11-28"
 },
 {
@@ -12300,7 +11238,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://unco.csod.com/ux/ats/careersite/1/home/requisition/1102?c=unco&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-11-30",
+"last_seen": "2026-12-01",
 "first_seen": "2026-11-20"
 },
 {
@@ -12318,7 +11256,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://unco.csod.com/ux/ats/careersite/1/home/requisition/1101?c=unco&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-11-30",
+"last_seen": "2026-12-01",
 "first_seen": "2026-11-20"
 },
 {
@@ -12336,7 +11274,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://www.applitrack.com/greeley/onlineapp/default.aspx?AppliTrackJobId=16125&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-11-30",
+"last_seen": "2026-12-01",
 "first_seen": "2026-11-20"
 },
 {
@@ -12372,7 +11310,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://www.applitrack.com/greeley/onlineapp/default.aspx?AppliTrackJobId=16118&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-11-30",
+"last_seen": "2026-12-01",
 "first_seen": "2026-11-20"
 },
 {
@@ -12390,7 +11328,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://www.applitrack.com/greeley/onlineapp/default.aspx?AppliTrackJobId=16119&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-11-30",
+"last_seen": "2026-12-01",
 "first_seen": "2026-11-20"
 },
 {
@@ -12408,7 +11346,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://psdschools.schoolspring.com/?jobid=5928520&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-11-30",
+"last_seen": "2026-12-01",
 "first_seen": "2026-11-20"
 },
 {
@@ -12426,7 +11364,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://www.applitrack.com/greeley/onlineapp/default.aspx?AppliTrackJobId=16121&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-11-30",
+"last_seen": "2026-12-01",
 "first_seen": "2026-11-20"
 },
 {
@@ -12444,7 +11382,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://www.applitrack.com/greeley/onlineapp/default.aspx?AppliTrackJobId=16120&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-11-30",
+"last_seen": "2026-12-01",
 "first_seen": "2026-11-20"
 },
 {
@@ -12498,7 +11436,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://www.applitrack.com/greeley/onlineapp/default.aspx?AppliTrackJobId=16124&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-11-30",
+"last_seen": "2026-12-01",
 "first_seen": "2026-11-20"
 },
 {
@@ -12516,7 +11454,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=a70b4e51-0f48-41f7-bde6-f9a90b335781&ccId=19000101_000001&lang=en_US&jobId=969438&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-11-30",
+"last_seen": "2026-12-01",
 "first_seen": "2026-11-20"
 },
 {
@@ -12556,24 +11494,6 @@
 "first_seen": "2026-11-30"
 },
 {
-"title": "Manager, Engineering IT Systems (PLM)",
-"company": "Woodward",
-"town": "Fort Collins",
-"type": "Full time",
-"category": "Office & Admin",
-"pay": "",
-"pay_sort": 0,
-"posted": "2026-10-01",
-"description": "Woodward is committed to creating a great workplace for all team members. Our company and its members are committed to acting with integrity, being respectful and accountable to one another, and staying humble and driven, while maintaining the highest professional and ethical standards. We are steadfastly committed to attracting the best talent across our communities creating a rewarding workplace. Together we are fulfilling our purpose to design and deliver energy control solutions our partners count on to power a clean future. Woodward supports our members’ wellbeing and regularly…",
-"apply_url": "https://woodward.wd5.myworkdayjobs.com/woodward/job/Fort-Collins---Lincoln-Campus-HQ/Manager--Engineering-IT-Systems_JR110230?utm_source=scoutandtell&utm_medium=jobboard",
-"id": "64f14d673ed7",
-"via": "Woodward",
-"direct": true,
-"source": "Employer sites",
-"last_seen": "2026-11-28",
-"first_seen": "2026-11-28"
-},
-{
 "id": "e3a2f9998986",
 "title": "Guest Teacher 2026-2027 (Certified Substitute)",
 "company": "Greeley-Evans School District 6",
@@ -12588,7 +11508,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://www.applitrack.com/greeley/onlineapp/default.aspx?AppliTrackJobId=16111&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-11-30",
+"last_seen": "2026-12-01",
 "first_seen": "2026-11-20"
 },
 {
@@ -12606,7 +11526,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://unco.csod.com/ux/ats/careersite/1/home/requisition/1098?c=unco&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-11-30",
+"last_seen": "2026-12-01",
 "first_seen": "2026-11-20"
 },
 {
@@ -12624,7 +11544,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://www.applitrack.com/greeley/onlineapp/default.aspx?AppliTrackJobId=16112&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-11-30",
+"last_seen": "2026-12-01",
 "first_seen": "2026-11-20"
 },
 {
@@ -12642,7 +11562,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://unco.csod.com/ux/ats/careersite/1/home/requisition/1100?c=unco&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-11-30",
+"last_seen": "2026-12-01",
 "first_seen": "2026-11-20"
 },
 {
@@ -12696,7 +11616,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://www.applitrack.com/greeley/onlineapp/default.aspx?AppliTrackJobId=16108&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-11-30",
+"last_seen": "2026-12-01",
 "first_seen": "2026-11-20"
 },
 {
@@ -12750,7 +11670,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://psdschools.schoolspring.com/?jobid=5941871&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-11-30",
+"last_seen": "2026-12-01",
 "first_seen": "2026-11-20"
 },
 {
@@ -12768,7 +11688,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=efc2917c-9851-47b5-9929-8d0a710b4ca2&ccId=19000101_000001&lang=en_US&jobId=598715&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-11-30",
+"last_seen": "2026-12-01",
 "first_seen": "2026-11-24"
 },
 {
@@ -12804,7 +11724,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://www.applitrack.com/greeley/onlineapp/default.aspx?AppliTrackJobId=16106&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-11-30",
+"last_seen": "2026-12-01",
 "first_seen": "2026-11-20"
 },
 {
@@ -12822,7 +11742,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://www.applitrack.com/greeley/onlineapp/default.aspx?AppliTrackJobId=16101&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-11-30",
+"last_seen": "2026-12-01",
 "first_seen": "2026-11-20"
 },
 {
@@ -12840,7 +11760,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://www.applitrack.com/greeley/onlineapp/default.aspx?AppliTrackJobId=16102&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-11-30",
+"last_seen": "2026-12-01",
 "first_seen": "2026-11-20"
 },
 {
@@ -12858,7 +11778,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://unco.csod.com/ux/ats/careersite/1/home/requisition/1092?c=unco&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-11-30",
+"last_seen": "2026-12-01",
 "first_seen": "2026-11-20"
 },
 {
@@ -12876,7 +11796,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://unco.csod.com/ux/ats/careersite/1/home/requisition/1093?c=unco&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-11-30",
+"last_seen": "2026-12-01",
 "first_seen": "2026-11-20"
 },
 {
@@ -12912,7 +11832,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://www.applitrack.com/greeley/onlineapp/default.aspx?AppliTrackJobId=16099&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-11-30",
+"last_seen": "2026-12-01",
 "first_seen": "2026-11-20"
 },
 {
@@ -12966,7 +11886,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://www.applitrack.com/greeley/onlineapp/default.aspx?AppliTrackJobId=16095&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-11-30",
+"last_seen": "2026-12-01",
 "first_seen": "2026-11-20"
 },
 {
@@ -12984,7 +11904,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://unco.csod.com/ux/ats/careersite/1/home/requisition/1086?c=unco&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-11-30",
+"last_seen": "2026-12-01",
 "first_seen": "2026-11-20"
 },
 {
@@ -13002,7 +11922,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://www.applitrack.com/greeley/onlineapp/default.aspx?AppliTrackJobId=16093&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-11-30",
+"last_seen": "2026-12-01",
 "first_seen": "2026-11-20"
 },
 {
@@ -13020,7 +11940,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://unco.csod.com/ux/ats/careersite/1/home/requisition/1088?c=unco&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-11-30",
+"last_seen": "2026-12-01",
 "first_seen": "2026-11-20"
 },
 {
@@ -13038,7 +11958,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://unco.csod.com/ux/ats/careersite/1/home/requisition/1087?c=unco&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-11-30",
+"last_seen": "2026-12-01",
 "first_seen": "2026-11-20"
 },
 {
@@ -13056,7 +11976,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://psdschools.schoolspring.com/?jobid=5747646&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-11-30",
+"last_seen": "2026-12-01",
 "first_seen": "2026-11-20"
 },
 {
@@ -13074,7 +11994,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://www.applitrack.com/greeley/onlineapp/default.aspx?AppliTrackJobId=16092&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-11-30",
+"last_seen": "2026-12-01",
 "first_seen": "2026-11-20"
 },
 {
@@ -13092,7 +12012,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://www.applitrack.com/greeley/onlineapp/default.aspx?AppliTrackJobId=16088&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-11-30",
+"last_seen": "2026-12-01",
 "first_seen": "2026-11-20"
 },
 {
@@ -13146,7 +12066,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://www.applitrack.com/greeley/onlineapp/default.aspx?AppliTrackJobId=16089&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-11-30",
+"last_seen": "2026-12-01",
 "first_seen": "2026-11-20"
 },
 {
@@ -13164,7 +12084,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://www.applitrack.com/greeley/onlineapp/default.aspx?AppliTrackJobId=16085&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-11-30",
+"last_seen": "2026-12-01",
 "first_seen": "2026-11-20"
 },
 {
@@ -13200,7 +12120,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://www.applitrack.com/greeley/onlineapp/default.aspx?AppliTrackJobId=16082&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-11-30",
+"last_seen": "2026-12-01",
 "first_seen": "2026-11-20"
 },
 {
@@ -13218,7 +12138,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://psdschools.schoolspring.com/?jobid=5900905&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-11-30",
+"last_seen": "2026-12-01",
 "first_seen": "2026-11-20"
 },
 {
@@ -13236,7 +12156,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://psdschools.schoolspring.com/?jobid=5876676&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-11-30",
+"last_seen": "2026-12-01",
 "first_seen": "2026-11-20"
 },
 {
@@ -13254,7 +12174,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://psdschools.schoolspring.com/?jobid=5913529&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-11-30",
+"last_seen": "2026-12-01",
 "first_seen": "2026-11-20"
 },
 {
@@ -13290,7 +12210,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://www.applitrack.com/greeley/onlineapp/default.aspx?AppliTrackJobId=16078&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-11-30",
+"last_seen": "2026-12-01",
 "first_seen": "2026-11-20"
 },
 {
@@ -13308,7 +12228,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://www.applitrack.com/greeley/onlineapp/default.aspx?AppliTrackJobId=16079&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-11-30",
+"last_seen": "2026-12-01",
 "first_seen": "2026-11-20"
 },
 {
@@ -13344,43 +12264,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://unco.csod.com/ux/ats/careersite/1/home/requisition/1078?c=unco&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-11-30",
-"first_seen": "2026-11-20"
-},
-{
-"id": "5cd7f5517546",
-"title": "Preschool Assistant (2 Positions), James Madison STEAM Academy",
-"company": "Greeley-Evans School District 6",
-"town": "Greeley",
-"type": "",
-"category": "Education & Childcare",
-"pay": "",
-"pay_sort": 0,
-"posted": "2026-08-27",
-"description": "",
-"via": "Greeley-Evans School District 6",
-"direct": true,
-"source": "Employer sites",
-"apply_url": "https://www.applitrack.com/greeley/onlineapp/default.aspx?AppliTrackJobId=16077&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-11-28",
-"first_seen": "2026-11-20"
-},
-{
-"id": "94cf0a8cc3cf",
-"title": "Lunch Monitor, James Madison STEAM Academy",
-"company": "Greeley-Evans School District 6",
-"town": "Greeley",
-"type": "",
-"category": "Education & Childcare",
-"pay": "",
-"pay_sort": 0,
-"posted": "2026-08-27",
-"description": "",
-"via": "Greeley-Evans School District 6",
-"direct": true,
-"source": "Employer sites",
-"apply_url": "https://www.applitrack.com/greeley/onlineapp/default.aspx?AppliTrackJobId=16076&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-11-28",
+"last_seen": "2026-12-01",
 "first_seen": "2026-11-20"
 },
 {
@@ -13398,7 +12282,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://unco.csod.com/ux/ats/careersite/1/home/requisition/1075?c=unco&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-11-30",
+"last_seen": "2026-12-01",
 "first_seen": "2026-11-20"
 },
 {
@@ -13416,7 +12300,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://www.applitrack.com/greeley/onlineapp/default.aspx?AppliTrackJobId=16069&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-11-30",
+"last_seen": "2026-12-01",
 "first_seen": "2026-11-20"
 },
 {
@@ -13488,7 +12372,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://unco.csod.com/ux/ats/careersite/1/home/requisition/1073?c=unco&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-11-30",
+"last_seen": "2026-12-01",
 "first_seen": "2026-11-20"
 },
 {
@@ -13506,7 +12390,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://psdschools.schoolspring.com/?jobid=5895185&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-11-30",
+"last_seen": "2026-12-01",
 "first_seen": "2026-11-20"
 },
 {
@@ -13524,25 +12408,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://psdschools.schoolspring.com/?jobid=5892234&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-11-30",
-"first_seen": "2026-11-20"
-},
-{
-"id": "0ead8cc08896",
-"title": "Assistant Track Coach (2 Postions), Winograd PK-8 School",
-"company": "Greeley-Evans School District 6",
-"town": "Greeley",
-"type": "",
-"category": "Education & Childcare",
-"pay": "",
-"pay_sort": 0,
-"posted": "2026-08-17",
-"description": "",
-"via": "Greeley-Evans School District 6",
-"direct": true,
-"source": "Employer sites",
-"apply_url": "https://www.applitrack.com/greeley/onlineapp/default.aspx?AppliTrackJobId=16048&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-11-28",
+"last_seen": "2026-12-01",
 "first_seen": "2026-11-20"
 },
 {
@@ -13578,7 +12444,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://psdschools.schoolspring.com/?jobid=5885629&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-11-30",
+"last_seen": "2026-12-01",
 "first_seen": "2026-11-20"
 },
 {
@@ -13596,7 +12462,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://www.applitrack.com/greeley/onlineapp/default.aspx?AppliTrackJobId=16041&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-11-30",
+"last_seen": "2026-12-01",
 "first_seen": "2026-11-20"
 },
 {
@@ -13614,7 +12480,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://psdschools.schoolspring.com/?jobid=5881503&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-11-30",
+"last_seen": "2026-12-01",
 "first_seen": "2026-11-20"
 },
 {
@@ -13632,7 +12498,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://psdschools.schoolspring.com/?jobid=5877877&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-11-30",
+"last_seen": "2026-12-01",
 "first_seen": "2026-11-20"
 },
 {
@@ -13650,7 +12516,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://unco.csod.com/ux/ats/careersite/1/home/requisition/1064?c=unco&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-11-30",
+"last_seen": "2026-12-01",
 "first_seen": "2026-11-20"
 },
 {
@@ -13668,7 +12534,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://unco.csod.com/ux/ats/careersite/1/home/requisition/1061?c=unco&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-11-30",
+"last_seen": "2026-12-01",
 "first_seen": "2026-11-20"
 },
 {
@@ -13686,7 +12552,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://www.applitrack.com/greeley/onlineapp/default.aspx?AppliTrackJobId=16030&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-11-30",
+"last_seen": "2026-12-01",
 "first_seen": "2026-11-20"
 },
 {
@@ -13704,7 +12570,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://unco.csod.com/ux/ats/careersite/1/home/requisition/1058?c=unco&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-11-30",
+"last_seen": "2026-12-01",
 "first_seen": "2026-11-20"
 },
 {
@@ -13722,7 +12588,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://www.applitrack.com/greeley/onlineapp/default.aspx?AppliTrackJobId=16027&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-11-30",
+"last_seen": "2026-12-01",
 "first_seen": "2026-11-20"
 },
 {
@@ -13740,7 +12606,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://www.applitrack.com/greeley/onlineapp/default.aspx?AppliTrackJobId=16026&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-11-30",
+"last_seen": "2026-12-01",
 "first_seen": "2026-11-20"
 },
 {
@@ -13758,7 +12624,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://www.applitrack.com/greeley/onlineapp/default.aspx?AppliTrackJobId=16011&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-11-30",
+"last_seen": "2026-12-01",
 "first_seen": "2026-11-20"
 },
 {
@@ -13776,7 +12642,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://unco.csod.com/ux/ats/careersite/1/home/requisition/936?c=unco&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-11-30",
+"last_seen": "2026-12-01",
 "first_seen": "2026-11-20"
 },
 {
@@ -13830,7 +12696,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://psdschools.schoolspring.com/?jobid=5835203&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-11-30",
+"last_seen": "2026-12-01",
 "first_seen": "2026-11-20"
 },
 {
@@ -13888,6 +12754,42 @@
 "first_seen": "2026-11-26"
 },
 {
+"id": "18286f80b8b0",
+"title": "Part-Time Custodian, District",
+"company": "Greeley-Evans School District 6",
+"town": "Greeley",
+"type": "Part time",
+"category": "Education & Childcare",
+"pay": "",
+"pay_sort": 0,
+"posted": "2026-07-09",
+"description": "",
+"via": "Greeley-Evans School District 6",
+"direct": true,
+"source": "Employer sites",
+"apply_url": "https://www.applitrack.com/greeley/onlineapp/default.aspx?AppliTrackJobId=15975&utm_source=scoutandtell&utm_medium=jobboard",
+"last_seen": "2026-12-01",
+"first_seen": "2026-12-01"
+},
+{
+"id": "af88a5d5fe97",
+"title": "General Custodian, District",
+"company": "Greeley-Evans School District 6",
+"town": "Greeley",
+"type": "",
+"category": "Education & Childcare",
+"pay": "",
+"pay_sort": 0,
+"posted": "2026-07-09",
+"description": "",
+"via": "Greeley-Evans School District 6",
+"direct": true,
+"source": "Employer sites",
+"apply_url": "https://www.applitrack.com/greeley/onlineapp/default.aspx?AppliTrackJobId=15976&utm_source=scoutandtell&utm_medium=jobboard",
+"last_seen": "2026-12-01",
+"first_seen": "2026-12-01"
+},
+{
 "id": "ffeccf38e4e9",
 "title": "Adjunct Hiring Pool - Mathematical Sciences",
 "company": "University of Northern Colorado",
@@ -13902,7 +12804,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://unco.csod.com/ux/ats/careersite/1/home/requisition/1035?c=unco&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-11-30",
+"last_seen": "2026-12-01",
 "first_seen": "2026-11-20"
 },
 {
@@ -13938,7 +12840,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://unco.csod.com/ux/ats/careersite/1/home/requisition/1031?c=unco&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-11-30",
+"last_seen": "2026-12-01",
 "first_seen": "2026-11-20"
 },
 {
@@ -13956,7 +12858,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://unco.csod.com/ux/ats/careersite/1/home/requisition/978?c=unco&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-11-30",
+"last_seen": "2026-12-01",
 "first_seen": "2026-11-20"
 },
 {
@@ -13992,7 +12894,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://unco.csod.com/ux/ats/careersite/1/home/requisition/1018?c=unco&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-11-30",
+"last_seen": "2026-12-01",
 "first_seen": "2026-11-20"
 },
 {
@@ -14010,7 +12912,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://unco.csod.com/ux/ats/careersite/1/home/requisition/1001?c=unco&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-11-30",
+"last_seen": "2026-12-01",
 "first_seen": "2026-11-20"
 },
 {
@@ -14028,7 +12930,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://unco.csod.com/ux/ats/careersite/1/home/requisition/1006?c=unco&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-11-30",
+"last_seen": "2026-12-01",
 "first_seen": "2026-11-20"
 },
 {
@@ -14046,7 +12948,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://unco.csod.com/ux/ats/careersite/1/home/requisition/1007?c=unco&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-11-30",
+"last_seen": "2026-12-01",
 "first_seen": "2026-11-20"
 },
 {
@@ -14064,7 +12966,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://unco.csod.com/ux/ats/careersite/1/home/requisition/1004?c=unco&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-11-30",
+"last_seen": "2026-12-01",
 "first_seen": "2026-11-20"
 },
 {
@@ -14082,7 +12984,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://unco.csod.com/ux/ats/careersite/1/home/requisition/1005?c=unco&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-11-30",
+"last_seen": "2026-12-01",
 "first_seen": "2026-11-20"
 },
 {
@@ -14100,7 +13002,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://unco.csod.com/ux/ats/careersite/1/home/requisition/1009?c=unco&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-11-30",
+"last_seen": "2026-12-01",
 "first_seen": "2026-11-20"
 },
 {
@@ -14118,7 +13020,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://unco.csod.com/ux/ats/careersite/1/home/requisition/1008?c=unco&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-11-30",
+"last_seen": "2026-12-01",
 "first_seen": "2026-11-20"
 },
 {
@@ -14136,7 +13038,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://unco.csod.com/ux/ats/careersite/1/home/requisition/968?c=unco&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-11-30",
+"last_seen": "2026-12-01",
 "first_seen": "2026-11-20"
 },
 {
@@ -14154,7 +13056,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://unco.csod.com/ux/ats/careersite/1/home/requisition/969?c=unco&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-11-30",
+"last_seen": "2026-12-01",
 "first_seen": "2026-11-20"
 },
 {
@@ -14172,7 +13074,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://unco.csod.com/ux/ats/careersite/1/home/requisition/941?c=unco&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-11-30",
+"last_seen": "2026-12-01",
 "first_seen": "2026-11-20"
 },
 {
@@ -14190,7 +13092,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://unco.csod.com/ux/ats/careersite/1/home/requisition/1003?c=unco&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-11-30",
+"last_seen": "2026-12-01",
 "first_seen": "2026-11-20"
 },
 {
@@ -14208,7 +13110,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://unco.csod.com/ux/ats/careersite/1/home/requisition/990?c=unco&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-11-30",
+"last_seen": "2026-12-01",
 "first_seen": "2026-11-20"
 },
 {
@@ -14226,7 +13128,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://unco.csod.com/ux/ats/careersite/1/home/requisition/1002?c=unco&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-11-30",
+"last_seen": "2026-12-01",
 "first_seen": "2026-11-20"
 },
 {
@@ -14244,7 +13146,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://unco.csod.com/ux/ats/careersite/1/home/requisition/1010?c=unco&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-11-30",
+"last_seen": "2026-12-01",
 "first_seen": "2026-11-20"
 },
 {
@@ -14262,7 +13164,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://unco.csod.com/ux/ats/careersite/1/home/requisition/992?c=unco&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-11-30",
+"last_seen": "2026-12-01",
 "first_seen": "2026-11-20"
 },
 {
@@ -14280,7 +13182,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://unco.csod.com/ux/ats/careersite/1/home/requisition/937?c=unco&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-11-30",
+"last_seen": "2026-12-01",
 "first_seen": "2026-11-20"
 },
 {
@@ -14298,7 +13200,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://unco.csod.com/ux/ats/careersite/1/home/requisition/935?c=unco&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-11-30",
+"last_seen": "2026-12-01",
 "first_seen": "2026-11-20"
 },
 {
@@ -14316,7 +13218,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://unco.csod.com/ux/ats/careersite/1/home/requisition/970?c=unco&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-11-30",
+"last_seen": "2026-12-01",
 "first_seen": "2026-11-20"
 },
 {
@@ -14334,7 +13236,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://unco.csod.com/ux/ats/careersite/1/home/requisition/947?c=unco&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-11-30",
+"last_seen": "2026-12-01",
 "first_seen": "2026-11-20"
 },
 {
@@ -14352,7 +13254,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://unco.csod.com/ux/ats/careersite/1/home/requisition/958?c=unco&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-11-30",
+"last_seen": "2026-12-01",
 "first_seen": "2026-11-20"
 },
 {
@@ -14370,7 +13272,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://unco.csod.com/ux/ats/careersite/1/home/requisition/959?c=unco&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-11-30",
+"last_seen": "2026-12-01",
 "first_seen": "2026-11-20"
 },
 {
@@ -14388,7 +13290,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://unco.csod.com/ux/ats/careersite/1/home/requisition/960?c=unco&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-11-30",
+"last_seen": "2026-12-01",
 "first_seen": "2026-11-20"
 },
 {
@@ -14406,7 +13308,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://unco.csod.com/ux/ats/careersite/1/home/requisition/1016?c=unco&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-11-30",
+"last_seen": "2026-12-01",
 "first_seen": "2026-11-20"
 },
 {
@@ -14442,7 +13344,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://psdschools.schoolspring.com/?jobid=5756069&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-11-30",
+"last_seen": "2026-12-01",
 "first_seen": "2026-11-20"
 },
 {
@@ -14460,7 +13362,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://psdschools.schoolspring.com/?jobid=5756070&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-11-30",
+"last_seen": "2026-12-01",
 "first_seen": "2026-11-20"
 },
 {
@@ -14478,7 +13380,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://psdschools.schoolspring.com/?jobid=5756068&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-11-30",
+"last_seen": "2026-12-01",
 "first_seen": "2026-11-20"
 },
 {
@@ -14496,7 +13398,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://psdschools.schoolspring.com/?jobid=5756071&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-11-30",
+"last_seen": "2026-12-01",
 "first_seen": "2026-11-20"
 },
 {
@@ -14514,7 +13416,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://psdschools.schoolspring.com/?jobid=5756063&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-11-30",
+"last_seen": "2026-12-01",
 "first_seen": "2026-11-20"
 },
 {
@@ -14550,7 +13452,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://unco.csod.com/ux/ats/careersite/1/home/requisition/999?c=unco&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-11-30",
+"last_seen": "2026-12-01",
 "first_seen": "2026-11-20"
 },
 {
@@ -14568,7 +13470,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://unco.csod.com/ux/ats/careersite/1/home/requisition/983?c=unco&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-11-30",
+"last_seen": "2026-12-01",
 "first_seen": "2026-11-20"
 },
 {
@@ -14586,7 +13488,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://unco.csod.com/ux/ats/careersite/1/home/requisition/961?c=unco&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-11-30",
+"last_seen": "2026-12-01",
 "first_seen": "2026-11-20"
 },
 {
@@ -14604,7 +13506,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://unco.csod.com/ux/ats/careersite/1/home/requisition/993?c=unco&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-11-30",
+"last_seen": "2026-12-01",
 "first_seen": "2026-11-20"
 },
 {
@@ -14622,7 +13524,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://unco.csod.com/ux/ats/careersite/1/home/requisition/963?c=unco&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-11-30",
+"last_seen": "2026-12-01",
 "first_seen": "2026-11-20"
 },
 {
@@ -14640,7 +13542,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://unco.csod.com/ux/ats/careersite/1/home/requisition/964?c=unco&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-11-30",
+"last_seen": "2026-12-01",
 "first_seen": "2026-11-20"
 },
 {
@@ -14658,7 +13560,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://unco.csod.com/ux/ats/careersite/1/home/requisition/945?c=unco&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-11-30",
+"last_seen": "2026-12-01",
 "first_seen": "2026-11-20"
 },
 {
@@ -14676,7 +13578,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://unco.csod.com/ux/ats/careersite/1/home/requisition/1000?c=unco&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-11-30",
+"last_seen": "2026-12-01",
 "first_seen": "2026-11-20"
 },
 {
@@ -14694,7 +13596,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://unco.csod.com/ux/ats/careersite/1/home/requisition/962?c=unco&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-11-30",
+"last_seen": "2026-12-01",
 "first_seen": "2026-11-20"
 },
 {
@@ -14712,7 +13614,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://unco.csod.com/ux/ats/careersite/1/home/requisition/998?c=unco&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-11-30",
+"last_seen": "2026-12-01",
 "first_seen": "2026-11-20"
 },
 {
@@ -14730,7 +13632,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://unco.csod.com/ux/ats/careersite/1/home/requisition/997?c=unco&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-11-30",
+"last_seen": "2026-12-01",
 "first_seen": "2026-11-20"
 },
 {
@@ -14748,7 +13650,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://unco.csod.com/ux/ats/careersite/1/home/requisition/989?c=unco&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-11-30",
+"last_seen": "2026-12-01",
 "first_seen": "2026-11-20"
 },
 {
@@ -14766,7 +13668,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://unco.csod.com/ux/ats/careersite/1/home/requisition/984?c=unco&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-11-30",
+"last_seen": "2026-12-01",
 "first_seen": "2026-11-20"
 },
 {
@@ -14784,7 +13686,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://unco.csod.com/ux/ats/careersite/1/home/requisition/991?c=unco&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-11-30",
+"last_seen": "2026-12-01",
 "first_seen": "2026-11-20"
 },
 {
@@ -14802,7 +13704,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://unco.csod.com/ux/ats/careersite/1/home/requisition/988?c=unco&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-11-30",
+"last_seen": "2026-12-01",
 "first_seen": "2026-11-20"
 },
 {
@@ -14820,7 +13722,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://unco.csod.com/ux/ats/careersite/1/home/requisition/944?c=unco&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-11-30",
+"last_seen": "2026-12-01",
 "first_seen": "2026-11-20"
 },
 {
@@ -14838,7 +13740,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://unco.csod.com/ux/ats/careersite/1/home/requisition/965?c=unco&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-11-30",
+"last_seen": "2026-12-01",
 "first_seen": "2026-11-20"
 },
 {
@@ -14856,7 +13758,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://unco.csod.com/ux/ats/careersite/1/home/requisition/981?c=unco&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-11-30",
+"last_seen": "2026-12-01",
 "first_seen": "2026-11-20"
 },
 {
@@ -14874,7 +13776,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://unco.csod.com/ux/ats/careersite/1/home/requisition/979?c=unco&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-11-30",
+"last_seen": "2026-12-01",
 "first_seen": "2026-11-20"
 },
 {
@@ -14892,7 +13794,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://unco.csod.com/ux/ats/careersite/1/home/requisition/980?c=unco&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-11-30",
+"last_seen": "2026-12-01",
 "first_seen": "2026-11-20"
 },
 {
@@ -14910,7 +13812,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://unco.csod.com/ux/ats/careersite/1/home/requisition/982?c=unco&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-11-30",
+"last_seen": "2026-12-01",
 "first_seen": "2026-11-20"
 },
 {
@@ -14928,7 +13830,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://unco.csod.com/ux/ats/careersite/1/home/requisition/986?c=unco&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-11-30",
+"last_seen": "2026-12-01",
 "first_seen": "2026-11-20"
 },
 {
@@ -14946,7 +13848,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://unco.csod.com/ux/ats/careersite/1/home/requisition/987?c=unco&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-11-30",
+"last_seen": "2026-12-01",
 "first_seen": "2026-11-20"
 },
 {
@@ -14964,7 +13866,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://unco.csod.com/ux/ats/careersite/1/home/requisition/994?c=unco&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-11-30",
+"last_seen": "2026-12-01",
 "first_seen": "2026-11-20"
 },
 {
@@ -15126,7 +14028,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://unco.csod.com/ux/ats/careersite/1/home/requisition/971?c=unco&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-11-30",
+"last_seen": "2026-12-01",
 "first_seen": "2026-11-20"
 },
 {
@@ -15198,7 +14100,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://www.applitrack.com/greeley/onlineapp/default.aspx?AppliTrackJobId=15736&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-11-30",
+"last_seen": "2026-12-01",
 "first_seen": "2026-11-20"
 },
 {
@@ -15234,7 +14136,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://psdschools.schoolspring.com/?jobid=5510742&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-11-30",
+"last_seen": "2026-12-01",
 "first_seen": "2026-11-20"
 },
 {
@@ -15252,7 +14154,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://psdschools.schoolspring.com/?jobid=5510732&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-11-30",
+"last_seen": "2026-12-01",
 "first_seen": "2026-11-20"
 },
 {
@@ -15270,7 +14172,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://psdschools.schoolspring.com/?jobid=5510685&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-11-30",
+"last_seen": "2026-12-01",
 "first_seen": "2026-11-20"
 },
 {
@@ -15378,7 +14280,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://www.applitrack.com/greeley/onlineapp/default.aspx?AppliTrackJobId=15323&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-11-30",
+"last_seen": "2026-12-01",
 "first_seen": "2026-11-20"
 },
 {
@@ -15450,7 +14352,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://unco.csod.com/ux/ats/careersite/1/home/requisition/655?c=unco&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-11-30",
+"last_seen": "2026-12-01",
 "first_seen": "2026-11-20"
 },
 {
@@ -15468,7 +14370,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://fcgov.csod.com/ux/ats/careersite/12/home/requisition/8002?c=fcgov&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-11-30",
+"last_seen": "2026-12-01",
 "first_seen": "2026-11-20"
 },
 {
@@ -15486,7 +14388,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://fcgov.csod.com/ux/ats/careersite/12/home/requisition/7826?c=fcgov&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-11-30",
+"last_seen": "2026-12-01",
 "first_seen": "2026-11-20"
 },
 {
@@ -15504,7 +14406,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://www.applitrack.com/greeley/onlineapp/default.aspx?AppliTrackJobId=14397&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-11-30",
+"last_seen": "2026-12-01",
 "first_seen": "2026-11-20"
 },
 {
@@ -15522,7 +14424,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://www.applitrack.com/greeley/onlineapp/default.aspx?AppliTrackJobId=14348&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-11-30",
+"last_seen": "2026-12-01",
 "first_seen": "2026-11-20"
 },
 {
@@ -15540,7 +14442,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://fcgov.csod.com/ux/ats/careersite/12/home/requisition/7491?c=fcgov&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-11-30",
+"last_seen": "2026-12-01",
 "first_seen": "2026-11-20"
 },
 {
@@ -15558,7 +14460,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://fcgov.csod.com/ux/ats/careersite/12/home/requisition/7493?c=fcgov&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-11-30",
+"last_seen": "2026-12-01",
 "first_seen": "2026-11-20"
 },
 {
@@ -15576,7 +14478,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://fcgov.csod.com/ux/ats/careersite/12/home/requisition/5832?c=fcgov&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-11-30",
+"last_seen": "2026-12-01",
 "first_seen": "2026-11-20"
 },
 {
@@ -15594,7 +14496,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://www.applitrack.com/greeley/onlineapp/default.aspx?AppliTrackJobId=11227&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-11-30",
+"last_seen": "2026-12-01",
 "first_seen": "2026-11-20"
 },
 {
@@ -15612,7 +14514,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://www.applitrack.com/greeley/onlineapp/default.aspx?AppliTrackJobId=10151&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-11-30",
+"last_seen": "2026-12-01",
 "first_seen": "2026-11-20"
 },
 {
@@ -15630,7 +14532,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://www.applitrack.com/greeley/onlineapp/default.aspx?AppliTrackJobId=7530&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-11-30",
+"last_seen": "2026-12-01",
 "first_seen": "2026-11-20"
 }
 ]
