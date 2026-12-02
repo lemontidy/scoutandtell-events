@@ -1,10 +1,10 @@
 {
-"updated": "2026-12-01T06:38-07:00",
+"updated": "2026-12-02T06:35-07:00",
 "sources": {
 "Employer sites": {
 "ok": true,
-"count": 278,
-"ran": "2026-12-01"
+"count": 323,
+"ran": "2026-12-02"
 },
 "Google Jobs": {
 "count": 151,
@@ -46,6 +46,60 @@
 ],
 "jobs": [
 {
+"title": "Veterinary Diagnostic Imaging Technician Assistant",
+"company": "Colorado State University",
+"town": "Fort Collins",
+"type": "Full time",
+"category": "Healthcare",
+"pay": "$42k–$45k/yr",
+"pay_sort": 45000.0,
+"posted": "2026-12-01",
+"description": "Job Description Position Summary: Assist in performing exams in a timely and cost-efficient manner, meeting quality and quantity standards. The purpose of the position is to provide diagnostic support in the Veterinary Diagnostic Imaging (VDI) section within the Veterinary Teaching Hospital (VTH) and Johnson Equine Family Hospital (JFEH). This position will enhance current personnel and operations by assisting in operating equipment to produce radiographic images, assisting with positioning, scheduling patients, maintaining patient records and supply inventories. This position will hold and…",
+"apply_url": "https://csusystem.wd12.myworkdayjobs.com/fortcollins_careers/job/Fort-Collins-CO/Veterinary-Diagnostic-Imaging-Technician-Assistant_R2026107968?utm_source=scoutandtell&utm_medium=jobboard",
+"id": "c23832fad00c",
+"via": "Colorado State University",
+"direct": true,
+"source": "Employer sites",
+"last_seen": "2026-12-02",
+"first_seen": "2026-12-02"
+},
+{
+"title": "RN Pre Op and Post Op",
+"company": "Banner Health",
+"town": "Loveland",
+"type": "Full time",
+"category": "Healthcare",
+"pay": "$36.14–$60.23/hr",
+"pay_sort": 125278.4,
+"posted": "2026-12-01",
+"description": "Primary City/State: Loveland, Colorado Department Name: Endoscopy-Hosp Work Shift: Day Job Category: Nursing *$10,000 Hiring Incentive Available. Relocation Assistance Available* Better Than Ever for Nurses. This means investing in the holistic health and happiness of our nurses—through better pay, better benefits, better opportunities and a better community. At Banner Health, we take care of nurses. Nurses take care of everyone. Banner North Colorado Medical Center – Loveland Campus is seeking a dedicated and experienced Registered Nurse to join our Pre-Op and Post-Op team. As the first…",
+"apply_url": "https://bannerhealth.wd108.myworkdayjobs.com/Careers/job/Banner-North-Colorado-Medical-Center---Loveland-Campus-2000-N-Boise-Ave/RN-Pre-Op-and-Post-Op_R4459908?utm_source=scoutandtell&utm_medium=jobboard",
+"id": "88e6c70da4f6",
+"via": "Banner Health",
+"direct": true,
+"source": "Employer sites",
+"last_seen": "2026-12-02",
+"first_seen": "2026-12-02"
+},
+{
+"id": "0bfb2a98ee32",
+"title": "Police Officer",
+"company": "City of Fort Collins",
+"town": "Fort Collins",
+"type": "",
+"category": "Office & Admin",
+"pay": "",
+"pay_sort": 0,
+"posted": "2026-12-01",
+"description": "Job Summary Work related to the enforcement of laws and regulations, crime prevention, and the protection of life and property. These are sworn positions. Essential Duties and Responsibilities The following duties and responsibilities are illustrative of the primary functions of this position and are not intended to be all inclusive. Affect an arrest, forcibly if necessary, using handcuffs and other restraints; subdue resisting suspects using maneuvers and approved weapons in self-defense; process and transport people taken into custody or detained. Prepare investigative and other reports…",
+"via": "City of Fort Collins",
+"direct": true,
+"source": "Employer sites",
+"apply_url": "https://fcgov.csod.com/ux/ats/careersite/12/home/requisition/8716?c=fcgov&utm_source=scoutandtell&utm_medium=jobboard",
+"last_seen": "2026-12-02",
+"first_seen": "2026-12-02"
+},
+{
 "id": "cfb07e513973",
 "title": "Patient Specialist",
 "company": "Sunrise Community Health",
@@ -60,8 +114,368 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=a70b4e51-0f48-41f7-bde6-f9a90b335781&ccId=19000101_000001&lang=en_US&jobId=971234&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-12-01",
+"last_seen": "2026-12-02",
 "first_seen": "2026-12-01"
+},
+{
+"id": "1221d8274e27",
+"title": "PACKAGING OPERATOR",
+"company": "Odell Brewing",
+"town": "Fort Collins",
+"type": "Full time",
+"category": "Trades & Construction",
+"pay": "$22/hr",
+"pay_sort": 45760.0,
+"posted": "2026-12-01",
+"description": "",
+"via": "Odell Brewing",
+"direct": true,
+"source": "Employer sites",
+"apply_url": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=d30b7861-ea36-4a20-9426-8f090e74d18a&ccId=19000101_000001&lang=en_US&jobId=600943&utm_source=scoutandtell&utm_medium=jobboard",
+"last_seen": "2026-12-02",
+"first_seen": "2026-12-02"
+},
+{
+"title": "Office Manager",
+"company": "Colorado State University",
+"town": "Fort Collins",
+"type": "Full time",
+"category": "Office & Admin",
+"pay": "$51k–$57k/yr",
+"pay_sort": 56628.0,
+"posted": "2026-12-01",
+"description": "Job Description Position Summary The Physics department resides within the College of Natural Sciences at Colorado State University. Physics, the most fundamental of sciences, is the study of motion, matter and energy at scales ranging from the cosmological to subatomic. At CSU, you will receive a practical, hands-on, and individualized education at a leading research institution. This department holds the mission to increase national and international recognition as a department committed to excellence in research; graduate highly competent well-educated students at all degree levels; and to…",
+"apply_url": "https://csusystem.wd12.myworkdayjobs.com/fortcollins_careers/job/Fort-Collins-CO/Office-Manager_R2026108658?utm_source=scoutandtell&utm_medium=jobboard",
+"id": "b1e4cc922c7a",
+"via": "Colorado State University",
+"direct": true,
+"source": "Employer sites",
+"last_seen": "2026-12-02",
+"first_seen": "2026-12-02"
+},
+{
+"title": "Instructors in Journalism and Media Communication - Open Pool",
+"company": "Colorado State University",
+"town": "Fort Collins",
+"type": "",
+"category": "Healthcare",
+"pay": "$46k–$50k/yr",
+"pay_sort": 50000.0,
+"posted": "2026-12-01",
+"description": "Job Description Position Summary: The open pool is intended to collect applications throughout the year. We draw from this pool if and when the department finds itself in need of a non-tenure track, temporary instructor in a specific area or for a specific class. There may be any number of reasons that we may hire from this pool: temporary sabbatical replacement, instructor replacement (if they find another employment opportunity), retirements, emergency medical leave replacements, etc. Brief Work Unit Description: This work unit exists to prepare, educate, counsel, and support over 500…",
+"apply_url": "https://csusystem.wd12.myworkdayjobs.com/fortcollins_careers/job/Social-Sciences-Hall/Instructors-in-Journalism-and-Media-Communication---Open-Pool_R2026108877?utm_source=scoutandtell&utm_medium=jobboard",
+"id": "34aba2894686",
+"via": "Colorado State University",
+"direct": true,
+"source": "Employer sites",
+"last_seen": "2026-12-02",
+"first_seen": "2026-12-02"
+},
+{
+"id": "6d5486804b87",
+"title": "INTERNAL ONLY 2026-27 McKinney Vento Family Advocate-Language, Culture & Equity Department",
+"company": "Poudre School District",
+"town": "Fort Collins",
+"type": "",
+"category": "Healthcare",
+"pay": "",
+"pay_sort": 0,
+"posted": "2026-12-01",
+"description": "",
+"via": "Poudre School District",
+"direct": true,
+"source": "Employer sites",
+"apply_url": "https://psdschools.schoolspring.com/?jobid=5996245&utm_source=scoutandtell&utm_medium=jobboard",
+"last_seen": "2026-12-02",
+"first_seen": "2026-12-02"
+},
+{
+"id": "44e2bf39fbc7",
+"title": "Head Track and Field Coach, Northridge High School",
+"company": "Greeley-Evans School District 6",
+"town": "Greeley",
+"type": "",
+"category": "Education & Childcare",
+"pay": "",
+"pay_sort": 0,
+"posted": "2026-12-01",
+"description": "",
+"via": "Greeley-Evans School District 6",
+"direct": true,
+"source": "Employer sites",
+"apply_url": "https://www.applitrack.com/greeley/onlineapp/default.aspx?AppliTrackJobId=16193&utm_source=scoutandtell&utm_medium=jobboard",
+"last_seen": "2026-12-02",
+"first_seen": "2026-12-02"
+},
+{
+"title": "Financial Reporting & Technical Accounting Manager",
+"company": "Woodward",
+"town": "Fort Collins",
+"type": "Full time",
+"category": "Office & Admin",
+"pay": "",
+"pay_sort": 0,
+"posted": "2026-12-01",
+"description": "Woodward is committed to creating a great workplace for all team members. Our company and its members are committed to acting with integrity, being respectful and accountable to one another, and staying humble and driven, while maintaining the highest professional and ethical standards. We are steadfastly committed to attracting the best talent across our communities creating a rewarding workplace. Together we are fulfilling our purpose to design and deliver energy control solutions our partners count on to power a clean future. Woodward supports our members’ wellbeing and regularly…",
+"apply_url": "https://woodward.wd5.myworkdayjobs.com/woodward/job/Fort-Collins---Lincoln-Campus-HQ/Financial-Reporting---Technical-Accounting-Manager_JR114480?utm_source=scoutandtell&utm_medium=jobboard",
+"id": "fecdf95b4924",
+"via": "Woodward",
+"direct": true,
+"source": "Employer sites",
+"last_seen": "2026-12-02",
+"first_seen": "2026-12-02"
+},
+{
+"title": "Developer Analyst",
+"company": "Colorado State University",
+"town": "Fort Collins",
+"type": "Full time",
+"category": "Tech & Engineering",
+"pay": "",
+"pay_sort": 0,
+"posted": "2026-12-01",
+"description": "Job Description Postion Summary: The Systems Developer/Analyst is an experienced professional responsible for the design, development, integration, and ongoing support of enterprise applications within the CSU System's Student Information Systems (SIS) ecosystem, primarily Ellucian Banner. This position leads complex software development efforts across the full development lifecycle, provides mentorship to junior team members, and serves as a critical technical liaison between functional stakeholders and IT. The role requires deep expertise in Oracle/SQL environments, object-oriented…",
+"apply_url": "https://csusystem.wd12.myworkdayjobs.com/fortcollins_careers/job/Fort-Collins-CO/Developer-Analyst_R2026108443?utm_source=scoutandtell&utm_medium=jobboard",
+"id": "fc84d0d00485",
+"via": "Colorado State University",
+"direct": true,
+"source": "Employer sites",
+"last_seen": "2026-12-02",
+"first_seen": "2026-12-02"
+},
+{
+"title": "Customer Engagement Associate - Construction & Business Permit Specialist",
+"company": "Colorado State University",
+"town": "Fort Collins",
+"type": "Full time",
+"category": "Trades & Construction",
+"pay": "$40k–$50k/yr",
+"pay_sort": 50000.0,
+"posted": "2026-12-01",
+"description": "Job Description Position Summary: The Customer Engagement Associate (CEA) serves as a primary point of contact for faculty, staff, students, and visitors, delivering exceptional customer service and support. This role is responsible for responding to inquiries, educating customers about transportation programs and policies, processing payments for permits, parking citations, transportation services, and assisting with daily administrative tasks. Home - Colorado State University Transportation For full consideration, applications and documents must be received by Friday, January 1, 2027, 11:59…",
+"apply_url": "https://csusystem.wd12.myworkdayjobs.com/fortcollins_careers/job/Fort-Collins-CO/Customer-Engagement-Associate---Construction---Business-Permit-Specialist_R2026108616?utm_source=scoutandtell&utm_medium=jobboard",
+"id": "2b568c086eae",
+"via": "Colorado State University",
+"direct": true,
+"source": "Employer sites",
+"last_seen": "2026-12-02",
+"first_seen": "2026-12-02"
+},
+{
+"id": "344d539eca3f",
+"title": "Coach-Head High School Baseball-Fossil Ridge High School",
+"company": "Poudre School District",
+"town": "Fort Collins",
+"type": "",
+"category": "Education & Childcare",
+"pay": "",
+"pay_sort": 0,
+"posted": "2026-12-01",
+"description": "",
+"via": "Poudre School District",
+"direct": true,
+"source": "Employer sites",
+"apply_url": "https://psdschools.schoolspring.com/?jobid=6006458&utm_source=scoutandtell&utm_medium=jobboard",
+"last_seen": "2026-12-02",
+"first_seen": "2026-12-02"
+},
+{
+"id": "b7b05bb039e1",
+"title": "Coach-Assistant High School Coed Track-Timnath Middle/High School",
+"company": "Poudre School District",
+"town": "Timnath",
+"type": "",
+"category": "Education & Childcare",
+"pay": "",
+"pay_sort": 0,
+"posted": "2026-12-01",
+"description": "",
+"via": "Poudre School District",
+"direct": true,
+"source": "Employer sites",
+"apply_url": "https://psdschools.schoolspring.com/?jobid=5982946&utm_source=scoutandtell&utm_medium=jobboard",
+"last_seen": "2026-12-02",
+"first_seen": "2026-12-02"
+},
+{
+"title": "Client Care Coordinator",
+"company": "Colorado State University",
+"town": "Fort Collins",
+"type": "Full time",
+"category": "Office & Admin",
+"pay": "$43k–$50k/yr",
+"pay_sort": 50000.0,
+"posted": "2026-12-01",
+"description": "Job Description Position Summary: The Client Care Coordinator for the Small Animal Specialty Hospital in Colorado State University’s Veterinary Health System serves as a primary point of contact for clients and referring veterinarians while providing administrative and operational support to the Neurology and Small Animal General Surgery services. Working closely with clinicians, veterinary technicians, and veterinary students, this position coordinates client communication, appointment scheduling, patient intake, financial processes, medical records, and discharge activities. As an embedded…",
+"apply_url": "https://csusystem.wd12.myworkdayjobs.com/fortcollins_careers/job/Veterinary-Hospital-and-Education-Complex/Client-Care-Coordinator_R2026108638?utm_source=scoutandtell&utm_medium=jobboard",
+"id": "e3a5f971e8b8",
+"via": "Colorado State University",
+"direct": true,
+"source": "Employer sites",
+"last_seen": "2026-12-02",
+"first_seen": "2026-12-02"
+},
+{
+"id": "4a48e1eb5e5a",
+"title": "Assistant Unified Basketball Coach, Northridge High School'); document.write('",
+"company": "Greeley-Evans School District 6",
+"town": "Greeley",
+"type": "",
+"category": "Education & Childcare",
+"pay": "",
+"pay_sort": 0,
+"posted": "2026-12-01",
+"description": "",
+"via": "Greeley-Evans School District 6",
+"direct": true,
+"source": "Employer sites",
+"apply_url": "https://www.applitrack.com/greeley/onlineapp/default.aspx?AppliTrackJobId=16194&utm_source=scoutandtell&utm_medium=jobboard",
+"last_seen": "2026-12-02",
+"first_seen": "2026-12-02"
+},
+{
+"id": "a16416bf8e57",
+"title": "Assistant Superintendent of Human Resources",
+"company": "Greeley-Evans School District 6",
+"town": "Greeley",
+"type": "",
+"category": "Office & Admin",
+"pay": "",
+"pay_sort": 0,
+"posted": "2026-12-01",
+"description": "",
+"via": "Greeley-Evans School District 6",
+"direct": true,
+"source": "Employer sites",
+"apply_url": "https://www.applitrack.com/greeley/onlineapp/default.aspx?AppliTrackJobId=16160&utm_source=scoutandtell&utm_medium=jobboard",
+"last_seen": "2026-12-02",
+"first_seen": "2026-12-02"
+},
+{
+"id": "6889462859da",
+"title": "2026-27 Teacher Elementary-Physical Education-Tavelli Elementary School",
+"company": "Poudre School District",
+"town": "Fort Collins",
+"type": "",
+"category": "Education & Childcare",
+"pay": "",
+"pay_sort": 0,
+"posted": "2026-12-01",
+"description": "",
+"via": "Poudre School District",
+"direct": true,
+"source": "Employer sites",
+"apply_url": "https://psdschools.schoolspring.com/?jobid=6006322&utm_source=scoutandtell&utm_medium=jobboard",
+"last_seen": "2026-12-02",
+"first_seen": "2026-12-02"
+},
+{
+"id": "1c1ea6e8c998",
+"title": "2026-27 Speech Language Specialist-Integrated Services Department",
+"company": "Poudre School District",
+"town": "Fort Collins",
+"type": "",
+"category": "Education & Childcare",
+"pay": "",
+"pay_sort": 0,
+"posted": "2026-12-01",
+"description": "",
+"via": "Poudre School District",
+"direct": true,
+"source": "Employer sites",
+"apply_url": "https://psdschools.schoolspring.com/?jobid=5984715&utm_source=scoutandtell&utm_medium=jobboard",
+"last_seen": "2026-12-02",
+"first_seen": "2026-12-02"
+},
+{
+"id": "7606fcb88757",
+"title": "2026-27 Speech Language Pathology Assistant-Integrated Services Department",
+"company": "Poudre School District",
+"town": "Fort Collins",
+"type": "",
+"category": "Office & Admin",
+"pay": "",
+"pay_sort": 0,
+"posted": "2026-12-01",
+"description": "",
+"via": "Poudre School District",
+"direct": true,
+"source": "Employer sites",
+"apply_url": "https://psdschools.schoolspring.com/?jobid=5982889&utm_source=scoutandtell&utm_medium=jobboard",
+"last_seen": "2026-12-02",
+"first_seen": "2026-12-02"
+},
+{
+"id": "0dd9accbeb9e",
+"title": "2026-27 Paraprofessional II Special Education-Fossil Ridge High School",
+"company": "Poudre School District",
+"town": "Fort Collins",
+"type": "",
+"category": "Education & Childcare",
+"pay": "",
+"pay_sort": 0,
+"posted": "2026-12-01",
+"description": "",
+"via": "Poudre School District",
+"direct": true,
+"source": "Employer sites",
+"apply_url": "https://psdschools.schoolspring.com/?jobid=6006333&utm_source=scoutandtell&utm_medium=jobboard",
+"last_seen": "2026-12-02",
+"first_seen": "2026-12-02"
+},
+{
+"id": "8fb7830b3c04",
+"title": "2026-27 Paraprofessional II Special Education-Center Based Autism (CBA)-Eyestone Elementary School",
+"company": "Poudre School District",
+"town": "Wellington",
+"type": "",
+"category": "Education & Childcare",
+"pay": "",
+"pay_sort": 0,
+"posted": "2026-12-01",
+"description": "",
+"via": "Poudre School District",
+"direct": true,
+"source": "Employer sites",
+"apply_url": "https://psdschools.schoolspring.com/?jobid=6006309&utm_source=scoutandtell&utm_medium=jobboard",
+"last_seen": "2026-12-02",
+"first_seen": "2026-12-02"
+},
+{
+"id": "b4881077211d",
+"title": "2026-27 Paraprofessional I Special Education-Multi Categorical-Rice Elementary School",
+"company": "Poudre School District",
+"town": "Wellington",
+"type": "",
+"category": "Education & Childcare",
+"pay": "",
+"pay_sort": 0,
+"posted": "2026-12-01",
+"description": "",
+"via": "Poudre School District",
+"direct": true,
+"source": "Employer sites",
+"apply_url": "https://psdschools.schoolspring.com/?jobid=5991323&utm_source=scoutandtell&utm_medium=jobboard",
+"last_seen": "2026-12-02",
+"first_seen": "2026-12-02"
+},
+{
+"id": "2d0b08f277b9",
+"title": "2026-27 Paraprofessional I Special Education-Johnson Elementary School",
+"company": "Poudre School District",
+"town": "Fort Collins",
+"type": "",
+"category": "Education & Childcare",
+"pay": "",
+"pay_sort": 0,
+"posted": "2026-12-01",
+"description": "",
+"via": "Poudre School District",
+"direct": true,
+"source": "Employer sites",
+"apply_url": "https://psdschools.schoolspring.com/?jobid=6005936&utm_source=scoutandtell&utm_medium=jobboard",
+"last_seen": "2026-12-02",
+"first_seen": "2026-12-02"
 },
 {
 "id": "d91579fd5ebd",
@@ -82,6 +496,24 @@
 "first_seen": "2026-11-30"
 },
 {
+"id": "6ae0239c03ef",
+"title": "Rep II, Police Records",
+"company": "City of Fort Collins",
+"town": "Fort Collins",
+"type": "",
+"category": "Government & Public Service",
+"pay": "",
+"pay_sort": 0,
+"posted": "2026-11-30",
+"description": "Job Summary Work related to Police Services Records Unit to ensure proper collection, indexing, archiving, retention and disposal of all official department records. Essential Duties and Responsibilities • First point of contact for non-emergency telephone calls and walk-in traffic for Police Services. • Customer service both on the phone and at the counter, disseminating information, entering calls for service into the Computer Aided Dispatch (CAD) system, directing public to correct person/agency for help, manning the Crime stoppers phone, manning the graffiti hotline, answering all…",
+"via": "City of Fort Collins",
+"direct": true,
+"source": "Employer sites",
+"apply_url": "https://fcgov.csod.com/ux/ats/careersite/12/home/requisition/8713?c=fcgov&utm_source=scoutandtell&utm_medium=jobboard",
+"last_seen": "2026-12-02",
+"first_seen": "2026-12-02"
+},
+{
 "id": "f292231792ae",
 "title": "Manager, Network Engineering",
 "company": "City of Fort Collins",
@@ -96,7 +528,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://fcgov.csod.com/ux/ats/careersite/12/home/requisition/8689?c=fcgov&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-12-01",
+"last_seen": "2026-12-02",
 "first_seen": "2026-12-01"
 },
 {
@@ -114,8 +546,26 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://fcgov.csod.com/ux/ats/careersite/12/home/requisition/8714?c=fcgov&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-12-01",
+"last_seen": "2026-12-02",
 "first_seen": "2026-12-01"
+},
+{
+"title": "Denver Urban Gardens Field Operations Support Member",
+"company": "Colorado State University",
+"town": "Fort Collins",
+"type": "Full time",
+"category": "Restaurants & Bars",
+"pay": "",
+"pay_sort": 0,
+"posted": "2026-11-30",
+"description": "Job Description Position Summary: Denver Urban Gardens (DUG) Corps members serve as program activators, building DUG’s capacity to fulfill its mission to provide access, skills, and resources for people to grow healthy food in community and regenerate urban green spaces. Members will provide key program support and represent DUG throughout metro Denver. Denver Urban Gardens started as a grassroots movement in the late 1970s when gardeners in Denver’s Northside neighborhood came together to create a space for a group of local Hmong women to grow their own food. Working collaboratively, they…",
+"apply_url": "https://csusystem.wd12.myworkdayjobs.com/fortcollins_careers/job/Denver-CO/Denver-Urban-Gardens-Field-Operations-Support-Member_R2026108856?utm_source=scoutandtell&utm_medium=jobboard",
+"id": "5471059b5c7b",
+"via": "Colorado State University",
+"direct": true,
+"source": "Employer sites",
+"last_seen": "2026-12-02",
+"first_seen": "2026-12-02"
 },
 {
 "id": "0c0f561626f4",
@@ -132,7 +582,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://psdschools.schoolspring.com/?jobid=6004384&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-12-01",
+"last_seen": "2026-12-02",
 "first_seen": "2026-12-01"
 },
 {
@@ -152,6 +602,24 @@
 "source": "Google Jobs",
 "last_seen": "2026-11-30",
 "first_seen": "2026-11-30"
+},
+{
+"title": "CSFS RamCorps Member, Alamosa Field Office",
+"company": "Colorado State University",
+"town": "Fort Collins",
+"type": "Full time",
+"category": "Office & Admin",
+"pay": "",
+"pay_sort": 0,
+"posted": "2026-11-30",
+"description": "Job Description Position Summary: This AmeriCorps Member will be in person, based in Alamosa, Colorado as part of the Field Office staff. The AmeriCorps Member will be involved in field data collection for wildfire risk mitigation, timber sales, urban forestry and forest health projects. They will also help with data entry and data management, have opportunities to interact with landowners, and assist with pre- and post-field seasons tasks. We are seeking applicants who are professional, self-directed, innovative, and energetic. The applicant should enjoy working outside with people from…",
+"apply_url": "https://csusystem.wd12.myworkdayjobs.com/fortcollins_careers/job/CSFS-Alamosa/CSFS-RamCorps-Member--Alamosa-Field-Office_R2026108821?utm_source=scoutandtell&utm_medium=jobboard",
+"id": "a9cac2ef18fb",
+"via": "Colorado State University",
+"direct": true,
+"source": "Employer sites",
+"last_seen": "2026-12-02",
+"first_seen": "2026-12-02"
 },
 {
 "id": "d9aa1bb7614c",
@@ -1356,7 +1824,7 @@
 "via": "Woodward",
 "direct": true,
 "source": "Employer sites",
-"last_seen": "2026-11-29",
+"last_seen": "2026-12-02",
 "first_seen": "2026-11-27"
 },
 {
@@ -1576,24 +2044,6 @@
 "first_seen": "2026-11-30"
 },
 {
-"title": "Raw Materials Sourcing Manager II-III",
-"company": "Woodward",
-"town": "Fort Collins",
-"type": "Full time",
-"category": "Office & Admin",
-"pay": "$88k–$130k/yr",
-"pay_sort": 130000.0,
-"posted": "2026-11-25",
-"description": "Woodward is committed to creating a great workplace for all team members. Our company and its members are committed to acting with integrity, being respectful and accountable to one another, and staying humble and driven, while maintaining the highest professional and ethical standards. We are steadfastly committed to attracting the best talent across our communities, creating a rewarding workplace. Together we are fulfilling our purpose to design and deliver energy control solutions our partners count on to power a clean future. Woodward supports our members’ wellbeing and regularly…",
-"apply_url": "https://woodward.wd5.myworkdayjobs.com/woodward/job/Fort-Collins---Drake-Campus/Raw-Materials-Sourcing-Manager-II-III_JR114517?utm_source=scoutandtell&utm_medium=jobboard",
-"id": "c604765cf77c",
-"via": "Woodward",
-"direct": true,
-"source": "Employer sites",
-"last_seen": "2026-11-29",
-"first_seen": "2026-11-29"
-},
-{
 "id": "34ba89fb921a",
 "title": "Public Works Journeyman Electrician: Community Impact",
 "company": "City and County of Broomfield",
@@ -1716,7 +2166,7 @@
 "via": "Banner Health",
 "direct": true,
 "source": "Employer sites",
-"last_seen": "2026-11-30",
+"last_seen": "2026-12-02",
 "first_seen": "2026-11-25"
 },
 {
@@ -2310,7 +2760,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://fcgov.csod.com/ux/ats/careersite/12/home/requisition/8708?c=fcgov&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-12-01",
+"last_seen": "2026-12-02",
 "first_seen": "2026-12-01"
 },
 {
@@ -2436,7 +2886,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://fcgov.csod.com/ux/ats/careersite/12/home/requisition/8705?c=fcgov&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-12-01",
+"last_seen": "2026-12-02",
 "first_seen": "2026-11-25"
 },
 {
@@ -2652,7 +3102,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://jobs.smartrecruiters.com/SaludFamilyHealthCenters/744000164372669?utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-12-01",
+"last_seen": "2026-12-02",
 "first_seen": "2026-11-24"
 },
 {
@@ -2670,7 +3120,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://fcgov.csod.com/ux/ats/careersite/12/home/requisition/8709?c=fcgov&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-12-01",
+"last_seen": "2026-12-02",
 "first_seen": "2026-11-25"
 },
 {
@@ -2778,7 +3228,7 @@
 "via": "Banner Health",
 "direct": true,
 "source": "Employer sites",
-"last_seen": "2026-11-30",
+"last_seen": "2026-12-02",
 "first_seen": "2026-11-30"
 },
 {
@@ -2868,7 +3318,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://fcgov.csod.com/ux/ats/careersite/12/home/requisition/8703?c=fcgov&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-12-01",
+"last_seen": "2026-12-02",
 "first_seen": "2026-11-24"
 },
 {
@@ -2922,7 +3372,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://www.applitrack.com/greeley/onlineapp/default.aspx?AppliTrackJobId=16186&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-12-01",
+"last_seen": "2026-12-02",
 "first_seen": "2026-11-24"
 },
 {
@@ -2940,7 +3390,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://www.applitrack.com/greeley/onlineapp/default.aspx?AppliTrackJobId=16185&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-12-01",
+"last_seen": "2026-12-02",
 "first_seen": "2026-11-24"
 },
 {
@@ -3498,7 +3948,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://psdschools.schoolspring.com/?jobid=6000222&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-12-01",
+"last_seen": "2026-12-02",
 "first_seen": "2026-11-23"
 },
 {
@@ -3628,24 +4078,6 @@
 "first_seen": "2026-11-30"
 },
 {
-"title": "Customer Support Manager II/III",
-"company": "Woodward",
-"town": "Fort Collins",
-"type": "Full time",
-"category": "Office & Admin",
-"pay": "",
-"pay_sort": 0,
-"posted": "2026-11-23",
-"description": "Woodward is committed to creating a great workplace for all team members. Our company and its members are committed to acting with integrity, being respectful and accountable to one another, and staying humble and driven, while maintaining the highest professional and ethical standards. We are steadfastly committed to attracting the best talent across our communities creating a rewarding workplace. Together we are fulfilling our purpose to design and deliver energy control solutions our partners count on to power a clean future. Woodward supports our members’ wellbeing and regularly…",
-"apply_url": "https://woodward.wd5.myworkdayjobs.com/woodward/job/Fort-Collins---Drake-Campus/Customer-Support-Manager_JR114038-1?utm_source=scoutandtell&utm_medium=jobboard",
-"id": "6fb2887af651",
-"via": "Woodward",
-"direct": true,
-"source": "Employer sites",
-"last_seen": "2026-11-29",
-"first_seen": "2026-11-24"
-},
-{
 "id": "ffdbafe3b156",
 "title": "Customer Service Associate - Temporary",
 "company": "Walgreens",
@@ -3714,7 +4146,7 @@
 "via": "Woodward",
 "direct": true,
 "source": "Employer sites",
-"last_seen": "2026-11-30",
+"last_seen": "2026-12-02",
 "first_seen": "2026-11-24"
 },
 {
@@ -3822,7 +4254,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://psdschools.schoolspring.com/?jobid=5911338&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-12-01",
+"last_seen": "2026-12-02",
 "first_seen": "2026-11-24"
 },
 {
@@ -3840,7 +4272,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://psdschools.schoolspring.com/?jobid=5982972&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-12-01",
+"last_seen": "2026-12-02",
 "first_seen": "2026-11-24"
 },
 {
@@ -3894,7 +4326,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://psdschools.schoolspring.com/?jobid=5996229&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-12-01",
+"last_seen": "2026-12-02",
 "first_seen": "2026-11-23"
 },
 {
@@ -3912,7 +4344,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://psdschools.schoolspring.com/?jobid=6001482&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-12-01",
+"last_seen": "2026-12-02",
 "first_seen": "2026-11-24"
 },
 {
@@ -3930,7 +4362,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://psdschools.schoolspring.com/?jobid=6001470&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-12-01",
+"last_seen": "2026-12-02",
 "first_seen": "2026-11-24"
 },
 {
@@ -4508,24 +4940,6 @@
 "source": "Google Jobs",
 "last_seen": "2026-11-23",
 "first_seen": "2026-11-23"
-},
-{
-"title": "Sourcing Compliance Specialist (Level II and Senior)",
-"company": "Woodward",
-"town": "Fort Collins",
-"type": "Full time",
-"category": "Office & Admin",
-"pay": "",
-"pay_sort": 0,
-"posted": "2026-11-21",
-"description": "Woodward is committed to creating a great workplace for all team members. Our company and its members are committed to acting with integrity, being respectful and accountable to one another, and staying humble and driven, while maintaining the highest professional and ethical standards. We are steadfastly committed to attracting the best talent across our communities creating a rewarding workplace. Together we are fulfilling our purpose to design and deliver energy control solutions our partners count on to power a clean future. Woodward supports our members’ wellbeing and regularly…",
-"apply_url": "https://woodward.wd5.myworkdayjobs.com/woodward/job/Niles-IL-US/Sourcing-Compliance-Specialist--Level-II-and-Senior-_JR114635?utm_source=scoutandtell&utm_medium=jobboard",
-"id": "18a93fedc6ea",
-"via": "Woodward",
-"direct": true,
-"source": "Employer sites",
-"last_seen": "2026-11-29",
-"first_seen": "2026-11-28"
 },
 {
 "id": "5bc46a4235b7",
@@ -5482,24 +5896,6 @@
 "first_seen": "2026-11-20"
 },
 {
-"title": "Engineering Manager - Configuration Management",
-"company": "Woodward",
-"town": "Fort Collins",
-"type": "Full time",
-"category": "Office & Admin",
-"pay": "",
-"pay_sort": 0,
-"posted": "2026-11-20",
-"description": "Woodward is committed to creating a great workplace for all team members. Our company and its members are committed to acting with integrity, being respectful and accountable to one another, and staying humble and driven, while maintaining the highest professional and ethical standards. We are steadfastly committed to attracting the best talent across our communities creating a rewarding workplace. Together we are fulfilling our purpose to design and deliver energy control solutions our partners count on to power a clean future. Woodward supports our members’ wellbeing and regularly…",
-"apply_url": "https://woodward.wd5.myworkdayjobs.com/woodward/job/Niles-IL-US/Engineering-Manager---Configuration-Management_JR113635?utm_source=scoutandtell&utm_medium=jobboard",
-"id": "7186311bb2b4",
-"via": "Woodward",
-"direct": true,
-"source": "Employer sites",
-"last_seen": "2026-11-29",
-"first_seen": "2026-11-29"
-},
-{
 "id": "df324e6b6d39",
 "title": "Email & CRM Manager",
 "company": "University of Northern Colorado",
@@ -5514,26 +5910,8 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://unco.csod.com/ux/ats/careersite/1/home/requisition/1123?c=unco&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-12-01",
+"last_seen": "2026-12-02",
 "first_seen": "2026-11-20"
-},
-{
-"title": "Director II, CARE Case Management",
-"company": "Aims Community College",
-"town": "Greeley",
-"type": "Full time",
-"category": "Office & Admin",
-"pay": "",
-"pay_sort": 0,
-"posted": "2026-11-20",
-"description": "Are you a current Aims Employee, Temporary Worker? If so, to help avoid future access issues, please apply through your Workday account using \"Browse Jobs\" in the in the Workday search field located on the top center of the screen. Are you a current Aims Student? If so, to help avoid future access issues, please apply through your Workday account using the Aims Jobs app on your Workday home page. Are you both an Employee and a Student? If so, to help avoid future access issues, please apply through your Workday account using \"Browse Jobs\" in the in the Workday search field located on the top…",
-"apply_url": "https://aims.wd1.myworkdayjobs.com/Jobs/job/Greeley-CO/Director-II--CARE-Case-Management_R1970?utm_source=scoutandtell&utm_medium=jobboard",
-"id": "51309b1820e5",
-"via": "Aims Community College",
-"direct": true,
-"source": "Employer sites",
-"last_seen": "2026-11-29",
-"first_seen": "2026-11-26"
 },
 {
 "id": "deba242f039a",
@@ -5586,7 +5964,7 @@
 "via": "Woodward",
 "direct": true,
 "source": "Employer sites",
-"last_seen": "2026-11-30",
+"last_seen": "2026-12-02",
 "first_seen": "2026-11-20"
 },
 {
@@ -5622,7 +6000,7 @@
 "via": "Woodward",
 "direct": true,
 "source": "Employer sites",
-"last_seen": "2026-11-29",
+"last_seen": "2026-12-02",
 "first_seen": "2026-11-28"
 },
 {
@@ -5640,7 +6018,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://psdschools.schoolspring.com/?jobid=6000563&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-12-01",
+"last_seen": "2026-12-02",
 "first_seen": "2026-11-21"
 },
 {
@@ -5658,7 +6036,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://psdschools.schoolspring.com/?jobid=6000561&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-12-01",
+"last_seen": "2026-12-02",
 "first_seen": "2026-11-21"
 },
 {
@@ -5676,7 +6054,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://psdschools.schoolspring.com/?jobid=6000565&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-12-01",
+"last_seen": "2026-12-02",
 "first_seen": "2026-11-21"
 },
 {
@@ -5694,7 +6072,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://psdschools.schoolspring.com/?jobid=5960861&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-12-01",
+"last_seen": "2026-12-02",
 "first_seen": "2026-11-21"
 },
 {
@@ -5730,7 +6108,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://www.applitrack.com/greeley/onlineapp/default.aspx?AppliTrackJobId=16184&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-12-01",
+"last_seen": "2026-12-02",
 "first_seen": "2026-11-21"
 },
 {
@@ -5964,62 +6342,8 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://psdschools.schoolspring.com/?jobid=5998924&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-12-01",
+"last_seen": "2026-12-02",
 "first_seen": "2026-11-20"
-},
-{
-"title": "Program Finance Leader (Director)",
-"company": "Woodward",
-"town": "Fort Collins",
-"type": "Full time",
-"category": "Office & Admin",
-"pay": "",
-"pay_sort": 0,
-"posted": "2026-11-19",
-"description": "Woodward is committed to creating a great workplace for all team members. Our company and its members are committed to acting with integrity, being respectful and accountable to one another, and staying humble and driven, while maintaining the highest professional and ethical standards. We are steadfastly committed to attracting the best talent across our communities creating a rewarding workplace. Together we are fulfilling our purpose to design and deliver energy control solutions our partners count on to power a clean future. Woodward supports our members’ wellbeing and regularly…",
-"apply_url": "https://woodward.wd5.myworkdayjobs.com/woodward/job/Rockford---Rock-Cut-Campus-RCC/Program-Finance-Leader--Director-_JR114520?utm_source=scoutandtell&utm_medium=jobboard",
-"id": "e25e35e79b6f",
-"via": "Woodward",
-"direct": true,
-"source": "Employer sites",
-"last_seen": "2026-11-29",
-"first_seen": "2026-11-29"
-},
-{
-"title": "Program Coordinator II, Academic Support & Tutoring Services",
-"company": "Aims Community College",
-"town": "Greeley",
-"type": "Full time",
-"category": "Education & Childcare",
-"pay": "",
-"pay_sort": 0,
-"posted": "2026-11-19",
-"description": "Are you a current Aims Employee, Temporary Worker? If so, to help avoid future access issues, please apply through your Workday account using \"Browse Jobs\" in the in the Workday search field located on the top center of the screen. Are you a current Aims Student? If so, to help avoid future access issues, please apply through your Workday account using the Aims Jobs app on your Workday home page. Are you both an Employee and a Student? If so, to help avoid future access issues, please apply through your Workday account using \"Browse Jobs\" in the in the Workday search field located on the top…",
-"apply_url": "https://aims.wd1.myworkdayjobs.com/Jobs/job/Greeley-CO/Program-Coordinator-II---Academic-Support---Tutoring-Services_R1962-1?utm_source=scoutandtell&utm_medium=jobboard",
-"id": "528eb4841afe",
-"via": "Aims Community College",
-"direct": true,
-"source": "Employer sites",
-"last_seen": "2026-11-29",
-"first_seen": "2026-11-26"
-},
-{
-"title": "Program Coordinator I, Arty’s Pantry & Student Basic Needs",
-"company": "Aims Community College",
-"town": "Greeley",
-"type": "Full time",
-"category": "Office & Admin",
-"pay": "",
-"pay_sort": 0,
-"posted": "2026-11-19",
-"description": "Are you a current Aims Employee, Temporary Worker? If so, to help avoid future access issues, please apply through your Workday account using \"Browse Jobs\" in the in the Workday search field located on the top center of the screen. Are you a current Aims Student? If so, to help avoid future access issues, please apply through your Workday account using the Aims Jobs app on your Workday home page. Are you both an Employee and a Student? If so, to help avoid future access issues, please apply through your Workday account using \"Browse Jobs\" in the in the Workday search field located on the top…",
-"apply_url": "https://aims.wd1.myworkdayjobs.com/Jobs/job/Greeley-CO/Program-Coordinator-I--Arty-s-Pantry---Student-Basic-Needs_R1965-1?utm_source=scoutandtell&utm_medium=jobboard",
-"id": "111f863bc469",
-"via": "Aims Community College",
-"direct": true,
-"source": "Employer sites",
-"last_seen": "2026-11-29",
-"first_seen": "2026-11-26"
 },
 {
 "title": "Principal Product Manager - Private Cloud Edge",
@@ -6198,7 +6522,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://www.applitrack.com/greeley/onlineapp/default.aspx?AppliTrackJobId=16182&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-12-01",
+"last_seen": "2026-12-02",
 "first_seen": "2026-12-01"
 },
 {
@@ -6360,7 +6684,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://psdschools.schoolspring.com/?jobid=5981374&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-12-01",
+"last_seen": "2026-12-02",
 "first_seen": "2026-11-20"
 },
 {
@@ -6378,7 +6702,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://psdschools.schoolspring.com/?jobid=5981366&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-12-01",
+"last_seen": "2026-12-02",
 "first_seen": "2026-11-20"
 },
 {
@@ -6522,7 +6846,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://psdschools.schoolspring.com/?jobid=5998561&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-12-01",
+"last_seen": "2026-12-02",
 "first_seen": "2026-11-20"
 },
 {
@@ -6540,7 +6864,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://psdschools.schoolspring.com/?jobid=5999070&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-12-01",
+"last_seen": "2026-12-02",
 "first_seen": "2026-11-20"
 },
 {
@@ -6558,7 +6882,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://psdschools.schoolspring.com/?jobid=5998820&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-12-01",
+"last_seen": "2026-12-02",
 "first_seen": "2026-11-20"
 },
 {
@@ -6576,7 +6900,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://psdschools.schoolspring.com/?jobid=5998804&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-12-01",
+"last_seen": "2026-12-02",
 "first_seen": "2026-11-20"
 },
 {
@@ -6594,7 +6918,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://psdschools.schoolspring.com/?jobid=5998719&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-12-01",
+"last_seen": "2026-12-02",
 "first_seen": "2026-11-20"
 },
 {
@@ -6632,24 +6956,6 @@
 "source": "Google Jobs",
 "last_seen": "2026-11-23",
 "first_seen": "2026-11-23"
-},
-{
-"title": "Supervisor, Campus Safety & Security",
-"company": "Aims Community College",
-"town": "Greeley",
-"type": "Full time",
-"category": "Office & Admin",
-"pay": "",
-"pay_sort": 0,
-"posted": "2026-11-18",
-"description": "Are you a current Aims Employee, Temporary Worker? If so, to help avoid future access issues, please apply through your Workday account using \"Browse Jobs\" in the in the Workday search field located on the top center of the screen. Are you a current Aims Student? If so, to help avoid future access issues, please apply through your Workday account using the Aims Jobs app on your Workday home page. Are you both an Employee and a Student? If so, to help avoid future access issues, please apply through your Workday account using \"Browse Jobs\" in the in the Workday search field located on the top…",
-"apply_url": "https://aims.wd1.myworkdayjobs.com/Jobs/job/Greeley-CO/Supervisor--Campus-Safety---Security_R1963-1?utm_source=scoutandtell&utm_medium=jobboard",
-"id": "d5b76d21d8be",
-"via": "Aims Community College",
-"direct": true,
-"source": "Employer sites",
-"last_seen": "2026-11-29",
-"first_seen": "2026-11-26"
 },
 {
 "title": "Sr. Payroll Analyst",
@@ -6828,7 +7134,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://fcgov.csod.com/ux/ats/careersite/12/home/requisition/8690?c=fcgov&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-12-01",
+"last_seen": "2026-12-02",
 "first_seen": "2026-11-20"
 },
 {
@@ -7026,7 +7332,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=efc2917c-9851-47b5-9929-8d0a710b4ca2&ccId=19000101_000001&lang=en_US&jobId=588600&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-12-01",
+"last_seen": "2026-12-02",
 "first_seen": "2026-11-20"
 },
 {
@@ -7062,7 +7368,7 @@
 "via": "Banner Health",
 "direct": true,
 "source": "Employer sites",
-"last_seen": "2026-11-29",
+"last_seen": "2026-12-02",
 "first_seen": "2026-11-23"
 },
 {
@@ -7156,24 +7462,6 @@
 "first_seen": "2026-11-20"
 },
 {
-"title": "Adjunct Faculty: Nursing",
-"company": "Aims Community College",
-"town": "Greeley",
-"type": "Part time",
-"category": "Office & Admin",
-"pay": "",
-"pay_sort": 0,
-"posted": "2026-11-18",
-"description": "Are you a current Aims Employee, Temporary Worker? If so, to help avoid future access issues, please apply through your Workday account using \"Browse Jobs\" in the in the Workday search field located on the top center of the screen. Are you a current Aims Student? If so, to help avoid future access issues, please apply through your Workday account using the Aims Jobs app on your Workday home page. Are you both an Employee and a Student? If so, to help avoid future access issues, please apply through your Workday account using \"Browse Jobs\" in the in the Workday search field located on the top…",
-"apply_url": "https://aims.wd1.myworkdayjobs.com/Jobs/job/Greeley-CO/Adjunct-Faculty--Nursing_R1808-1?utm_source=scoutandtell&utm_medium=jobboard",
-"id": "4e6830617398",
-"via": "Aims Community College",
-"direct": true,
-"source": "Employer sites",
-"last_seen": "2026-11-29",
-"first_seen": "2026-11-26"
-},
-{
 "id": "ddbb04290315",
 "title": "26-07-16",
 "company": "Panda Restaurant Group Inc",
@@ -7260,7 +7548,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://www.applitrack.com/greeley/onlineapp/default.aspx?AppliTrackJobId=16179&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-12-01",
+"last_seen": "2026-12-02",
 "first_seen": "2026-11-20"
 },
 {
@@ -7278,7 +7566,7 @@
 "via": "Woodward",
 "direct": true,
 "source": "Employer sites",
-"last_seen": "2026-11-30",
+"last_seen": "2026-12-02",
 "first_seen": "2026-11-20"
 },
 {
@@ -7350,7 +7638,7 @@
 "via": "Woodward",
 "direct": true,
 "source": "Employer sites",
-"last_seen": "2026-11-29",
+"last_seen": "2026-12-02",
 "first_seen": "2026-11-29"
 },
 {
@@ -7674,7 +7962,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://www.applitrack.com/greeley/onlineapp/default.aspx?AppliTrackJobId=16181&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-12-01",
+"last_seen": "2026-12-02",
 "first_seen": "2026-11-20"
 },
 {
@@ -7710,7 +7998,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=efc2917c-9851-47b5-9929-8d0a710b4ca2&ccId=19000101_000001&lang=en_US&jobId=594351&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-12-01",
+"last_seen": "2026-12-02",
 "first_seen": "2026-11-20"
 },
 {
@@ -7764,7 +8052,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://www.applitrack.com/greeley/onlineapp/default.aspx?AppliTrackJobId=16180&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-12-01",
+"last_seen": "2026-12-02",
 "first_seen": "2026-11-20"
 },
 {
@@ -8250,7 +8538,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://psdschools.schoolspring.com/?jobid=5979848&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-12-01",
+"last_seen": "2026-12-02",
 "first_seen": "2026-11-20"
 },
 {
@@ -8268,7 +8556,7 @@
 "via": "Woodward",
 "direct": true,
 "source": "Employer sites",
-"last_seen": "2026-11-30",
+"last_seen": "2026-12-02",
 "first_seen": "2026-11-20"
 },
 {
@@ -8358,7 +8646,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://www.applitrack.com/greeley/onlineapp/default.aspx?AppliTrackJobId=16187&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-12-01",
+"last_seen": "2026-12-02",
 "first_seen": "2026-11-20"
 },
 {
@@ -8448,7 +8736,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://fcgov.csod.com/ux/ats/careersite/12/home/requisition/8697?c=fcgov&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-12-01",
+"last_seen": "2026-12-02",
 "first_seen": "2026-11-20"
 },
 {
@@ -8466,26 +8754,8 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://fcgov.csod.com/ux/ats/careersite/12/home/requisition/8698?c=fcgov&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-12-01",
+"last_seen": "2026-12-02",
 "first_seen": "2026-11-20"
-},
-{
-"title": "Part-Time: Program Coordinator I, Internal Catering",
-"company": "Aims Community College",
-"town": "Greeley",
-"type": "Part time",
-"category": "Restaurants & Bars",
-"pay": "",
-"pay_sort": 0,
-"posted": "2026-11-13",
-"description": "Are you a current Aims Employee, Temporary Worker? If so, to help avoid future access issues, please apply through your Workday account using \"Browse Jobs\" in the in the Workday search field located on the top center of the screen. Are you a current Aims Student? If so, to help avoid future access issues, please apply through your Workday account using the Aims Jobs app on your Workday home page. Are you both an Employee and a Student? If so, to help avoid future access issues, please apply through your Workday account using \"Browse Jobs\" in the in the Workday search field located on the top…",
-"apply_url": "https://aims.wd1.myworkdayjobs.com/Jobs/job/Greeley-CO/Part-Time--Program-Coordinator-I--Internal-Catering_R1946-1?utm_source=scoutandtell&utm_medium=jobboard",
-"id": "fe075d892b08",
-"via": "Aims Community College",
-"direct": true,
-"source": "Employer sites",
-"last_seen": "2026-11-29",
-"first_seen": "2026-11-26"
 },
 {
 "title": "Director of Communications",
@@ -8520,7 +8790,7 @@
 "via": "Woodward",
 "direct": true,
 "source": "Employer sites",
-"last_seen": "2026-11-30",
+"last_seen": "2026-12-02",
 "first_seen": "2026-11-20"
 },
 {
@@ -8538,7 +8808,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=a70b4e51-0f48-41f7-bde6-f9a90b335781&ccId=19000101_000001&lang=en_US&jobId=970938&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-12-01",
+"last_seen": "2026-12-02",
 "first_seen": "2026-11-20"
 },
 {
@@ -8556,7 +8826,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://www.applitrack.com/greeley/onlineapp/default.aspx?AppliTrackJobId=16167&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-12-01",
+"last_seen": "2026-12-02",
 "first_seen": "2026-11-20"
 },
 {
@@ -8574,7 +8844,7 @@
 "via": "Woodward",
 "direct": true,
 "source": "Employer sites",
-"last_seen": "2026-11-30",
+"last_seen": "2026-12-02",
 "first_seen": "2026-11-20"
 },
 {
@@ -8592,7 +8862,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://psdschools.schoolspring.com/?jobid=5991326&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-12-01",
+"last_seen": "2026-12-02",
 "first_seen": "2026-11-20"
 },
 {
@@ -8610,7 +8880,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://psdschools.schoolspring.com/?jobid=5972478&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-12-01",
+"last_seen": "2026-12-02",
 "first_seen": "2026-11-20"
 },
 {
@@ -8630,78 +8900,6 @@
 "source": "Employer sites",
 "last_seen": "2026-11-30",
 "first_seen": "2026-11-20"
-},
-{
-"title": "Part-Time: Tutor III, Learning Commons",
-"company": "Aims Community College",
-"town": "Greeley",
-"type": "Part time",
-"category": "Healthcare",
-"pay": "",
-"pay_sort": 0,
-"posted": "2026-11-11",
-"description": "Are you a current Aims Employee, Temporary Worker? If so, to help avoid future access issues, please apply through your Workday account using \"Browse Jobs\" in the in the Workday search field located on the top center of the screen. Are you a current Aims Student? If so, to help avoid future access issues, please apply through your Workday account using the Aims Jobs app on your Workday home page. Are you both an Employee and a Student? If so, to help avoid future access issues, please apply through your Workday account using \"Browse Jobs\" in the in the Workday search field located on the top…",
-"apply_url": "https://aims.wd1.myworkdayjobs.com/Jobs/job/Greeley-CO/Part-Time--Tutor-III--Learning-Commons_R1602-2?utm_source=scoutandtell&utm_medium=jobboard",
-"id": "50d506b89505",
-"via": "Aims Community College",
-"direct": true,
-"source": "Employer sites",
-"last_seen": "2026-11-29",
-"first_seen": "2026-11-26"
-},
-{
-"title": "Part-Time: Tutor II, Learning Commons",
-"company": "Aims Community College",
-"town": "Greeley",
-"type": "Part time",
-"category": "Healthcare",
-"pay": "",
-"pay_sort": 0,
-"posted": "2026-11-11",
-"description": "Are you a current Aims Employee, Temporary Worker? If so, to help avoid future access issues, please apply through your Workday account using \"Browse Jobs\" in the in the Workday search field located on the top center of the screen. Are you a current Aims Student? If so, to help avoid future access issues, please apply through your Workday account using the Aims Jobs app on your Workday home page. Are you both an Employee and a Student? If so, to help avoid future access issues, please apply through your Workday account using \"Browse Jobs\" in the in the Workday search field located on the top…",
-"apply_url": "https://aims.wd1.myworkdayjobs.com/Jobs/job/Greeley-CO/Part-Time--Tutor-II--Learning-Commons_R1577-2?utm_source=scoutandtell&utm_medium=jobboard",
-"id": "8fcc4b1882a8",
-"via": "Aims Community College",
-"direct": true,
-"source": "Employer sites",
-"last_seen": "2026-11-29",
-"first_seen": "2026-11-26"
-},
-{
-"title": "Part-Time: Tutor I, Learning Commons",
-"company": "Aims Community College",
-"town": "Greeley",
-"type": "Part time",
-"category": "Healthcare",
-"pay": "",
-"pay_sort": 0,
-"posted": "2026-11-11",
-"description": "Are you a current Aims Employee, Temporary Worker? If so, to help avoid future access issues, please apply through your Workday account using \"Browse Jobs\" in the in the Workday search field located on the top center of the screen. Are you a current Aims Student? If so, to help avoid future access issues, please apply through your Workday account using the Aims Jobs app on your Workday home page. Are you both an Employee and a Student? If so, to help avoid future access issues, please apply through your Workday account using \"Browse Jobs\" in the in the Workday search field located on the top…",
-"apply_url": "https://aims.wd1.myworkdayjobs.com/Jobs/job/Greeley-CO/Part-Time--Tutor-I--Learning-Commons_R1579-2?utm_source=scoutandtell&utm_medium=jobboard",
-"id": "bff3bcd1ea81",
-"via": "Aims Community College",
-"direct": true,
-"source": "Employer sites",
-"last_seen": "2026-11-29",
-"first_seen": "2026-11-26"
-},
-{
-"title": "Part-Time: Certified Flight Instructor",
-"company": "Aims Community College",
-"town": "Loveland",
-"type": "Part time",
-"category": "Office & Admin",
-"pay": "",
-"pay_sort": 0,
-"posted": "2026-11-11",
-"description": "Are you a current Aims Employee, Temporary Worker? If so, to help avoid future access issues, please apply through your Workday account using \"Browse Jobs\" in the in the Workday search field located on the top center of the screen. Are you a current Aims Student? If so, to help avoid future access issues, please apply through your Workday account using the Aims Jobs app on your Workday home page. Are you both an Employee and a Student? If so, to help avoid future access issues, please apply through your Workday account using \"Browse Jobs\" in the in the Workday search field located on the top…",
-"apply_url": "https://aims.wd1.myworkdayjobs.com/Jobs/job/Loveland-CO/Part-Time--Certified-Flight-Instructor_R1630-2?utm_source=scoutandtell&utm_medium=jobboard",
-"id": "6194b3fe0d5a",
-"via": "Aims Community College",
-"direct": true,
-"source": "Employer sites",
-"last_seen": "2026-11-29",
-"first_seen": "2026-11-26"
 },
 {
 "id": "a13c9c486f1a",
@@ -8736,26 +8934,8 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=efc2917c-9851-47b5-9929-8d0a710b4ca2&ccId=19000101_000001&lang=en_US&jobId=599355&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-12-01",
+"last_seen": "2026-12-02",
 "first_seen": "2026-11-20"
-},
-{
-"title": "Adjunct Faculty: Public Safety (Bachelor of Applied Science Program)",
-"company": "Aims Community College",
-"town": "Windsor",
-"type": "Part time",
-"category": "Office & Admin",
-"pay": "",
-"pay_sort": 0,
-"posted": "2026-11-11",
-"description": "Are you a current Aims Employee, Temporary Worker? If so, to help avoid future access issues, please apply through your Workday account using \"Browse Jobs\" in the in the Workday search field located on the top center of the screen. Are you a current Aims Student? If so, to help avoid future access issues, please apply through your Workday account using the Aims Jobs app on your Workday home page. Are you both an Employee and a Student? If so, to help avoid future access issues, please apply through your Workday account using \"Browse Jobs\" in the in the Workday search field located on the top…",
-"apply_url": "https://aims.wd1.myworkdayjobs.com/Jobs/job/Windsor-CO/Adjunct-Faculty--Public-Safety--Bachelor-of-Applied-Science-Program-_R1677-2?utm_source=scoutandtell&utm_medium=jobboard",
-"id": "db39f10d9917",
-"via": "Aims Community College",
-"direct": true,
-"source": "Employer sites",
-"last_seen": "2026-11-29",
-"first_seen": "2026-11-26"
 },
 {
 "id": "d68a3cf45f38",
@@ -8772,7 +8952,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://psdschools.schoolspring.com/?jobid=5936573&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-12-01",
+"last_seen": "2026-12-02",
 "first_seen": "2026-11-20"
 },
 {
@@ -8790,7 +8970,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://psdschools.schoolspring.com/?jobid=5969688&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-12-01",
+"last_seen": "2026-12-02",
 "first_seen": "2026-11-20"
 },
 {
@@ -8826,7 +9006,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://www.applitrack.com/greeley/onlineapp/default.aspx?AppliTrackJobId=16170&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-12-01",
+"last_seen": "2026-12-02",
 "first_seen": "2026-11-20"
 },
 {
@@ -8862,7 +9042,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://www.applitrack.com/greeley/onlineapp/default.aspx?AppliTrackJobId=16169&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-12-01",
+"last_seen": "2026-12-02",
 "first_seen": "2026-11-20"
 },
 {
@@ -8880,7 +9060,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://psdschools.schoolspring.com/?jobid=5826080&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-12-01",
+"last_seen": "2026-12-02",
 "first_seen": "2026-11-20"
 },
 {
@@ -8898,7 +9078,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://unco.csod.com/ux/ats/careersite/1/home/requisition/1116?c=unco&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-12-01",
+"last_seen": "2026-12-02",
 "first_seen": "2026-11-20"
 },
 {
@@ -8916,7 +9096,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://psdschools.schoolspring.com/?jobid=5903255&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-12-01",
+"last_seen": "2026-12-02",
 "first_seen": "2026-11-20"
 },
 {
@@ -8952,7 +9132,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://www.applitrack.com/greeley/onlineapp/default.aspx?AppliTrackJobId=16168&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-12-01",
+"last_seen": "2026-12-02",
 "first_seen": "2026-11-20"
 },
 {
@@ -8988,7 +9168,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://www.applitrack.com/greeley/onlineapp/default.aspx?AppliTrackJobId=16165&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-12-01",
+"last_seen": "2026-12-02",
 "first_seen": "2026-11-20"
 },
 {
@@ -9006,7 +9186,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://unco.csod.com/ux/ats/careersite/1/home/requisition/1112?c=unco&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-12-01",
+"last_seen": "2026-12-02",
 "first_seen": "2026-11-20"
 },
 {
@@ -9024,7 +9204,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://unco.csod.com/ux/ats/careersite/1/home/requisition/1119?c=unco&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-12-01",
+"last_seen": "2026-12-02",
 "first_seen": "2026-11-20"
 },
 {
@@ -9042,7 +9222,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://psdschools.schoolspring.com/?jobid=5928516&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-12-01",
+"last_seen": "2026-12-02",
 "first_seen": "2026-11-20"
 },
 {
@@ -9060,7 +9240,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=a70b4e51-0f48-41f7-bde6-f9a90b335781&ccId=19000101_000001&lang=en_US&jobId=970806&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-12-01",
+"last_seen": "2026-12-02",
 "first_seen": "2026-11-20"
 },
 {
@@ -9078,7 +9258,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=a70b4e51-0f48-41f7-bde6-f9a90b335781&ccId=19000101_000001&lang=en_US&jobId=970805&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-12-01",
+"last_seen": "2026-12-02",
 "first_seen": "2026-11-20"
 },
 {
@@ -9096,7 +9276,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=a70b4e51-0f48-41f7-bde6-f9a90b335781&ccId=19000101_000001&lang=en_US&jobId=970760&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-12-01",
+"last_seen": "2026-12-02",
 "first_seen": "2026-11-20"
 },
 {
@@ -9114,7 +9294,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://fcgov.csod.com/ux/ats/careersite/12/home/requisition/8686?c=fcgov&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-12-01",
+"last_seen": "2026-12-02",
 "first_seen": "2026-11-20"
 },
 {
@@ -9168,7 +9348,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://unco.csod.com/ux/ats/careersite/1/home/requisition/1117?c=unco&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-12-01",
+"last_seen": "2026-12-02",
 "first_seen": "2026-11-20"
 },
 {
@@ -9186,7 +9366,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://www.applitrack.com/greeley/onlineapp/default.aspx?AppliTrackJobId=16164&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-12-01",
+"last_seen": "2026-12-02",
 "first_seen": "2026-11-20"
 },
 {
@@ -9204,7 +9384,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://psdschools.schoolspring.com/?jobid=5497752&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-12-01",
+"last_seen": "2026-12-02",
 "first_seen": "2026-11-20"
 },
 {
@@ -9222,7 +9402,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://psdschools.schoolspring.com/?jobid=5986041&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-12-01",
+"last_seen": "2026-12-02",
 "first_seen": "2026-11-20"
 },
 {
@@ -9240,7 +9420,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://psdschools.schoolspring.com/?jobid=5954813&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-12-01",
+"last_seen": "2026-12-02",
 "first_seen": "2026-11-20"
 },
 {
@@ -9294,7 +9474,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://www.applitrack.com/greeley/onlineapp/default.aspx?AppliTrackJobId=16163&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-12-01",
+"last_seen": "2026-12-02",
 "first_seen": "2026-11-20"
 },
 {
@@ -9312,7 +9492,7 @@
 "via": "Banner Health",
 "direct": true,
 "source": "Employer sites",
-"last_seen": "2026-11-30",
+"last_seen": "2026-12-02",
 "first_seen": "2026-11-30"
 },
 {
@@ -9330,7 +9510,7 @@
 "via": "Banner Health",
 "direct": true,
 "source": "Employer sites",
-"last_seen": "2026-11-29",
+"last_seen": "2026-12-02",
 "first_seen": "2026-11-29"
 },
 {
@@ -9350,6 +9530,24 @@
 "source": "Employer sites",
 "last_seen": "2026-11-30",
 "first_seen": "2026-11-30"
+},
+{
+"id": "538b9f8ec998",
+"title": "Head Girls Volleyball Coach (Fall 2027), Greeley Central High School'); document.write('",
+"company": "Greeley-Evans School District 6",
+"town": "Greeley",
+"type": "",
+"category": "Education & Childcare",
+"pay": "",
+"pay_sort": 0,
+"posted": "2026-11-05",
+"description": "",
+"via": "Greeley-Evans School District 6",
+"direct": true,
+"source": "Employer sites",
+"apply_url": "https://www.applitrack.com/greeley/onlineapp/default.aspx?AppliTrackJobId=16162&utm_source=scoutandtell&utm_medium=jobboard",
+"last_seen": "2026-12-02",
+"first_seen": "2026-12-02"
 },
 {
 "id": "410fd6fcc075",
@@ -9384,7 +9582,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://www.applitrack.com/greeley/onlineapp/default.aspx?AppliTrackJobId=16161&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-12-01",
+"last_seen": "2026-12-02",
 "first_seen": "2026-11-20"
 },
 {
@@ -9402,7 +9600,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://fcgov.csod.com/ux/ats/careersite/12/home/requisition/7980?c=fcgov&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-12-01",
+"last_seen": "2026-12-02",
 "first_seen": "2026-11-20"
 },
 {
@@ -9438,7 +9636,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://psdschools.schoolspring.com/?jobid=5972416&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-12-01",
+"last_seen": "2026-12-02",
 "first_seen": "2026-11-20"
 },
 {
@@ -9456,7 +9654,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://psdschools.schoolspring.com/?jobid=5972415&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-12-01",
+"last_seen": "2026-12-02",
 "first_seen": "2026-11-20"
 },
 {
@@ -9474,7 +9672,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=efc2917c-9851-47b5-9929-8d0a710b4ca2&ccId=19000101_000001&lang=en_US&jobId=490069&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-12-01",
+"last_seen": "2026-12-02",
 "first_seen": "2026-11-20"
 },
 {
@@ -9510,7 +9708,7 @@
 "via": "Woodward",
 "direct": true,
 "source": "Employer sites",
-"last_seen": "2026-11-29",
+"last_seen": "2026-12-02",
 "first_seen": "2026-11-28"
 },
 {
@@ -9528,7 +9726,7 @@
 "via": "Banner Health",
 "direct": true,
 "source": "Employer sites",
-"last_seen": "2026-11-30",
+"last_seen": "2026-12-02",
 "first_seen": "2026-11-23"
 },
 {
@@ -9546,7 +9744,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=efc2917c-9851-47b5-9929-8d0a710b4ca2&ccId=19000101_000001&lang=en_US&jobId=596203&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-12-01",
+"last_seen": "2026-12-02",
 "first_seen": "2026-11-20"
 },
 {
@@ -9564,7 +9762,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://jobs.smartrecruiters.com/SaludFamilyHealthCenters/744000164407439?utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-12-01",
+"last_seen": "2026-12-02",
 "first_seen": "2026-11-20"
 },
 {
@@ -9582,7 +9780,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://psdschools.schoolspring.com/?jobid=5982903&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-12-01",
+"last_seen": "2026-12-02",
 "first_seen": "2026-11-20"
 },
 {
@@ -9600,7 +9798,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://psdschools.schoolspring.com/?jobid=5751706&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-12-01",
+"last_seen": "2026-12-02",
 "first_seen": "2026-11-20"
 },
 {
@@ -9636,7 +9834,7 @@
 "via": "Banner Health",
 "direct": true,
 "source": "Employer sites",
-"last_seen": "2026-11-30",
+"last_seen": "2026-12-02",
 "first_seen": "2026-11-23"
 },
 {
@@ -9658,24 +9856,6 @@
 "first_seen": "2026-11-29"
 },
 {
-"title": "Director, Global Finance Shared Services (f/m)",
-"company": "Woodward",
-"town": "Fort Collins",
-"type": "Full time",
-"category": "Healthcare",
-"pay": "",
-"pay_sort": 0,
-"posted": "2026-11-03",
-"description": "About The Role We are seeking an experienced Global Finance Shared Services Director to lead, modernize, and scale our global finance shared services operations. In this highly visible leadership role, you will drive the strategic consolidation of regional and decentralized finance activities into a single global shared services hub, creating a standardized, scalable, and high-performing operating model. You will lead core transactional finance operations including Accounts Payable, Accounts Receivable, Billing, Credit, Cash Application, and selected transactional accounting activities…",
-"apply_url": "https://woodward.wd5.myworkdayjobs.com/woodward/job/Niepolomice-PL/Senior-Director--Global-Finance-Shared-Services--f-m-_JR114166?utm_source=scoutandtell&utm_medium=jobboard",
-"id": "23ad3db3036b",
-"via": "Woodward",
-"direct": true,
-"source": "Employer sites",
-"last_seen": "2026-11-29",
-"first_seen": "2026-11-29"
-},
-{
 "title": "Data Governance Lead",
 "company": "Woodward",
 "town": "Fort Collins",
@@ -9690,7 +9870,7 @@
 "via": "Woodward",
 "direct": true,
 "source": "Employer sites",
-"last_seen": "2026-11-30",
+"last_seen": "2026-12-02",
 "first_seen": "2026-11-20"
 },
 {
@@ -9708,7 +9888,7 @@
 "via": "Woodward",
 "direct": true,
 "source": "Employer sites",
-"last_seen": "2026-11-30",
+"last_seen": "2026-12-02",
 "first_seen": "2026-11-20"
 },
 {
@@ -9726,7 +9906,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=a70b4e51-0f48-41f7-bde6-f9a90b335781&ccId=19000101_000001&lang=en_US&jobId=970539&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-12-01",
+"last_seen": "2026-12-02",
 "first_seen": "2026-11-20"
 },
 {
@@ -9762,7 +9942,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://psdschools.schoolspring.com/?jobid=5979668&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-12-01",
+"last_seen": "2026-12-02",
 "first_seen": "2026-11-20"
 },
 {
@@ -9780,7 +9960,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=a70b4e51-0f48-41f7-bde6-f9a90b335781&ccId=19000101_000001&lang=en_US&jobId=970527&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-12-01",
+"last_seen": "2026-12-02",
 "first_seen": "2026-11-20"
 },
 {
@@ -9798,7 +9978,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=a70b4e51-0f48-41f7-bde6-f9a90b335781&ccId=19000101_000001&lang=en_US&jobId=970533&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-12-01",
+"last_seen": "2026-12-02",
 "first_seen": "2026-11-20"
 },
 {
@@ -9816,7 +9996,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=a70b4e51-0f48-41f7-bde6-f9a90b335781&ccId=19000101_000001&lang=en_US&jobId=970531&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-12-01",
+"last_seen": "2026-12-02",
 "first_seen": "2026-11-20"
 },
 {
@@ -9834,7 +10014,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=a70b4e51-0f48-41f7-bde6-f9a90b335781&ccId=19000101_000001&lang=en_US&jobId=970534&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-12-01",
+"last_seen": "2026-12-02",
 "first_seen": "2026-11-20"
 },
 {
@@ -9852,7 +10032,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=a70b4e51-0f48-41f7-bde6-f9a90b335781&ccId=19000101_000001&lang=en_US&jobId=970529&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-12-01",
+"last_seen": "2026-12-02",
 "first_seen": "2026-11-20"
 },
 {
@@ -9870,7 +10050,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=a70b4e51-0f48-41f7-bde6-f9a90b335781&ccId=19000101_000001&lang=en_US&jobId=970248&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-12-01",
+"last_seen": "2026-12-02",
 "first_seen": "2026-11-20"
 },
 {
@@ -9888,7 +10068,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://www.applitrack.com/greeley/onlineapp/default.aspx?AppliTrackJobId=16157&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-12-01",
+"last_seen": "2026-12-02",
 "first_seen": "2026-11-20"
 },
 {
@@ -9906,7 +10086,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://psdschools.schoolspring.com/?jobid=5948683&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-12-01",
+"last_seen": "2026-12-02",
 "first_seen": "2026-11-20"
 },
 {
@@ -9942,7 +10122,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://jobs.smartrecruiters.com/SaludFamilyHealthCenters/744000164399219?utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-12-01",
+"last_seen": "2026-12-02",
 "first_seen": "2026-11-20"
 },
 {
@@ -9960,7 +10140,7 @@
 "via": "Woodward",
 "direct": true,
 "source": "Employer sites",
-"last_seen": "2026-11-30",
+"last_seen": "2026-12-02",
 "first_seen": "2026-11-20"
 },
 {
@@ -9978,7 +10158,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://jobs.smartrecruiters.com/SaludFamilyHealthCenters/744000164381299?utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-12-01",
+"last_seen": "2026-12-02",
 "first_seen": "2026-11-20"
 },
 {
@@ -9996,7 +10176,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://www.applitrack.com/greeley/onlineapp/default.aspx?AppliTrackJobId=16154&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-12-01",
+"last_seen": "2026-12-02",
 "first_seen": "2026-11-20"
 },
 {
@@ -10014,7 +10194,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://jobs.smartrecruiters.com/SaludFamilyHealthCenters/744000164387359?utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-12-01",
+"last_seen": "2026-12-02",
 "first_seen": "2026-11-20"
 },
 {
@@ -10032,7 +10212,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://www.applitrack.com/greeley/onlineapp/default.aspx?AppliTrackJobId=16156&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-12-01",
+"last_seen": "2026-12-02",
 "first_seen": "2026-11-20"
 },
 {
@@ -10086,7 +10266,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://www.applitrack.com/greeley/onlineapp/default.aspx?AppliTrackJobId=16155&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-12-01",
+"last_seen": "2026-12-02",
 "first_seen": "2026-11-20"
 },
 {
@@ -10104,7 +10284,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://psdschools.schoolspring.com/?jobid=5976674&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-12-01",
+"last_seen": "2026-12-02",
 "first_seen": "2026-11-20"
 },
 {
@@ -10122,7 +10302,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=efc2917c-9851-47b5-9929-8d0a710b4ca2&ccId=19000101_000001&lang=en_US&jobId=599859&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-12-01",
+"last_seen": "2026-12-02",
 "first_seen": "2026-11-20"
 },
 {
@@ -10140,7 +10320,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://psdschools.schoolspring.com/?jobid=5960856&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-12-01",
+"last_seen": "2026-12-02",
 "first_seen": "2026-11-20"
 },
 {
@@ -10158,7 +10338,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://psdschools.schoolspring.com/?jobid=5975411&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-12-01",
+"last_seen": "2026-12-02",
 "first_seen": "2026-11-24"
 },
 {
@@ -10176,7 +10356,7 @@
 "via": "Woodward",
 "direct": true,
 "source": "Employer sites",
-"last_seen": "2026-11-30",
+"last_seen": "2026-12-02",
 "first_seen": "2026-11-20"
 },
 {
@@ -10194,7 +10374,7 @@
 "via": "Banner Health",
 "direct": true,
 "source": "Employer sites",
-"last_seen": "2026-11-30",
+"last_seen": "2026-12-02",
 "first_seen": "2026-11-20"
 },
 {
@@ -10212,7 +10392,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://www.applitrack.com/greeley/onlineapp/default.aspx?AppliTrackJobId=16152&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-12-01",
+"last_seen": "2026-12-02",
 "first_seen": "2026-11-20"
 },
 {
@@ -10230,7 +10410,7 @@
 "via": "Banner Health",
 "direct": true,
 "source": "Employer sites",
-"last_seen": "2026-11-30",
+"last_seen": "2026-12-02",
 "first_seen": "2026-11-23"
 },
 {
@@ -10248,26 +10428,8 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://www.applitrack.com/greeley/onlineapp/default.aspx?AppliTrackJobId=16150&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-12-01",
+"last_seen": "2026-12-02",
 "first_seen": "2026-11-20"
-},
-{
-"title": "Compensation Manager",
-"company": "Woodward",
-"town": "Fort Collins",
-"type": "Full time",
-"category": "Office & Admin",
-"pay": "$108k–$155k/yr",
-"pay_sort": 155000.0,
-"posted": "2026-10-26",
-"description": "Woodward is committed to creating a great workplace for all team members. Our company and its members are committed to acting with integrity, being respectful and accountable to one another, and staying humble and driven, while maintaining the highest professional and ethical standards. We are steadfastly committed to attracting the best talent across our communities creating a rewarding workplace. Together we are fulfilling our purpose to design and deliver energy control solutions our partners count on to power a clean future. Woodward supports our members’ wellbeing and regularly…",
-"apply_url": "https://woodward.wd5.myworkdayjobs.com/woodward/job/Fort-Collins---Lincoln-Campus-HQ/Compensation-Manager_JR114145?utm_source=scoutandtell&utm_medium=jobboard",
-"id": "313e98fb0c38",
-"via": "Woodward",
-"direct": true,
-"source": "Employer sites",
-"last_seen": "2026-11-29",
-"first_seen": "2026-11-28"
 },
 {
 "id": "25a75a9f6a15",
@@ -10284,7 +10446,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://psdschools.schoolspring.com/?jobid=5895695&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-12-01",
+"last_seen": "2026-12-02",
 "first_seen": "2026-11-20"
 },
 {
@@ -10302,7 +10464,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=a70b4e51-0f48-41f7-bde6-f9a90b335781&ccId=19000101_000001&lang=en_US&jobId=970235&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-12-01",
+"last_seen": "2026-12-02",
 "first_seen": "2026-11-20"
 },
 {
@@ -10320,7 +10482,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=a70b4e51-0f48-41f7-bde6-f9a90b335781&ccId=19000101_000001&lang=en_US&jobId=970234&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-12-01",
+"last_seen": "2026-12-02",
 "first_seen": "2026-11-20"
 },
 {
@@ -10338,7 +10500,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://www.applitrack.com/greeley/onlineapp/default.aspx?AppliTrackJobId=16151&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-12-01",
+"last_seen": "2026-12-02",
 "first_seen": "2026-11-20"
 },
 {
@@ -10356,7 +10518,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://unco.csod.com/ux/ats/careersite/1/home/requisition/1103?c=unco&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-12-01",
+"last_seen": "2026-12-02",
 "first_seen": "2026-11-20"
 },
 {
@@ -10374,7 +10536,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://psdschools.schoolspring.com/?jobid=5885746&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-12-01",
+"last_seen": "2026-12-02",
 "first_seen": "2026-11-20"
 },
 {
@@ -10392,8 +10554,26 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://unco.csod.com/ux/ats/careersite/1/home/requisition/1109?c=unco&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-12-01",
+"last_seen": "2026-12-02",
 "first_seen": "2026-11-20"
+},
+{
+"id": "cc71bd814ed4",
+"title": "Assistant Building Manager, Tointon Academy of Pre-Enigineering",
+"company": "Greeley-Evans School District 6",
+"town": "Greeley",
+"type": "",
+"category": "Office & Admin",
+"pay": "",
+"pay_sort": 0,
+"posted": "2026-10-23",
+"description": "",
+"via": "Greeley-Evans School District 6",
+"direct": true,
+"source": "Employer sites",
+"apply_url": "https://www.applitrack.com/greeley/onlineapp/default.aspx?AppliTrackJobId=16149&utm_source=scoutandtell&utm_medium=jobboard",
+"last_seen": "2026-12-02",
+"first_seen": "2026-12-02"
 },
 {
 "id": "d3f5ba072b0d",
@@ -10446,7 +10626,7 @@
 "via": "Woodward",
 "direct": true,
 "source": "Employer sites",
-"last_seen": "2026-11-30",
+"last_seen": "2026-12-02",
 "first_seen": "2026-11-20"
 },
 {
@@ -10464,7 +10644,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://unco.csod.com/ux/ats/careersite/1/home/requisition/1107?c=unco&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-12-01",
+"last_seen": "2026-12-02",
 "first_seen": "2026-11-20"
 },
 {
@@ -10482,7 +10662,7 @@
 "via": "Woodward",
 "direct": true,
 "source": "Employer sites",
-"last_seen": "2026-11-30",
+"last_seen": "2026-12-02",
 "first_seen": "2026-11-20"
 },
 {
@@ -10500,7 +10680,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://www.applitrack.com/greeley/onlineapp/default.aspx?AppliTrackJobId=16147&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-12-01",
+"last_seen": "2026-12-02",
 "first_seen": "2026-11-20"
 },
 {
@@ -10518,7 +10698,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://unco.csod.com/ux/ats/careersite/1/home/requisition/1105?c=unco&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-12-01",
+"last_seen": "2026-12-02",
 "first_seen": "2026-11-20"
 },
 {
@@ -10536,7 +10716,7 @@
 "via": "Banner Health",
 "direct": true,
 "source": "Employer sites",
-"last_seen": "2026-11-30",
+"last_seen": "2026-12-02",
 "first_seen": "2026-11-20"
 },
 {
@@ -10572,7 +10752,7 @@
 "via": "Woodward",
 "direct": true,
 "source": "Employer sites",
-"last_seen": "2026-11-30",
+"last_seen": "2026-12-02",
 "first_seen": "2026-11-20"
 },
 {
@@ -10590,7 +10770,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://psdschools.schoolspring.com/?jobid=5889006&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-12-01",
+"last_seen": "2026-12-02",
 "first_seen": "2026-11-20"
 },
 {
@@ -10626,7 +10806,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://www.applitrack.com/greeley/onlineapp/default.aspx?AppliTrackJobId=16145&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-12-01",
+"last_seen": "2026-12-02",
 "first_seen": "2026-11-20"
 },
 {
@@ -10662,7 +10842,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://www.applitrack.com/greeley/onlineapp/default.aspx?AppliTrackJobId=16146&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-12-01",
+"last_seen": "2026-12-02",
 "first_seen": "2026-12-01"
 },
 {
@@ -10680,26 +10860,8 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://unco.csod.com/ux/ats/careersite/1/home/requisition/1106?c=unco&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-12-01",
+"last_seen": "2026-12-02",
 "first_seen": "2026-11-20"
-},
-{
-"title": "Part-Time: Instructor IV, Continuing Education (3D Concrete Printing)",
-"company": "Aims Community College",
-"town": "Greeley",
-"type": "Part time",
-"category": "Trades & Construction",
-"pay": "",
-"pay_sort": 0,
-"posted": "2026-10-19",
-"description": "Are you a current Aims Employee, Temporary Worker? If so, to help avoid future access issues, please apply through your Workday account using \"Browse Jobs\" in the in the Workday search field located on the top center of the screen. Are you a current Aims Student? If so, to help avoid future access issues, please apply through your Workday account using the Aims Jobs app on your Workday home page. Are you both an Employee and a Student? If so, to help avoid future access issues, please apply through your Workday account using \"Browse Jobs\" in the in the Workday search field located on the top…",
-"apply_url": "https://aims.wd1.myworkdayjobs.com/Jobs/job/Greeley-CO/Part-Time--Instructor-IV--Continuing-Education--3D-Concrete-Printing-_R1950-1?utm_source=scoutandtell&utm_medium=jobboard",
-"id": "aefcb51e74bf",
-"via": "Aims Community College",
-"direct": true,
-"source": "Employer sites",
-"last_seen": "2026-11-29",
-"first_seen": "2026-11-26"
 },
 {
 "id": "fa34fa232ffc",
@@ -10716,7 +10878,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://www.applitrack.com/greeley/onlineapp/default.aspx?AppliTrackJobId=16140&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-12-01",
+"last_seen": "2026-12-02",
 "first_seen": "2026-11-20"
 },
 {
@@ -10734,7 +10896,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://psdschools.schoolspring.com/?jobid=5905086&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-12-01",
+"last_seen": "2026-12-02",
 "first_seen": "2026-11-20"
 },
 {
@@ -10770,7 +10932,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=a70b4e51-0f48-41f7-bde6-f9a90b335781&ccId=19000101_000001&lang=en_US&jobId=969913&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-12-01",
+"last_seen": "2026-12-02",
 "first_seen": "2026-11-20"
 },
 {
@@ -10788,7 +10950,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=a70b4e51-0f48-41f7-bde6-f9a90b335781&ccId=19000101_000001&lang=en_US&jobId=969908&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-12-01",
+"last_seen": "2026-12-02",
 "first_seen": "2026-11-20"
 },
 {
@@ -10806,7 +10968,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://www.applitrack.com/greeley/onlineapp/default.aspx?AppliTrackJobId=16138&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-12-01",
+"last_seen": "2026-12-02",
 "first_seen": "2026-11-20"
 },
 {
@@ -10824,7 +10986,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=efc2917c-9851-47b5-9929-8d0a710b4ca2&ccId=19000101_000001&lang=en_US&jobId=599353&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-12-01",
+"last_seen": "2026-12-02",
 "first_seen": "2026-11-20"
 },
 {
@@ -10860,7 +11022,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://www.applitrack.com/greeley/onlineapp/default.aspx?AppliTrackJobId=16136&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-12-01",
+"last_seen": "2026-12-02",
 "first_seen": "2026-11-28"
 },
 {
@@ -10896,7 +11058,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://psdschools.schoolspring.com/?jobid=5909864&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-12-01",
+"last_seen": "2026-12-02",
 "first_seen": "2026-11-20"
 },
 {
@@ -10914,7 +11076,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://psdschools.schoolspring.com/?jobid=5900723&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-12-01",
+"last_seen": "2026-12-02",
 "first_seen": "2026-11-20"
 },
 {
@@ -10986,7 +11148,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=efc2917c-9851-47b5-9929-8d0a710b4ca2&ccId=19000101_000001&lang=en_US&jobId=599306&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-12-01",
+"last_seen": "2026-12-02",
 "first_seen": "2026-11-20"
 },
 {
@@ -11040,7 +11202,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=efc2917c-9851-47b5-9929-8d0a710b4ca2&ccId=19000101_000001&lang=en_US&jobId=597652&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-12-01",
+"last_seen": "2026-12-02",
 "first_seen": "2026-11-20"
 },
 {
@@ -11058,7 +11220,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://www.applitrack.com/greeley/onlineapp/default.aspx?AppliTrackJobId=16134&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-12-01",
+"last_seen": "2026-12-02",
 "first_seen": "2026-11-24"
 },
 {
@@ -11094,7 +11256,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=efc2917c-9851-47b5-9929-8d0a710b4ca2&ccId=19000101_000001&lang=en_US&jobId=576361&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-12-01",
+"last_seen": "2026-12-02",
 "first_seen": "2026-11-20"
 },
 {
@@ -11112,7 +11274,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://fcgov.csod.com/ux/ats/careersite/12/home/requisition/8207?c=fcgov&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-12-01",
+"last_seen": "2026-12-02",
 "first_seen": "2026-11-20"
 },
 {
@@ -11130,7 +11292,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://psdschools.schoolspring.com/?jobid=5955350&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-12-01",
+"last_seen": "2026-12-02",
 "first_seen": "2026-11-20"
 },
 {
@@ -11148,7 +11310,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=efc2917c-9851-47b5-9929-8d0a710b4ca2&ccId=19000101_000001&lang=en_US&jobId=595733&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-12-01",
+"last_seen": "2026-12-02",
 "first_seen": "2026-11-20"
 },
 {
@@ -11166,7 +11328,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://www.applitrack.com/greeley/onlineapp/default.aspx?AppliTrackJobId=16132&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-12-01",
+"last_seen": "2026-12-02",
 "first_seen": "2026-11-20"
 },
 {
@@ -11220,7 +11382,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://www.applitrack.com/greeley/onlineapp/default.aspx?AppliTrackJobId=16130&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-11-30",
+"last_seen": "2026-12-02",
 "first_seen": "2026-11-20"
 },
 {
@@ -11238,7 +11400,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://unco.csod.com/ux/ats/careersite/1/home/requisition/1102?c=unco&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-12-01",
+"last_seen": "2026-12-02",
 "first_seen": "2026-11-20"
 },
 {
@@ -11256,7 +11418,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://unco.csod.com/ux/ats/careersite/1/home/requisition/1101?c=unco&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-12-01",
+"last_seen": "2026-12-02",
 "first_seen": "2026-11-20"
 },
 {
@@ -11274,7 +11436,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://www.applitrack.com/greeley/onlineapp/default.aspx?AppliTrackJobId=16125&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-12-01",
+"last_seen": "2026-12-02",
 "first_seen": "2026-11-20"
 },
 {
@@ -11310,7 +11472,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://www.applitrack.com/greeley/onlineapp/default.aspx?AppliTrackJobId=16118&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-12-01",
+"last_seen": "2026-12-02",
 "first_seen": "2026-11-20"
 },
 {
@@ -11328,7 +11490,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://www.applitrack.com/greeley/onlineapp/default.aspx?AppliTrackJobId=16119&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-12-01",
+"last_seen": "2026-12-02",
 "first_seen": "2026-11-20"
 },
 {
@@ -11346,7 +11508,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://psdschools.schoolspring.com/?jobid=5928520&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-12-01",
+"last_seen": "2026-12-02",
 "first_seen": "2026-11-20"
 },
 {
@@ -11364,7 +11526,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://www.applitrack.com/greeley/onlineapp/default.aspx?AppliTrackJobId=16121&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-12-01",
+"last_seen": "2026-12-02",
 "first_seen": "2026-11-20"
 },
 {
@@ -11382,26 +11544,8 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://www.applitrack.com/greeley/onlineapp/default.aspx?AppliTrackJobId=16120&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-12-01",
+"last_seen": "2026-12-02",
 "first_seen": "2026-11-20"
-},
-{
-"title": "Adjunct Faculty: Radiologic Technology",
-"company": "Aims Community College",
-"town": "Greeley",
-"type": "Part time",
-"category": "Office & Admin",
-"pay": "",
-"pay_sort": 0,
-"posted": "2026-10-05",
-"description": "Are you a current Aims Employee, Temporary Worker? If so, to help avoid future access issues, please apply through your Workday account using \"Browse Jobs\" in the in the Workday search field located on the top center of the screen. Are you a current Aims Student? If so, to help avoid future access issues, please apply through your Workday account using the Aims Jobs app on your Workday home page. Are you both an Employee and a Student? If so, to help avoid future access issues, please apply through your Workday account using \"Browse Jobs\" in the in the Workday search field located on the top…",
-"apply_url": "https://aims.wd1.myworkdayjobs.com/Jobs/job/Greeley-CO/Adjunct-Faculty--Radiologic-Technology_R1719-2?utm_source=scoutandtell&utm_medium=jobboard",
-"id": "794513feac53",
-"via": "Aims Community College",
-"direct": true,
-"source": "Employer sites",
-"last_seen": "2026-11-29",
-"first_seen": "2026-11-26"
 },
 {
 "title": "AI Data Foundation Research Engineer",
@@ -11436,7 +11580,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://www.applitrack.com/greeley/onlineapp/default.aspx?AppliTrackJobId=16124&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-12-01",
+"last_seen": "2026-12-02",
 "first_seen": "2026-11-20"
 },
 {
@@ -11454,7 +11598,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=a70b4e51-0f48-41f7-bde6-f9a90b335781&ccId=19000101_000001&lang=en_US&jobId=969438&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-12-01",
+"last_seen": "2026-12-02",
 "first_seen": "2026-11-20"
 },
 {
@@ -11508,7 +11652,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://www.applitrack.com/greeley/onlineapp/default.aspx?AppliTrackJobId=16111&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-12-01",
+"last_seen": "2026-12-02",
 "first_seen": "2026-11-20"
 },
 {
@@ -11526,7 +11670,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://unco.csod.com/ux/ats/careersite/1/home/requisition/1098?c=unco&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-12-01",
+"last_seen": "2026-12-02",
 "first_seen": "2026-11-20"
 },
 {
@@ -11544,7 +11688,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://www.applitrack.com/greeley/onlineapp/default.aspx?AppliTrackJobId=16112&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-12-01",
+"last_seen": "2026-12-02",
 "first_seen": "2026-11-20"
 },
 {
@@ -11562,44 +11706,8 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://unco.csod.com/ux/ats/careersite/1/home/requisition/1100?c=unco&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-12-01",
+"last_seen": "2026-12-02",
 "first_seen": "2026-11-20"
-},
-{
-"title": "Adjunct Faculty: Technical Theater",
-"company": "Aims Community College",
-"town": "Greeley",
-"type": "Part time",
-"category": "Office & Admin",
-"pay": "",
-"pay_sort": 0,
-"posted": "2026-09-30",
-"description": "Are you a current Aims Employee, Temporary Worker? If so, to help avoid future access issues, please apply through your Workday account using \"Browse Jobs\" in the in the Workday search field located on the top center of the screen. Are you a current Aims Student? If so, to help avoid future access issues, please apply through your Workday account using the Aims Jobs app on your Workday home page. Are you both an Employee and a Student? If so, to help avoid future access issues, please apply through your Workday account using \"Browse Jobs\" in the in the Workday search field located on the top…",
-"apply_url": "https://aims.wd1.myworkdayjobs.com/Jobs/job/Greeley-CO/Adjunct-Faculty--Technical-Theater_R1691?utm_source=scoutandtell&utm_medium=jobboard",
-"id": "28aa80e73558",
-"via": "Aims Community College",
-"direct": true,
-"source": "Employer sites",
-"last_seen": "2026-11-29",
-"first_seen": "2026-11-26"
-},
-{
-"title": "Adjunct Faculty: Automotive Service Technology",
-"company": "Aims Community College",
-"town": "Windsor",
-"type": "Part time",
-"category": "Office & Admin",
-"pay": "",
-"pay_sort": 0,
-"posted": "2026-09-29",
-"description": "Are you a current Aims Employee, Temporary Worker? If so, to help avoid future access issues, please apply through your Workday account using \"Browse Jobs\" in the in the Workday search field located on the top center of the screen. Are you a current Aims Student? If so, to help avoid future access issues, please apply through your Workday account using the Aims Jobs app on your Workday home page. Are you both an Employee and a Student? If so, to help avoid future access issues, please apply through your Workday account using \"Browse Jobs\" in the in the Workday search field located on the top…",
-"apply_url": "https://aims.wd1.myworkdayjobs.com/Jobs/job/Windsor-CO/Adjunct-Faculty--Automotive-Service-Technology_R1599-2?utm_source=scoutandtell&utm_medium=jobboard",
-"id": "f7c3f533fcb4",
-"via": "Aims Community College",
-"direct": true,
-"source": "Employer sites",
-"last_seen": "2026-11-29",
-"first_seen": "2026-11-26"
 },
 {
 "id": "4015ad82d373",
@@ -11616,44 +11724,8 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://www.applitrack.com/greeley/onlineapp/default.aspx?AppliTrackJobId=16108&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-12-01",
+"last_seen": "2026-12-02",
 "first_seen": "2026-11-20"
-},
-{
-"title": "Part-Time: Music Accompanist",
-"company": "Aims Community College",
-"town": "Greeley",
-"type": "Part time",
-"category": "Office & Admin",
-"pay": "",
-"pay_sort": 0,
-"posted": "2026-09-28",
-"description": "Are you a current Aims Employee, Temporary Worker? If so, to help avoid future access issues, please apply through your Workday account using \"Browse Jobs\" in the in the Workday search field located on the top center of the screen. Are you a current Aims Student? If so, to help avoid future access issues, please apply through your Workday account using the Aims Jobs app on your Workday home page. Are you both an Employee and a Student? If so, to help avoid future access issues, please apply through your Workday account using \"Browse Jobs\" in the in the Workday search field located on the top…",
-"apply_url": "https://aims.wd1.myworkdayjobs.com/Jobs/job/Greeley-CO/Part-Time--Music-Accompanist_R1720-2?utm_source=scoutandtell&utm_medium=jobboard",
-"id": "bd40b574d813",
-"via": "Aims Community College",
-"direct": true,
-"source": "Employer sites",
-"last_seen": "2026-11-29",
-"first_seen": "2026-11-26"
-},
-{
-"title": "Instructor, Automotive Service Technology Ford Asset",
-"company": "Aims Community College",
-"town": "Windsor",
-"type": "Full time",
-"category": "Office & Admin",
-"pay": "",
-"pay_sort": 0,
-"posted": "2026-09-28",
-"description": "Are you a current Aims Employee, Temporary Worker? If so, to help avoid future access issues, please apply through your Workday account using \"Browse Jobs\" in the in the Workday search field located on the top center of the screen. Are you a current Aims Student? If so, to help avoid future access issues, please apply through your Workday account using the Aims Jobs app on your Workday home page. Are you both an Employee and a Student? If so, to help avoid future access issues, please apply through your Workday account using \"Browse Jobs\" in the in the Workday search field located on the top…",
-"apply_url": "https://aims.wd1.myworkdayjobs.com/Jobs/job/Windsor-CO/Instructor--Automotive-Service-Technology-Ford-Asset_R1935-1?utm_source=scoutandtell&utm_medium=jobboard",
-"id": "fff25c00534d",
-"via": "Aims Community College",
-"direct": true,
-"source": "Employer sites",
-"last_seen": "2026-11-29",
-"first_seen": "2026-11-26"
 },
 {
 "id": "a951fa2e58a6",
@@ -11670,7 +11742,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://psdschools.schoolspring.com/?jobid=5941871&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-12-01",
+"last_seen": "2026-12-02",
 "first_seen": "2026-11-20"
 },
 {
@@ -11688,26 +11760,8 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=efc2917c-9851-47b5-9929-8d0a710b4ca2&ccId=19000101_000001&lang=en_US&jobId=598715&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-12-01",
+"last_seen": "2026-12-02",
 "first_seen": "2026-11-24"
-},
-{
-"title": "Sr Specialist, Trade Compliance",
-"company": "Woodward",
-"town": "Fort Collins",
-"type": "Full time",
-"category": "Office & Admin",
-"pay": "",
-"pay_sort": 0,
-"posted": "2026-09-25",
-"description": "Woodward is committed to creating a great workplace for all team members. Our company and its members are committed to acting with integrity, being respectful and accountable to one another, and staying humble and driven, while maintaining the highest professional and ethical standards. We are steadfastly committed to attracting the best talent across our communities creating a rewarding workplace. Together we are fulfilling our purpose to design and deliver energy control solutions our partners count on to power a clean future. Woodward supports our members’ wellbeing and regularly…",
-"apply_url": "https://woodward.wd5.myworkdayjobs.com/woodward/job/Fort-Collins---Drake-Campus/Sr-Specialist--Trade-Compliance_JR113306?utm_source=scoutandtell&utm_medium=jobboard",
-"id": "3bc1b9a40a60",
-"via": "Woodward",
-"direct": true,
-"source": "Employer sites",
-"last_seen": "2026-11-29",
-"first_seen": "2026-11-28"
 },
 {
 "id": "2c9d0d351693",
@@ -11724,7 +11778,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://www.applitrack.com/greeley/onlineapp/default.aspx?AppliTrackJobId=16106&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-12-01",
+"last_seen": "2026-12-02",
 "first_seen": "2026-11-20"
 },
 {
@@ -11742,7 +11796,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://www.applitrack.com/greeley/onlineapp/default.aspx?AppliTrackJobId=16101&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-12-01",
+"last_seen": "2026-12-02",
 "first_seen": "2026-11-20"
 },
 {
@@ -11760,7 +11814,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://www.applitrack.com/greeley/onlineapp/default.aspx?AppliTrackJobId=16102&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-12-01",
+"last_seen": "2026-12-02",
 "first_seen": "2026-11-20"
 },
 {
@@ -11778,7 +11832,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://unco.csod.com/ux/ats/careersite/1/home/requisition/1092?c=unco&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-12-01",
+"last_seen": "2026-12-02",
 "first_seen": "2026-11-20"
 },
 {
@@ -11796,7 +11850,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://unco.csod.com/ux/ats/careersite/1/home/requisition/1093?c=unco&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-12-01",
+"last_seen": "2026-12-02",
 "first_seen": "2026-11-20"
 },
 {
@@ -11854,24 +11908,6 @@
 "first_seen": "2026-11-30"
 },
 {
-"title": "Part-Time: Assistant Instructor, Police Academy",
-"company": "Aims Community College",
-"town": "Windsor",
-"type": "Part time",
-"category": "Office & Admin",
-"pay": "",
-"pay_sort": 0,
-"posted": "2026-09-14",
-"description": "Are you a current Aims Employee, Temporary Worker? If so, to help avoid future access issues, please apply through your Workday account using \"Browse Jobs\" in the in the Workday search field located on the top center of the screen. Are you a current Aims Student? If so, to help avoid future access issues, please apply through your Workday account using the Aims Jobs app on your Workday home page. Are you both an Employee and a Student? If so, to help avoid future access issues, please apply through your Workday account using \"Browse Jobs\" in the in the Workday search field located on the top…",
-"apply_url": "https://aims.wd1.myworkdayjobs.com/Jobs/job/Windsor-CO/Part-Time--Assistant-Instructor--Police-Academy_R1939-1?utm_source=scoutandtell&utm_medium=jobboard",
-"id": "767492c8e83f",
-"via": "Aims Community College",
-"direct": true,
-"source": "Employer sites",
-"last_seen": "2026-11-29",
-"first_seen": "2026-11-26"
-},
-{
 "id": "faef532c209e",
 "title": "Assistant Wrestling Coach, Northridge High School",
 "company": "Greeley-Evans School District 6",
@@ -11886,7 +11922,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://www.applitrack.com/greeley/onlineapp/default.aspx?AppliTrackJobId=16095&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-12-01",
+"last_seen": "2026-12-02",
 "first_seen": "2026-11-20"
 },
 {
@@ -11904,7 +11940,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://unco.csod.com/ux/ats/careersite/1/home/requisition/1086?c=unco&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-12-01",
+"last_seen": "2026-12-02",
 "first_seen": "2026-11-20"
 },
 {
@@ -11922,7 +11958,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://www.applitrack.com/greeley/onlineapp/default.aspx?AppliTrackJobId=16093&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-12-01",
+"last_seen": "2026-12-02",
 "first_seen": "2026-11-20"
 },
 {
@@ -11940,7 +11976,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://unco.csod.com/ux/ats/careersite/1/home/requisition/1088?c=unco&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-12-01",
+"last_seen": "2026-12-02",
 "first_seen": "2026-11-20"
 },
 {
@@ -11958,7 +11994,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://unco.csod.com/ux/ats/careersite/1/home/requisition/1087?c=unco&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-12-01",
+"last_seen": "2026-12-02",
 "first_seen": "2026-11-20"
 },
 {
@@ -11976,7 +12012,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://psdschools.schoolspring.com/?jobid=5747646&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-12-01",
+"last_seen": "2026-12-02",
 "first_seen": "2026-11-20"
 },
 {
@@ -11994,7 +12030,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://www.applitrack.com/greeley/onlineapp/default.aspx?AppliTrackJobId=16092&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-12-01",
+"last_seen": "2026-12-02",
 "first_seen": "2026-11-20"
 },
 {
@@ -12012,7 +12048,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://www.applitrack.com/greeley/onlineapp/default.aspx?AppliTrackJobId=16088&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-12-01",
+"last_seen": "2026-12-02",
 "first_seen": "2026-11-20"
 },
 {
@@ -12066,7 +12102,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://www.applitrack.com/greeley/onlineapp/default.aspx?AppliTrackJobId=16089&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-12-01",
+"last_seen": "2026-12-02",
 "first_seen": "2026-11-20"
 },
 {
@@ -12084,26 +12120,8 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://www.applitrack.com/greeley/onlineapp/default.aspx?AppliTrackJobId=16085&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-12-01",
+"last_seen": "2026-12-02",
 "first_seen": "2026-11-20"
-},
-{
-"title": "Part-Time: Tool Clerk, Automotive",
-"company": "Aims Community College",
-"town": "Windsor",
-"type": "Part time",
-"category": "Office & Admin",
-"pay": "",
-"pay_sort": 0,
-"posted": "2026-09-02",
-"description": "Are you a current Aims Employee, Temporary Worker? If so, to help avoid future access issues, please apply through your Workday account using \"Browse Jobs\" in the in the Workday search field located on the top center of the screen. Are you a current Aims Student? If so, to help avoid future access issues, please apply through your Workday account using the Aims Jobs app on your Workday home page. Are you both an Employee and a Student? If so, to help avoid future access issues, please apply through your Workday account using \"Browse Jobs\" in the in the Workday search field located on the top…",
-"apply_url": "https://aims.wd1.myworkdayjobs.com/Jobs/job/Windsor-CO/Part-Time--Tool-Clerk--Automotive_R1815?utm_source=scoutandtell&utm_medium=jobboard",
-"id": "0c9af93f905a",
-"via": "Aims Community College",
-"direct": true,
-"source": "Employer sites",
-"last_seen": "2026-11-29",
-"first_seen": "2026-11-26"
 },
 {
 "id": "abb068efcaf6",
@@ -12138,7 +12156,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://psdschools.schoolspring.com/?jobid=5900905&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-12-01",
+"last_seen": "2026-12-02",
 "first_seen": "2026-11-20"
 },
 {
@@ -12156,7 +12174,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://psdschools.schoolspring.com/?jobid=5876676&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-12-01",
+"last_seen": "2026-12-02",
 "first_seen": "2026-11-20"
 },
 {
@@ -12174,26 +12192,8 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://psdschools.schoolspring.com/?jobid=5913529&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-12-01",
+"last_seen": "2026-12-02",
 "first_seen": "2026-11-20"
-},
-{
-"title": "Part-Time: Public Safety Specialist II, Campus Safety & Security",
-"company": "Aims Community College",
-"town": "Greeley",
-"type": "Part time",
-"category": "Office & Admin",
-"pay": "",
-"pay_sort": 0,
-"posted": "2026-08-31",
-"description": "Are you a current Aims Employee, Temporary Worker? If so, to help avoid future access issues, please apply through your Workday account using \"Browse Jobs\" in the in the Workday search field located on the top center of the screen. Are you a current Aims Student? If so, to help avoid future access issues, please apply through your Workday account using the Aims Jobs app on your Workday home page. Are you both an Employee and a Student? If so, to help avoid future access issues, please apply through your Workday account using \"Browse Jobs\" in the in the Workday search field located on the top…",
-"apply_url": "https://aims.wd1.myworkdayjobs.com/Jobs/job/Greeley-CO/Part-Time--Public-Safety-Specialist-II--Campus-Safety---Security_R1931-1?utm_source=scoutandtell&utm_medium=jobboard",
-"id": "9360c38a8085",
-"via": "Aims Community College",
-"direct": true,
-"source": "Employer sites",
-"last_seen": "2026-11-29",
-"first_seen": "2026-11-26"
 },
 {
 "id": "39ebd1dd8eb9",
@@ -12210,7 +12210,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://www.applitrack.com/greeley/onlineapp/default.aspx?AppliTrackJobId=16078&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-12-01",
+"last_seen": "2026-12-02",
 "first_seen": "2026-11-20"
 },
 {
@@ -12232,24 +12232,6 @@
 "first_seen": "2026-11-20"
 },
 {
-"title": "Part-Time: Assistant Instructor, Automotive",
-"company": "Aims Community College",
-"town": "Windsor",
-"type": "Part time",
-"category": "Office & Admin",
-"pay": "",
-"pay_sort": 0,
-"posted": "2026-08-28",
-"description": "Are you a current Aims Employee, Temporary Worker? If so, to help avoid future access issues, please apply through your Workday account using \"Browse Jobs\" in the in the Workday search field located on the top center of the screen. Are you a current Aims Student? If so, to help avoid future access issues, please apply through your Workday account using the Aims Jobs app on your Workday home page. Are you both an Employee and a Student? If so, to help avoid future access issues, please apply through your Workday account using \"Browse Jobs\" in the in the Workday search field located on the top…",
-"apply_url": "https://aims.wd1.myworkdayjobs.com/Jobs/job/Windsor-CO/Part-Time--Assistant-Instructor--Automotive_R1591-2?utm_source=scoutandtell&utm_medium=jobboard",
-"id": "1f97714bd89f",
-"via": "Aims Community College",
-"direct": true,
-"source": "Employer sites",
-"last_seen": "2026-11-29",
-"first_seen": "2026-11-26"
-},
-{
 "id": "7f40116945a9",
 "title": "Lecturer of Accounting and Professional Engagement",
 "company": "University of Northern Colorado",
@@ -12264,7 +12246,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://unco.csod.com/ux/ats/careersite/1/home/requisition/1078?c=unco&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-12-01",
+"last_seen": "2026-12-02",
 "first_seen": "2026-11-20"
 },
 {
@@ -12282,7 +12264,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://unco.csod.com/ux/ats/careersite/1/home/requisition/1075?c=unco&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-12-01",
+"last_seen": "2026-12-02",
 "first_seen": "2026-11-20"
 },
 {
@@ -12300,26 +12282,8 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://www.applitrack.com/greeley/onlineapp/default.aspx?AppliTrackJobId=16069&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-12-01",
+"last_seen": "2026-12-02",
 "first_seen": "2026-11-20"
-},
-{
-"title": "Part-Time: Instructor I, ELL",
-"company": "Aims Community College",
-"town": "Loveland",
-"type": "Part time",
-"category": "Office & Admin",
-"pay": "",
-"pay_sort": 0,
-"posted": "2026-08-24",
-"description": "Are you a current Aims Employee, Temporary Worker? If so, to help avoid future access issues, please apply through your Workday account using \"Browse Jobs\" in the in the Workday search field located on the top center of the screen. Are you a current Aims Student? If so, to help avoid future access issues, please apply through your Workday account using the Aims Jobs app on your Workday home page. Are you both an Employee and a Student? If so, to help avoid future access issues, please apply through your Workday account using \"Browse Jobs\" in the in the Workday search field located on the top…",
-"apply_url": "https://aims.wd1.myworkdayjobs.com/Jobs/job/Greeley-CO/Part-Time--Instructor-I--ELL_R1922-1?utm_source=scoutandtell&utm_medium=jobboard",
-"id": "484150a919a5",
-"via": "Aims Community College",
-"direct": true,
-"source": "Employer sites",
-"last_seen": "2026-11-29",
-"first_seen": "2026-11-26"
 },
 {
 "title": "Banner Staffing Rad Tech",
@@ -12340,24 +12304,6 @@
 "first_seen": "2026-11-29"
 },
 {
-"title": "Part-Time: Safety Associate, Physical Education",
-"company": "Aims Community College",
-"town": "Greeley",
-"type": "Part time",
-"category": "Education & Childcare",
-"pay": "",
-"pay_sort": 0,
-"posted": "2026-08-20",
-"description": "Are you a current Aims Employee, Temporary Worker? If so, to help avoid future access issues, please apply through your Workday account using \"Browse Jobs\" in the in the Workday search field located on the top center of the screen. Are you a current Aims Student? If so, to help avoid future access issues, please apply through your Workday account using the Aims Jobs app on your Workday home page. Are you both an Employee and a Student? If so, to help avoid future access issues, please apply through your Workday account using \"Browse Jobs\" in the in the Workday search field located on the top…",
-"apply_url": "https://aims.wd1.myworkdayjobs.com/Jobs/job/Greeley-CO/Part-Time--Safety-Associate--Physical-Education_R1627-2?utm_source=scoutandtell&utm_medium=jobboard",
-"id": "f64eab4260fa",
-"via": "Aims Community College",
-"direct": true,
-"source": "Employer sites",
-"last_seen": "2026-11-29",
-"first_seen": "2026-11-26"
-},
-{
 "id": "e28862a2b0e7",
 "title": "MBA Program Director",
 "company": "University of Northern Colorado",
@@ -12372,7 +12318,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://unco.csod.com/ux/ats/careersite/1/home/requisition/1073?c=unco&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-12-01",
+"last_seen": "2026-12-02",
 "first_seen": "2026-11-20"
 },
 {
@@ -12390,7 +12336,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://psdschools.schoolspring.com/?jobid=5895185&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-12-01",
+"last_seen": "2026-12-02",
 "first_seen": "2026-11-20"
 },
 {
@@ -12408,7 +12354,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://psdschools.schoolspring.com/?jobid=5892234&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-12-01",
+"last_seen": "2026-12-02",
 "first_seen": "2026-11-20"
 },
 {
@@ -12444,7 +12390,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://psdschools.schoolspring.com/?jobid=5885629&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-12-01",
+"last_seen": "2026-12-02",
 "first_seen": "2026-11-20"
 },
 {
@@ -12462,7 +12408,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://www.applitrack.com/greeley/onlineapp/default.aspx?AppliTrackJobId=16041&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-12-01",
+"last_seen": "2026-12-02",
 "first_seen": "2026-11-20"
 },
 {
@@ -12480,7 +12426,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://psdschools.schoolspring.com/?jobid=5881503&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-12-01",
+"last_seen": "2026-12-02",
 "first_seen": "2026-11-20"
 },
 {
@@ -12498,7 +12444,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://psdschools.schoolspring.com/?jobid=5877877&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-12-01",
+"last_seen": "2026-12-02",
 "first_seen": "2026-11-20"
 },
 {
@@ -12516,7 +12462,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://unco.csod.com/ux/ats/careersite/1/home/requisition/1064?c=unco&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-12-01",
+"last_seen": "2026-12-02",
 "first_seen": "2026-11-20"
 },
 {
@@ -12534,7 +12480,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://unco.csod.com/ux/ats/careersite/1/home/requisition/1061?c=unco&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-12-01",
+"last_seen": "2026-12-02",
 "first_seen": "2026-11-20"
 },
 {
@@ -12552,7 +12498,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://www.applitrack.com/greeley/onlineapp/default.aspx?AppliTrackJobId=16030&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-12-01",
+"last_seen": "2026-12-02",
 "first_seen": "2026-11-20"
 },
 {
@@ -12570,7 +12516,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://unco.csod.com/ux/ats/careersite/1/home/requisition/1058?c=unco&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-12-01",
+"last_seen": "2026-12-02",
 "first_seen": "2026-11-20"
 },
 {
@@ -12588,7 +12534,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://www.applitrack.com/greeley/onlineapp/default.aspx?AppliTrackJobId=16027&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-12-01",
+"last_seen": "2026-12-02",
 "first_seen": "2026-11-20"
 },
 {
@@ -12606,7 +12552,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://www.applitrack.com/greeley/onlineapp/default.aspx?AppliTrackJobId=16026&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-12-01",
+"last_seen": "2026-12-02",
 "first_seen": "2026-11-20"
 },
 {
@@ -12624,7 +12570,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://www.applitrack.com/greeley/onlineapp/default.aspx?AppliTrackJobId=16011&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-12-01",
+"last_seen": "2026-12-02",
 "first_seen": "2026-11-20"
 },
 {
@@ -12642,7 +12588,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://unco.csod.com/ux/ats/careersite/1/home/requisition/936?c=unco&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-12-01",
+"last_seen": "2026-12-02",
 "first_seen": "2026-11-20"
 },
 {
@@ -12664,24 +12610,6 @@
 "first_seen": "2026-11-29"
 },
 {
-"title": "Adjunct Faculty: Computer Information Systems (Early College Academy)",
-"company": "Aims Community College",
-"town": "Greeley",
-"type": "Part time",
-"category": "Office & Admin",
-"pay": "",
-"pay_sort": 0,
-"posted": "2026-07-21",
-"description": "Are you a current Aims Employee, Temporary Worker? If so, to help avoid future access issues, please apply through your Workday account using \"Browse Jobs\" in the in the Workday search field located on the top center of the screen. Are you a current Aims Student? If so, to help avoid future access issues, please apply through your Workday account using the Aims Jobs app on your Workday home page. Are you both an Employee and a Student? If so, to help avoid future access issues, please apply through your Workday account using \"Browse Jobs\" in the in the Workday search field located on the top…",
-"apply_url": "https://aims.wd1.myworkdayjobs.com/Jobs/job/Greeley-CO/Adjunct-Faculty--Computer-Information-Systems--Early-College-Academy-_R1916-1?utm_source=scoutandtell&utm_medium=jobboard",
-"id": "84be2674be89",
-"via": "Aims Community College",
-"direct": true,
-"source": "Employer sites",
-"last_seen": "2026-11-29",
-"first_seen": "2026-11-26"
-},
-{
 "id": "499e5cc131ef",
 "title": "2026-27 Substitute Pool",
 "company": "Poudre School District",
@@ -12696,62 +12624,8 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://psdschools.schoolspring.com/?jobid=5835203&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-12-01",
+"last_seen": "2026-12-02",
 "first_seen": "2026-11-20"
-},
-{
-"title": "Adjunct Faculty: Sociology (Early College Academy)",
-"company": "Aims Community College",
-"town": "Greeley",
-"type": "Part time",
-"category": "Office & Admin",
-"pay": "",
-"pay_sort": 0,
-"posted": "2026-07-20",
-"description": "Are you a current Aims Employee, Temporary Worker? If so, to help avoid future access issues, please apply through your Workday account using \"Browse Jobs\" in the in the Workday search field located on the top center of the screen. Are you a current Aims Student? If so, to help avoid future access issues, please apply through your Workday account using the Aims Jobs app on your Workday home page. Are you both an Employee and a Student? If so, to help avoid future access issues, please apply through your Workday account using \"Browse Jobs\" in the in the Workday search field located on the top…",
-"apply_url": "https://aims.wd1.myworkdayjobs.com/Jobs/job/Greeley-CO/Adjunct-Faculty--Sociology--Early-College-Academy-_R1911-1?utm_source=scoutandtell&utm_medium=jobboard",
-"id": "7adf8a26ee2f",
-"via": "Aims Community College",
-"direct": true,
-"source": "Employer sites",
-"last_seen": "2026-11-29",
-"first_seen": "2026-11-26"
-},
-{
-"title": "Adjunct Faculty: Physical Education (Early College Academy)",
-"company": "Aims Community College",
-"town": "Greeley",
-"type": "Part time",
-"category": "Education & Childcare",
-"pay": "",
-"pay_sort": 0,
-"posted": "2026-07-15",
-"description": "Are you a current Aims Employee, Temporary Worker? If so, to help avoid future access issues, please apply through your Workday account using \"Browse Jobs\" in the in the Workday search field located on the top center of the screen. Are you a current Aims Student? If so, to help avoid future access issues, please apply through your Workday account using the Aims Jobs app on your Workday home page. Are you both an Employee and a Student? If so, to help avoid future access issues, please apply through your Workday account using \"Browse Jobs\" in the in the Workday search field located on the top…",
-"apply_url": "https://aims.wd1.myworkdayjobs.com/Jobs/job/Greeley-CO/Adjunct-Faculty--Physical-Education--Early-College-Academy-_R1912-1?utm_source=scoutandtell&utm_medium=jobboard",
-"id": "60c296726c3f",
-"via": "Aims Community College",
-"direct": true,
-"source": "Employer sites",
-"last_seen": "2026-11-29",
-"first_seen": "2026-11-26"
-},
-{
-"title": "Adjunct Faculty: Music (Early College Academy)",
-"company": "Aims Community College",
-"town": "Greeley",
-"type": "Part time",
-"category": "Office & Admin",
-"pay": "",
-"pay_sort": 0,
-"posted": "2026-07-15",
-"description": "Are you a current Aims Employee, Temporary Worker? If so, to help avoid future access issues, please apply through your Workday account using \"Browse Jobs\" in the in the Workday search field located on the top center of the screen. Are you a current Aims Student? If so, to help avoid future access issues, please apply through your Workday account using the Aims Jobs app on your Workday home page. Are you both an Employee and a Student? If so, to help avoid future access issues, please apply through your Workday account using \"Browse Jobs\" in the in the Workday search field located on the top…",
-"apply_url": "https://aims.wd1.myworkdayjobs.com/Jobs/job/Greeley-CO/Adjunct-Faculty--Music--Early-College-Academy-_R1913-2?utm_source=scoutandtell&utm_medium=jobboard",
-"id": "30b64fa2a7a4",
-"via": "Aims Community College",
-"direct": true,
-"source": "Employer sites",
-"last_seen": "2026-11-29",
-"first_seen": "2026-11-26"
 },
 {
 "id": "18286f80b8b0",
@@ -12767,8 +12641,8 @@
 "via": "Greeley-Evans School District 6",
 "direct": true,
 "source": "Employer sites",
-"apply_url": "https://www.applitrack.com/greeley/onlineapp/default.aspx?AppliTrackJobId=15975&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-12-01",
+"apply_url": "https://www.applitrack.com/greeley/onlineapp/default.aspx?AppliTrackJobId=16190&utm_source=scoutandtell&utm_medium=jobboard",
+"last_seen": "2026-12-02",
 "first_seen": "2026-12-01"
 },
 {
@@ -12785,8 +12659,8 @@
 "via": "Greeley-Evans School District 6",
 "direct": true,
 "source": "Employer sites",
-"apply_url": "https://www.applitrack.com/greeley/onlineapp/default.aspx?AppliTrackJobId=15976&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-12-01",
+"apply_url": "https://www.applitrack.com/greeley/onlineapp/default.aspx?AppliTrackJobId=16191&utm_source=scoutandtell&utm_medium=jobboard",
+"last_seen": "2026-12-02",
 "first_seen": "2026-12-01"
 },
 {
@@ -12804,26 +12678,8 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://unco.csod.com/ux/ats/careersite/1/home/requisition/1035?c=unco&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-12-01",
+"last_seen": "2026-12-02",
 "first_seen": "2026-11-20"
-},
-{
-"title": "Adjunct Faculty: Aviation",
-"company": "Aims Community College",
-"town": "Loveland",
-"type": "Part time",
-"category": "Office & Admin",
-"pay": "",
-"pay_sort": 0,
-"posted": "2026-07-08",
-"description": "Are you a current Aims Employee, Temporary Worker? If so, to help avoid future access issues, please apply through your Workday account using \"Browse Jobs\" in the in the Workday search field located on the top center of the screen. Are you a current Aims Student? If so, to help avoid future access issues, please apply through your Workday account using the Aims Jobs app on your Workday home page. Are you both an Employee and a Student? If so, to help avoid future access issues, please apply through your Workday account using \"Browse Jobs\" in the in the Workday search field located on the top…",
-"apply_url": "https://aims.wd1.myworkdayjobs.com/Jobs/job/Loveland-CO/Adjunct-Faculty--Aviation_R1653-2?utm_source=scoutandtell&utm_medium=jobboard",
-"id": "9c9a799d2b2f",
-"via": "Aims Community College",
-"direct": true,
-"source": "Employer sites",
-"last_seen": "2026-11-29",
-"first_seen": "2026-11-26"
 },
 {
 "id": "be9827fd61bc",
@@ -12840,7 +12696,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://unco.csod.com/ux/ats/careersite/1/home/requisition/1031?c=unco&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-12-01",
+"last_seen": "2026-12-02",
 "first_seen": "2026-11-20"
 },
 {
@@ -12858,26 +12714,8 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://unco.csod.com/ux/ats/careersite/1/home/requisition/978?c=unco&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-12-01",
+"last_seen": "2026-12-02",
 "first_seen": "2026-11-20"
-},
-{
-"title": "Adjunct Faculty: Physical Education (Strength & Conditioning)",
-"company": "Aims Community College",
-"town": "Greeley",
-"type": "Part time",
-"category": "Education & Childcare",
-"pay": "",
-"pay_sort": 0,
-"posted": "2026-06-18",
-"description": "Are you a current Aims Employee, Temporary Worker? If so, to help avoid future access issues, please apply through your Workday account using \"Browse Jobs\" in the in the Workday search field located on the top center of the screen. Are you a current Aims Student? If so, to help avoid future access issues, please apply through your Workday account using the Aims Jobs app on your Workday home page. Are you both an Employee and a Student? If so, to help avoid future access issues, please apply through your Workday account using \"Browse Jobs\" in the in the Workday search field located on the top…",
-"apply_url": "https://aims.wd1.myworkdayjobs.com/Jobs/job/Greeley-CO/Adjunct-Faculty--Physical-Education--Strength---Conditioning-_R1899-1?utm_source=scoutandtell&utm_medium=jobboard",
-"id": "06495fb2afc8",
-"via": "Aims Community College",
-"direct": true,
-"source": "Employer sites",
-"last_seen": "2026-11-29",
-"first_seen": "2026-11-26"
 },
 {
 "id": "82e6af257c46",
@@ -12894,7 +12732,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://unco.csod.com/ux/ats/careersite/1/home/requisition/1018?c=unco&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-12-01",
+"last_seen": "2026-12-02",
 "first_seen": "2026-11-20"
 },
 {
@@ -12912,7 +12750,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://unco.csod.com/ux/ats/careersite/1/home/requisition/1001?c=unco&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-12-01",
+"last_seen": "2026-12-02",
 "first_seen": "2026-11-20"
 },
 {
@@ -12930,7 +12768,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://unco.csod.com/ux/ats/careersite/1/home/requisition/1006?c=unco&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-12-01",
+"last_seen": "2026-12-02",
 "first_seen": "2026-11-20"
 },
 {
@@ -12948,7 +12786,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://unco.csod.com/ux/ats/careersite/1/home/requisition/1007?c=unco&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-12-01",
+"last_seen": "2026-12-02",
 "first_seen": "2026-11-20"
 },
 {
@@ -12966,7 +12804,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://unco.csod.com/ux/ats/careersite/1/home/requisition/1004?c=unco&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-12-01",
+"last_seen": "2026-12-02",
 "first_seen": "2026-11-20"
 },
 {
@@ -12984,7 +12822,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://unco.csod.com/ux/ats/careersite/1/home/requisition/1005?c=unco&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-12-01",
+"last_seen": "2026-12-02",
 "first_seen": "2026-11-20"
 },
 {
@@ -13002,7 +12840,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://unco.csod.com/ux/ats/careersite/1/home/requisition/1009?c=unco&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-12-01",
+"last_seen": "2026-12-02",
 "first_seen": "2026-11-20"
 },
 {
@@ -13020,7 +12858,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://unco.csod.com/ux/ats/careersite/1/home/requisition/1008?c=unco&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-12-01",
+"last_seen": "2026-12-02",
 "first_seen": "2026-11-20"
 },
 {
@@ -13038,7 +12876,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://unco.csod.com/ux/ats/careersite/1/home/requisition/968?c=unco&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-12-01",
+"last_seen": "2026-12-02",
 "first_seen": "2026-11-20"
 },
 {
@@ -13056,7 +12894,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://unco.csod.com/ux/ats/careersite/1/home/requisition/969?c=unco&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-12-01",
+"last_seen": "2026-12-02",
 "first_seen": "2026-11-20"
 },
 {
@@ -13074,7 +12912,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://unco.csod.com/ux/ats/careersite/1/home/requisition/941?c=unco&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-12-01",
+"last_seen": "2026-12-02",
 "first_seen": "2026-11-20"
 },
 {
@@ -13092,7 +12930,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://unco.csod.com/ux/ats/careersite/1/home/requisition/1003?c=unco&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-12-01",
+"last_seen": "2026-12-02",
 "first_seen": "2026-11-20"
 },
 {
@@ -13110,7 +12948,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://unco.csod.com/ux/ats/careersite/1/home/requisition/990?c=unco&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-12-01",
+"last_seen": "2026-12-02",
 "first_seen": "2026-11-20"
 },
 {
@@ -13128,7 +12966,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://unco.csod.com/ux/ats/careersite/1/home/requisition/1002?c=unco&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-12-01",
+"last_seen": "2026-12-02",
 "first_seen": "2026-11-20"
 },
 {
@@ -13146,7 +12984,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://unco.csod.com/ux/ats/careersite/1/home/requisition/1010?c=unco&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-12-01",
+"last_seen": "2026-12-02",
 "first_seen": "2026-11-20"
 },
 {
@@ -13164,7 +13002,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://unco.csod.com/ux/ats/careersite/1/home/requisition/992?c=unco&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-12-01",
+"last_seen": "2026-12-02",
 "first_seen": "2026-11-20"
 },
 {
@@ -13182,7 +13020,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://unco.csod.com/ux/ats/careersite/1/home/requisition/937?c=unco&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-12-01",
+"last_seen": "2026-12-02",
 "first_seen": "2026-11-20"
 },
 {
@@ -13200,7 +13038,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://unco.csod.com/ux/ats/careersite/1/home/requisition/935?c=unco&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-12-01",
+"last_seen": "2026-12-02",
 "first_seen": "2026-11-20"
 },
 {
@@ -13218,7 +13056,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://unco.csod.com/ux/ats/careersite/1/home/requisition/970?c=unco&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-12-01",
+"last_seen": "2026-12-02",
 "first_seen": "2026-11-20"
 },
 {
@@ -13236,7 +13074,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://unco.csod.com/ux/ats/careersite/1/home/requisition/947?c=unco&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-12-01",
+"last_seen": "2026-12-02",
 "first_seen": "2026-11-20"
 },
 {
@@ -13254,7 +13092,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://unco.csod.com/ux/ats/careersite/1/home/requisition/958?c=unco&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-12-01",
+"last_seen": "2026-12-02",
 "first_seen": "2026-11-20"
 },
 {
@@ -13272,7 +13110,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://unco.csod.com/ux/ats/careersite/1/home/requisition/959?c=unco&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-12-01",
+"last_seen": "2026-12-02",
 "first_seen": "2026-11-20"
 },
 {
@@ -13290,7 +13128,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://unco.csod.com/ux/ats/careersite/1/home/requisition/960?c=unco&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-12-01",
+"last_seen": "2026-12-02",
 "first_seen": "2026-11-20"
 },
 {
@@ -13308,26 +13146,8 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://unco.csod.com/ux/ats/careersite/1/home/requisition/1016?c=unco&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-12-01",
+"last_seen": "2026-12-02",
 "first_seen": "2026-11-20"
-},
-{
-"title": "Adjunct Faculty: Anatomy & Physiology",
-"company": "Aims Community College",
-"town": "Loveland",
-"type": "Part time",
-"category": "Office & Admin",
-"pay": "",
-"pay_sort": 0,
-"posted": "2026-06-04",
-"description": "Are you a current Aims Employee, Temporary Worker? If so, to help avoid future access issues, please apply through your Workday account using \"Browse Jobs\" in the in the Workday search field located on the top center of the screen. Are you a current Aims Student? If so, to help avoid future access issues, please apply through your Workday account using the Aims Jobs app on your Workday home page. Are you both an Employee and a Student? If so, to help avoid future access issues, please apply through your Workday account using \"Browse Jobs\" in the in the Workday search field located on the top…",
-"apply_url": "https://aims.wd1.myworkdayjobs.com/Jobs/job/Greeley-CO/Adjunct-Faculty--Anatomy---Physiology_R1610-2?utm_source=scoutandtell&utm_medium=jobboard",
-"id": "7e64ef58fcad",
-"via": "Aims Community College",
-"direct": true,
-"source": "Employer sites",
-"last_seen": "2026-11-29",
-"first_seen": "2026-11-26"
 },
 {
 "id": "b2fa8678e279",
@@ -13344,7 +13164,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://psdschools.schoolspring.com/?jobid=5756069&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-12-01",
+"last_seen": "2026-12-02",
 "first_seen": "2026-11-20"
 },
 {
@@ -13362,7 +13182,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://psdschools.schoolspring.com/?jobid=5756070&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-12-01",
+"last_seen": "2026-12-02",
 "first_seen": "2026-11-20"
 },
 {
@@ -13380,7 +13200,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://psdschools.schoolspring.com/?jobid=5756068&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-12-01",
+"last_seen": "2026-12-02",
 "first_seen": "2026-11-20"
 },
 {
@@ -13398,7 +13218,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://psdschools.schoolspring.com/?jobid=5756071&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-12-01",
+"last_seen": "2026-12-02",
 "first_seen": "2026-11-20"
 },
 {
@@ -13416,26 +13236,8 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://psdschools.schoolspring.com/?jobid=5756063&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-12-01",
+"last_seen": "2026-12-02",
 "first_seen": "2026-11-20"
-},
-{
-"title": "Part-Time: Assistant Instructor, Medical Preparation",
-"company": "Aims Community College",
-"town": "Greeley",
-"type": "Part time",
-"category": "Healthcare",
-"pay": "",
-"pay_sort": 0,
-"posted": "2026-06-01",
-"description": "Are you a current Aims Employee, Temporary Worker? If so, to help avoid future access issues, please apply through your Workday account using \"Browse Jobs\" in the in the Workday search field located on the top center of the screen. Are you a current Aims Student? If so, to help avoid future access issues, please apply through your Workday account using the Aims Jobs app on your Workday home page. Are you both an Employee and a Student? If so, to help avoid future access issues, please apply through your Workday account using \"Browse Jobs\" in the in the Workday search field located on the top…",
-"apply_url": "https://aims.wd1.myworkdayjobs.com/Jobs/job/Greeley-CO/Part-Time--Assistant-Instructor--Medical-Preparation_R1620-2?utm_source=scoutandtell&utm_medium=jobboard",
-"id": "45b01f0e52f6",
-"via": "Aims Community College",
-"direct": true,
-"source": "Employer sites",
-"last_seen": "2026-11-29",
-"first_seen": "2026-11-26"
 },
 {
 "id": "290c0d671268",
@@ -13452,7 +13254,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://unco.csod.com/ux/ats/careersite/1/home/requisition/999?c=unco&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-12-01",
+"last_seen": "2026-12-02",
 "first_seen": "2026-11-20"
 },
 {
@@ -13470,7 +13272,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://unco.csod.com/ux/ats/careersite/1/home/requisition/983?c=unco&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-12-01",
+"last_seen": "2026-12-02",
 "first_seen": "2026-11-20"
 },
 {
@@ -13488,7 +13290,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://unco.csod.com/ux/ats/careersite/1/home/requisition/961?c=unco&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-12-01",
+"last_seen": "2026-12-02",
 "first_seen": "2026-11-20"
 },
 {
@@ -13506,7 +13308,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://unco.csod.com/ux/ats/careersite/1/home/requisition/993?c=unco&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-12-01",
+"last_seen": "2026-12-02",
 "first_seen": "2026-11-20"
 },
 {
@@ -13524,7 +13326,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://unco.csod.com/ux/ats/careersite/1/home/requisition/963?c=unco&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-12-01",
+"last_seen": "2026-12-02",
 "first_seen": "2026-11-20"
 },
 {
@@ -13542,7 +13344,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://unco.csod.com/ux/ats/careersite/1/home/requisition/964?c=unco&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-12-01",
+"last_seen": "2026-12-02",
 "first_seen": "2026-11-20"
 },
 {
@@ -13560,7 +13362,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://unco.csod.com/ux/ats/careersite/1/home/requisition/945?c=unco&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-12-01",
+"last_seen": "2026-12-02",
 "first_seen": "2026-11-20"
 },
 {
@@ -13578,7 +13380,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://unco.csod.com/ux/ats/careersite/1/home/requisition/1000?c=unco&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-12-01",
+"last_seen": "2026-12-02",
 "first_seen": "2026-11-20"
 },
 {
@@ -13596,7 +13398,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://unco.csod.com/ux/ats/careersite/1/home/requisition/962?c=unco&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-12-01",
+"last_seen": "2026-12-02",
 "first_seen": "2026-11-20"
 },
 {
@@ -13614,7 +13416,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://unco.csod.com/ux/ats/careersite/1/home/requisition/998?c=unco&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-12-01",
+"last_seen": "2026-12-02",
 "first_seen": "2026-11-20"
 },
 {
@@ -13632,7 +13434,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://unco.csod.com/ux/ats/careersite/1/home/requisition/997?c=unco&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-12-01",
+"last_seen": "2026-12-02",
 "first_seen": "2026-11-20"
 },
 {
@@ -13650,7 +13452,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://unco.csod.com/ux/ats/careersite/1/home/requisition/989?c=unco&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-12-01",
+"last_seen": "2026-12-02",
 "first_seen": "2026-11-20"
 },
 {
@@ -13668,7 +13470,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://unco.csod.com/ux/ats/careersite/1/home/requisition/984?c=unco&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-12-01",
+"last_seen": "2026-12-02",
 "first_seen": "2026-11-20"
 },
 {
@@ -13686,7 +13488,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://unco.csod.com/ux/ats/careersite/1/home/requisition/991?c=unco&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-12-01",
+"last_seen": "2026-12-02",
 "first_seen": "2026-11-20"
 },
 {
@@ -13704,7 +13506,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://unco.csod.com/ux/ats/careersite/1/home/requisition/988?c=unco&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-12-01",
+"last_seen": "2026-12-02",
 "first_seen": "2026-11-20"
 },
 {
@@ -13722,7 +13524,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://unco.csod.com/ux/ats/careersite/1/home/requisition/944?c=unco&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-12-01",
+"last_seen": "2026-12-02",
 "first_seen": "2026-11-20"
 },
 {
@@ -13740,7 +13542,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://unco.csod.com/ux/ats/careersite/1/home/requisition/965?c=unco&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-12-01",
+"last_seen": "2026-12-02",
 "first_seen": "2026-11-20"
 },
 {
@@ -13758,7 +13560,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://unco.csod.com/ux/ats/careersite/1/home/requisition/981?c=unco&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-12-01",
+"last_seen": "2026-12-02",
 "first_seen": "2026-11-20"
 },
 {
@@ -13776,7 +13578,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://unco.csod.com/ux/ats/careersite/1/home/requisition/979?c=unco&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-12-01",
+"last_seen": "2026-12-02",
 "first_seen": "2026-11-20"
 },
 {
@@ -13794,7 +13596,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://unco.csod.com/ux/ats/careersite/1/home/requisition/980?c=unco&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-12-01",
+"last_seen": "2026-12-02",
 "first_seen": "2026-11-20"
 },
 {
@@ -13812,7 +13614,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://unco.csod.com/ux/ats/careersite/1/home/requisition/982?c=unco&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-12-01",
+"last_seen": "2026-12-02",
 "first_seen": "2026-11-20"
 },
 {
@@ -13830,7 +13632,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://unco.csod.com/ux/ats/careersite/1/home/requisition/986?c=unco&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-12-01",
+"last_seen": "2026-12-02",
 "first_seen": "2026-11-20"
 },
 {
@@ -13848,7 +13650,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://unco.csod.com/ux/ats/careersite/1/home/requisition/987?c=unco&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-12-01",
+"last_seen": "2026-12-02",
 "first_seen": "2026-11-20"
 },
 {
@@ -13866,152 +13668,8 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://unco.csod.com/ux/ats/careersite/1/home/requisition/994?c=unco&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-12-01",
+"last_seen": "2026-12-02",
 "first_seen": "2026-11-20"
-},
-{
-"title": "Adjunct Faculty: Spanish",
-"company": "Aims Community College",
-"town": "Loveland",
-"type": "Part time",
-"category": "Salons & Wellness",
-"pay": "",
-"pay_sort": 0,
-"posted": "2026-06-01",
-"description": "Are you a current Aims Employee, Temporary Worker? If so, to help avoid future access issues, please apply through your Workday account using \"Browse Jobs\" in the in the Workday search field located on the top center of the screen. Are you a current Aims Student? If so, to help avoid future access issues, please apply through your Workday account using the Aims Jobs app on your Workday home page. Are you both an Employee and a Student? If so, to help avoid future access issues, please apply through your Workday account using \"Browse Jobs\" in the in the Workday search field located on the top…",
-"apply_url": "https://aims.wd1.myworkdayjobs.com/Jobs/job/Greeley-CO/Adjunct-Faculty--Spanish_R1685-2?utm_source=scoutandtell&utm_medium=jobboard",
-"id": "d2c6b9a8cada",
-"via": "Aims Community College",
-"direct": true,
-"source": "Employer sites",
-"last_seen": "2026-11-29",
-"first_seen": "2026-11-26"
-},
-{
-"title": "Adjunct Faculty: Nurse Aide",
-"company": "Aims Community College",
-"town": "Greeley",
-"type": "Part time",
-"category": "Healthcare",
-"pay": "",
-"pay_sort": 0,
-"posted": "2026-06-01",
-"description": "Are you a current Aims Employee, Temporary Worker? If so, to help avoid future access issues, please apply through your Workday account using \"Browse Jobs\" in the in the Workday search field located on the top center of the screen. Are you a current Aims Student? If so, to help avoid future access issues, please apply through your Workday account using the Aims Jobs app on your Workday home page. Are you both an Employee and a Student? If so, to help avoid future access issues, please apply through your Workday account using \"Browse Jobs\" in the in the Workday search field located on the top…",
-"apply_url": "https://aims.wd1.myworkdayjobs.com/Jobs/job/Greeley-CO/Adjunct-Faculty--Nurse-Aide_R1712-2?utm_source=scoutandtell&utm_medium=jobboard",
-"id": "9c098fe9cfbb",
-"via": "Aims Community College",
-"direct": true,
-"source": "Employer sites",
-"last_seen": "2026-11-29",
-"first_seen": "2026-11-26"
-},
-{
-"title": "Adjunct Faculty: Construction Management",
-"company": "Aims Community College",
-"town": "Greeley",
-"type": "Part time",
-"category": "Trades & Construction",
-"pay": "",
-"pay_sort": 0,
-"posted": "2026-06-01",
-"description": "Are you a current Aims Employee, Temporary Worker? If so, to help avoid future access issues, please apply through your Workday account using \"Browse Jobs\" in the in the Workday search field located on the top center of the screen. Are you a current Aims Student? If so, to help avoid future access issues, please apply through your Workday account using the Aims Jobs app on your Workday home page. Are you both an Employee and a Student? If so, to help avoid future access issues, please apply through your Workday account using \"Browse Jobs\" in the in the Workday search field located on the top…",
-"apply_url": "https://aims.wd1.myworkdayjobs.com/Jobs/job/Greeley-CO/Adjunct-Faculty--Construction-Management_R1681-2?utm_source=scoutandtell&utm_medium=jobboard",
-"id": "0958d7d11f4b",
-"via": "Aims Community College",
-"direct": true,
-"source": "Employer sites",
-"last_seen": "2026-11-29",
-"first_seen": "2026-11-26"
-},
-{
-"title": "Adjunct Faculty: American Sign Language (ASL)",
-"company": "Aims Community College",
-"town": "Greeley",
-"type": "Part time",
-"category": "Office & Admin",
-"pay": "",
-"pay_sort": 0,
-"posted": "2026-06-01",
-"description": "Are you a current Aims Employee, Temporary Worker? If so, to help avoid future access issues, please apply through your Workday account using \"Browse Jobs\" in the in the Workday search field located on the top center of the screen. Are you a current Aims Student? If so, to help avoid future access issues, please apply through your Workday account using the Aims Jobs app on your Workday home page. Are you both an Employee and a Student? If so, to help avoid future access issues, please apply through your Workday account using \"Browse Jobs\" in the in the Workday search field located on the top…",
-"apply_url": "https://aims.wd1.myworkdayjobs.com/Jobs/job/Greeley-CO/Adjunct-Faculty--American-Sign-Language--ASL-_R1679-2?utm_source=scoutandtell&utm_medium=jobboard",
-"id": "6d33f14c961f",
-"via": "Aims Community College",
-"direct": true,
-"source": "Employer sites",
-"last_seen": "2026-11-29",
-"first_seen": "2026-11-26"
-},
-{
-"title": "Part-Time: Tutor II, Early College Academy",
-"company": "Aims Community College",
-"town": "Greeley",
-"type": "Part time",
-"category": "Education & Childcare",
-"pay": "",
-"pay_sort": 0,
-"posted": "2026-05-26",
-"description": "Are you a current Aims Employee, Temporary Worker? If so, to help avoid future access issues, please apply through your Workday account using \"Browse Jobs\" in the in the Workday search field located on the top center of the screen. Are you a current Aims Student? If so, to help avoid future access issues, please apply through your Workday account using the Aims Jobs app on your Workday home page. Are you both an Employee and a Student? If so, to help avoid future access issues, please apply through your Workday account using \"Browse Jobs\" in the in the Workday search field located on the top…",
-"apply_url": "https://aims.wd1.myworkdayjobs.com/Jobs/job/Greeley-CO/Part-Time--Tutor-II--Early-College-Academy_R1614-2?utm_source=scoutandtell&utm_medium=jobboard",
-"id": "1d6664f65ee2",
-"via": "Aims Community College",
-"direct": true,
-"source": "Employer sites",
-"last_seen": "2026-11-29",
-"first_seen": "2026-11-26"
-},
-{
-"title": "Part-Time: Tutor I, Early College Academy",
-"company": "Aims Community College",
-"town": "Greeley",
-"type": "Part time",
-"category": "Education & Childcare",
-"pay": "",
-"pay_sort": 0,
-"posted": "2026-05-26",
-"description": "Are you a current Aims Employee, Temporary Worker? If so, to help avoid future access issues, please apply through your Workday account using \"Browse Jobs\" in the in the Workday search field located on the top center of the screen. Are you a current Aims Student? If so, to help avoid future access issues, please apply through your Workday account using the Aims Jobs app on your Workday home page. Are you both an Employee and a Student? If so, to help avoid future access issues, please apply through your Workday account using \"Browse Jobs\" in the in the Workday search field located on the top…",
-"apply_url": "https://aims.wd1.myworkdayjobs.com/Jobs/job/Greeley-CO/Part-Time--Tutor-I--Early-College-Academy_R1613-2?utm_source=scoutandtell&utm_medium=jobboard",
-"id": "7027eb6cb650",
-"via": "Aims Community College",
-"direct": true,
-"source": "Employer sites",
-"last_seen": "2026-11-29",
-"first_seen": "2026-11-26"
-},
-{
-"title": "Adjunct Faculty: Aviation Maintenance Technology",
-"company": "Aims Community College",
-"town": "Loveland",
-"type": "Part time",
-"category": "Trades & Construction",
-"pay": "",
-"pay_sort": 0,
-"posted": "2026-05-26",
-"description": "Are you a current Aims Employee, Temporary Worker? If so, to help avoid future access issues, please apply through your Workday account using \"Browse Jobs\" in the in the Workday search field located on the top center of the screen. Are you a current Aims Student? If so, to help avoid future access issues, please apply through your Workday account using the Aims Jobs app on your Workday home page. Are you both an Employee and a Student? If so, to help avoid future access issues, please apply through your Workday account using \"Browse Jobs\" in the in the Workday search field located on the top…",
-"apply_url": "https://aims.wd1.myworkdayjobs.com/Jobs/job/Loveland-CO/Adjunct-Faculty--Aviation-Maintenance-Technology_R1885-1?utm_source=scoutandtell&utm_medium=jobboard",
-"id": "e79834e4bb8b",
-"via": "Aims Community College",
-"direct": true,
-"source": "Employer sites",
-"last_seen": "2026-11-29",
-"first_seen": "2026-11-26"
-},
-{
-"title": "Part-Time: Assistant Instructor, Air Traffic Control",
-"company": "Aims Community College",
-"town": "Windsor",
-"type": "Part time",
-"category": "Office & Admin",
-"pay": "",
-"pay_sort": 0,
-"posted": "2026-05-19",
-"description": "Are you a current Aims Employee, Temporary Worker? If so, to help avoid future access issues, please apply through your Workday account using \"Browse Jobs\" in the in the Workday search field located on the top center of the screen. Are you a current Aims Student? If so, to help avoid future access issues, please apply through your Workday account using the Aims Jobs app on your Workday home page. Are you both an Employee and a Student? If so, to help avoid future access issues, please apply through your Workday account using \"Browse Jobs\" in the in the Workday search field located on the top…",
-"apply_url": "https://aims.wd1.myworkdayjobs.com/Jobs/job/Windsor-CO/Part-Time--Assistant-Instructor--Air-Traffic-Control_R1570-2?utm_source=scoutandtell&utm_medium=jobboard",
-"id": "64b573d0e462",
-"via": "Aims Community College",
-"direct": true,
-"source": "Employer sites",
-"last_seen": "2026-11-29",
-"first_seen": "2026-11-26"
 },
 {
 "id": "4cfbffb324bf",
@@ -14028,62 +13686,8 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://unco.csod.com/ux/ats/careersite/1/home/requisition/971?c=unco&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-12-01",
+"last_seen": "2026-12-02",
 "first_seen": "2026-11-20"
-},
-{
-"title": "Adjunct Faculty: Economics (Early College Academy)",
-"company": "Aims Community College",
-"town": "Greeley",
-"type": "Part time",
-"category": "Office & Admin",
-"pay": "",
-"pay_sort": 0,
-"posted": "2026-05-15",
-"description": "Are you a current Aims Employee, Temporary Worker? If so, to help avoid future access issues, please apply through your Workday account using \"Browse Jobs\" in the in the Workday search field located on the top center of the screen. Are you a current Aims Student? If so, to help avoid future access issues, please apply through your Workday account using the Aims Jobs app on your Workday home page. Are you both an Employee and a Student? If so, to help avoid future access issues, please apply through your Workday account using \"Browse Jobs\" in the in the Workday search field located on the top…",
-"apply_url": "https://aims.wd1.myworkdayjobs.com/Jobs/job/Greeley-CO/Adjunct-Faculty--Economics--Early-College-Academy-_R1870-1?utm_source=scoutandtell&utm_medium=jobboard",
-"id": "7aa9b77fbd16",
-"via": "Aims Community College",
-"direct": true,
-"source": "Employer sites",
-"last_seen": "2026-11-29",
-"first_seen": "2026-11-26"
-},
-{
-"title": "Adjunct Faculty: Unmanned Aircraft Systems (UAS)",
-"company": "Aims Community College",
-"town": "Windsor",
-"type": "Part time",
-"category": "Office & Admin",
-"pay": "",
-"pay_sort": 0,
-"posted": "2026-04-13",
-"description": "Are you a current Aims Employee, Temporary Worker? If so, to help avoid future access issues, please apply through your Workday account using \"Browse Jobs\" in the in the Workday search field located on the top center of the screen. Are you a current Aims Student? If so, to help avoid future access issues, please apply through your Workday account using the Aims Jobs app on your Workday home page. Are you both an Employee and a Student? If so, to help avoid future access issues, please apply through your Workday account using \"Browse Jobs\" in the in the Workday search field located on the top…",
-"apply_url": "https://aims.wd1.myworkdayjobs.com/Jobs/job/Windsor-CO/Adjunct-Faculty--Unmanned-Aircraft-Systems--UAS-_R1634-2?utm_source=scoutandtell&utm_medium=jobboard",
-"id": "a46b1da34b12",
-"via": "Aims Community College",
-"direct": true,
-"source": "Employer sites",
-"last_seen": "2026-11-29",
-"first_seen": "2026-11-26"
-},
-{
-"title": "Adjunct Faculty: Industrial Technology",
-"company": "Aims Community College",
-"town": "Greeley",
-"type": "Part time",
-"category": "Office & Admin",
-"pay": "",
-"pay_sort": 0,
-"posted": "2026-04-08",
-"description": "Are you a current Aims Employee, Temporary Worker? If so, to help avoid future access issues, please apply through your Workday account using \"Browse Jobs\" in the in the Workday search field located on the top center of the screen. Are you a current Aims Student? If so, to help avoid future access issues, please apply through your Workday account using the Aims Jobs app on your Workday home page. Are you both an Employee and a Student? If so, to help avoid future access issues, please apply through your Workday account using \"Browse Jobs\" in the in the Workday search field located on the top…",
-"apply_url": "https://aims.wd1.myworkdayjobs.com/Jobs/job/Greeley-CO/Adjunct-Faculty--Industrial-Technology_R1841-1?utm_source=scoutandtell&utm_medium=jobboard",
-"id": "ce22f3177c92",
-"via": "Aims Community College",
-"direct": true,
-"source": "Employer sites",
-"last_seen": "2026-11-29",
-"first_seen": "2026-11-26"
 },
 {
 "id": "19d3fa11f96b",
@@ -14100,26 +13704,8 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://www.applitrack.com/greeley/onlineapp/default.aspx?AppliTrackJobId=15736&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-12-01",
+"last_seen": "2026-12-02",
 "first_seen": "2026-11-20"
-},
-{
-"title": "Adjunct Faculty: Accounting, Business Technology & Marketing Management",
-"company": "Aims Community College",
-"town": "Greeley",
-"type": "Part time",
-"category": "Office & Admin",
-"pay": "",
-"pay_sort": 0,
-"posted": "2026-03-04",
-"description": "Are you a current Aims Employee, Temporary Worker? If so, to help avoid future access issues, please apply through your Workday account using \"Browse Jobs\" in the in the Workday search field located on the top center of the screen. Are you a current Aims Student? If so, to help avoid future access issues, please apply through your Workday account using the Aims Jobs app on your Workday home page. Are you both an Employee and a Student? If so, to help avoid future access issues, please apply through your Workday account using \"Browse Jobs\" in the in the Workday search field located on the top…",
-"apply_url": "https://aims.wd1.myworkdayjobs.com/Jobs/job/Greeley-CO/Adjunct-Faculty--Accounting--Business-Technology---Marketing-Management_R1724-2?utm_source=scoutandtell&utm_medium=jobboard",
-"id": "1e868d9bad10",
-"via": "Aims Community College",
-"direct": true,
-"source": "Employer sites",
-"last_seen": "2026-11-29",
-"first_seen": "2026-11-26"
 },
 {
 "id": "f9c7eff845d2",
@@ -14136,7 +13722,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://psdschools.schoolspring.com/?jobid=5510742&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-12-01",
+"last_seen": "2026-12-02",
 "first_seen": "2026-11-20"
 },
 {
@@ -14154,7 +13740,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://psdschools.schoolspring.com/?jobid=5510732&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-12-01",
+"last_seen": "2026-12-02",
 "first_seen": "2026-11-20"
 },
 {
@@ -14172,98 +13758,8 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://psdschools.schoolspring.com/?jobid=5510685&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-12-01",
+"last_seen": "2026-12-02",
 "first_seen": "2026-11-20"
-},
-{
-"title": "Adjunct Faculty: AutoCad",
-"company": "Aims Community College",
-"town": "Greeley",
-"type": "Part time",
-"category": "Office & Admin",
-"pay": "",
-"pay_sort": 0,
-"posted": "2026-01-09",
-"description": "Are you a current Aims Employee, Temporary Worker? If so, to help avoid future access issues, please apply through your Workday account using \"Browse Jobs\" in the in the Workday search field located on the top center of the screen. Are you a current Aims Student? If so, to help avoid future access issues, please apply through your Workday account using the Aims Jobs app on your Workday home page. Are you both an Employee and a Student? If so, to help avoid future access issues, please apply through your Workday account using \"Browse Jobs\" in the in the Workday search field located on the top…",
-"apply_url": "https://aims.wd1.myworkdayjobs.com/Jobs/job/Greeley-CO/Adjunct-Faculty--AutoCad_R1695-2?utm_source=scoutandtell&utm_medium=jobboard",
-"id": "13393fe58b4f",
-"via": "Aims Community College",
-"direct": true,
-"source": "Employer sites",
-"last_seen": "2026-11-29",
-"first_seen": "2026-11-26"
-},
-{
-"title": "Adjunct Faculty: Mathematics",
-"company": "Aims Community College",
-"town": "Greeley",
-"type": "Part time",
-"category": "Office & Admin",
-"pay": "",
-"pay_sort": 0,
-"posted": "2025-11-18",
-"description": "Are you a current Aims Employee, Temporary Worker? If so, to help avoid future access issues, please apply through your Workday account using \"Browse Jobs\" in the in the Workday search field located on the top center of the screen. Are you a current Aims Student? If so, to help avoid future access issues, please apply through your Workday account using the Aims Jobs app on your Workday home page. Are you both an Employee and a Student? If so, to help avoid future access issues, please apply through your Workday account using \"Browse Jobs\" in the in the Workday search field located on the top…",
-"apply_url": "https://aims.wd1.myworkdayjobs.com/Jobs/job/Greeley-CO/Adjunct-Faculty--Mathematics_R1783-1?utm_source=scoutandtell&utm_medium=jobboard",
-"id": "12aea7b8c155",
-"via": "Aims Community College",
-"direct": true,
-"source": "Employer sites",
-"last_seen": "2026-11-29",
-"first_seen": "2026-11-26"
-},
-{
-"title": "Adjunct Faculty: Economics",
-"company": "Aims Community College",
-"town": "Loveland",
-"type": "Part time",
-"category": "Office & Admin",
-"pay": "",
-"pay_sort": 0,
-"posted": "2025-11-12",
-"description": "Are you a current Aims Employee, Temporary Worker? If so, to help avoid future access issues, please apply through your Workday account using \"Browse Jobs\" in the in the Workday search field located on the top center of the screen. Are you a current Aims Student? If so, to help avoid future access issues, please apply through your Workday account using the Aims Jobs app on your Workday home page. Are you both an Employee and a Student? If so, to help avoid future access issues, please apply through your Workday account using \"Browse Jobs\" in the in the Workday search field located on the top…",
-"apply_url": "https://aims.wd1.myworkdayjobs.com/Jobs/job/Greeley-CO/Adjunct-Faculty--Economics_R1670-2?utm_source=scoutandtell&utm_medium=jobboard",
-"id": "5a2016e0569c",
-"via": "Aims Community College",
-"direct": true,
-"source": "Employer sites",
-"last_seen": "2026-11-29",
-"first_seen": "2026-11-26"
-},
-{
-"title": "Adjunct Faculty: Speech & Communication (Early College Academy)",
-"company": "Aims Community College",
-"town": "Greeley",
-"type": "Part time",
-"category": "Office & Admin",
-"pay": "",
-"pay_sort": 0,
-"posted": "2025-10-30",
-"description": "Are you a current Aims Employee, Temporary Worker? If so, to help avoid future access issues, please apply through your Workday account using \"Browse Jobs\" in the in the Workday search field located on the top center of the screen. Are you a current Aims Student? If so, to help avoid future access issues, please apply through your Workday account using the Aims Jobs app on your Workday home page. Are you both an Employee and a Student? If so, to help avoid future access issues, please apply through your Workday account using \"Browse Jobs\" in the in the Workday search field located on the top…",
-"apply_url": "https://aims.wd1.myworkdayjobs.com/Jobs/job/Greeley-CO/Adjunct-Faculty--Speech---Communication--Early-College-Academy-_R1762-1?utm_source=scoutandtell&utm_medium=jobboard",
-"id": "a86d60e1c484",
-"via": "Aims Community College",
-"direct": true,
-"source": "Employer sites",
-"last_seen": "2026-11-29",
-"first_seen": "2026-11-26"
-},
-{
-"title": "Part-Time: Bilingual Facilitator, Adult Learning Lab (English/Spanish)",
-"company": "Aims Community College",
-"town": "Greeley",
-"type": "Part time",
-"category": "Healthcare",
-"pay": "",
-"pay_sort": 0,
-"posted": "2025-10-08",
-"description": "Are you a current Aims Employee, Temporary Worker? If so, to help avoid future access issues, please apply through your Workday account using \"Browse Jobs\" in the in the Workday search field located on the top center of the screen. Are you a current Aims Student? If so, to help avoid future access issues, please apply through your Workday account using the Aims Jobs app on your Workday home page. Are you both an Employee and a Student? If so, to help avoid future access issues, please apply through your Workday account using \"Browse Jobs\" in the in the Workday search field located on the top…",
-"apply_url": "https://aims.wd1.myworkdayjobs.com/Jobs/job/Greeley-CO/Part-Time--Bilingual-Facilitator--Adult-Learning-Lab--English-Spanish-_R1575-2?utm_source=scoutandtell&utm_medium=jobboard",
-"id": "4f7b9dd87994",
-"via": "Aims Community College",
-"direct": true,
-"source": "Employer sites",
-"last_seen": "2026-11-29",
-"first_seen": "2026-11-26"
 },
 {
 "id": "f690258bd795",
@@ -14280,62 +13776,8 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://www.applitrack.com/greeley/onlineapp/default.aspx?AppliTrackJobId=15323&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-12-01",
+"last_seen": "2026-12-02",
 "first_seen": "2026-11-20"
-},
-{
-"title": "Adjunct Faculty: Welding (Greeley)",
-"company": "Aims Community College",
-"town": "Greeley",
-"type": "Part time",
-"category": "Office & Admin",
-"pay": "",
-"pay_sort": 0,
-"posted": "2025-09-02",
-"description": "Are you a current Aims Employee, Temporary Worker? If so, to help avoid future access issues, please apply through your Workday account using \"Browse Jobs\" in the in the Workday search field located on the top center of the screen. Are you a current Aims Student? If so, to help avoid future access issues, please apply through your Workday account using the Aims Jobs app on your Workday home page. Are you both an Employee and a Student? If so, to help avoid future access issues, please apply through your Workday account using \"Browse Jobs\" in the in the Workday search field located on the top…",
-"apply_url": "https://aims.wd1.myworkdayjobs.com/Jobs/job/Greeley-CO/Adjunct-Faculty--Welding--Greeley-_R1735-1?utm_source=scoutandtell&utm_medium=jobboard",
-"id": "d2f6f2f9f54e",
-"via": "Aims Community College",
-"direct": true,
-"source": "Employer sites",
-"last_seen": "2026-11-29",
-"first_seen": "2026-11-26"
-},
-{
-"title": "Adjunct Faculty: Light Diesel Technology",
-"company": "Aims Community College",
-"town": "Windsor",
-"type": "Part time",
-"category": "Office & Admin",
-"pay": "",
-"pay_sort": 0,
-"posted": "2025-07-28",
-"description": "Are you a current Aims Employee, Temporary Worker? If so, to help avoid future access issues, please apply through your Workday account using \"Browse Jobs\" in the in the Workday search field located on the top center of the screen. Are you a current Aims Student? If so, to help avoid future access issues, please apply through your Workday account using the Aims Jobs app on your Workday home page. Are you both an Employee and a Student? If so, to help avoid future access issues, please apply through your Workday account using \"Browse Jobs\" in the in the Workday search field located on the top…",
-"apply_url": "https://aims.wd1.myworkdayjobs.com/Jobs/job/Windsor-CO/Adjunct-Faculty--Light-Diesel-Technology_R1596-2?utm_source=scoutandtell&utm_medium=jobboard",
-"id": "7584ce5132f1",
-"via": "Aims Community College",
-"direct": true,
-"source": "Employer sites",
-"last_seen": "2026-11-29",
-"first_seen": "2026-11-26"
-},
-{
-"title": "Adjunct Faculty: Automotive Service Technology Ford Asset",
-"company": "Aims Community College",
-"town": "Windsor",
-"type": "Part time",
-"category": "Office & Admin",
-"pay": "",
-"pay_sort": 0,
-"posted": "2025-07-21",
-"description": "Are you a current Aims Employee, Temporary Worker? If so, to help avoid future access issues, please apply through your Workday account using \"Browse Jobs\" in the in the Workday search field located on the top center of the screen. Are you a current Aims Student? If so, to help avoid future access issues, please apply through your Workday account using the Aims Jobs app on your Workday home page. Are you both an Employee and a Student? If so, to help avoid future access issues, please apply through your Workday account using \"Browse Jobs\" in the in the Workday search field located on the top…",
-"apply_url": "https://aims.wd1.myworkdayjobs.com/Jobs/job/Windsor-CO/Adjunct-Faculty--Automotive-Service-Technology-Ford-Asset_R1601?utm_source=scoutandtell&utm_medium=jobboard",
-"id": "7606a8f5cd42",
-"via": "Aims Community College",
-"direct": true,
-"source": "Employer sites",
-"last_seen": "2026-11-29",
-"first_seen": "2026-11-26"
 },
 {
 "id": "9e72c16cad98",
@@ -14352,7 +13794,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://unco.csod.com/ux/ats/careersite/1/home/requisition/655?c=unco&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-12-01",
+"last_seen": "2026-12-02",
 "first_seen": "2026-11-20"
 },
 {
@@ -14370,7 +13812,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://fcgov.csod.com/ux/ats/careersite/12/home/requisition/8002?c=fcgov&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-12-01",
+"last_seen": "2026-12-02",
 "first_seen": "2026-11-20"
 },
 {
@@ -14388,7 +13830,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://fcgov.csod.com/ux/ats/careersite/12/home/requisition/7826?c=fcgov&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-12-01",
+"last_seen": "2026-12-02",
 "first_seen": "2026-11-20"
 },
 {
@@ -14406,7 +13848,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://www.applitrack.com/greeley/onlineapp/default.aspx?AppliTrackJobId=14397&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-12-01",
+"last_seen": "2026-12-02",
 "first_seen": "2026-11-20"
 },
 {
@@ -14424,7 +13866,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://www.applitrack.com/greeley/onlineapp/default.aspx?AppliTrackJobId=14348&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-12-01",
+"last_seen": "2026-12-02",
 "first_seen": "2026-11-20"
 },
 {
@@ -14442,7 +13884,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://fcgov.csod.com/ux/ats/careersite/12/home/requisition/7491?c=fcgov&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-12-01",
+"last_seen": "2026-12-02",
 "first_seen": "2026-11-20"
 },
 {
@@ -14460,7 +13902,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://fcgov.csod.com/ux/ats/careersite/12/home/requisition/7493?c=fcgov&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-12-01",
+"last_seen": "2026-12-02",
 "first_seen": "2026-11-20"
 },
 {
@@ -14478,7 +13920,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://fcgov.csod.com/ux/ats/careersite/12/home/requisition/5832?c=fcgov&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-12-01",
+"last_seen": "2026-12-02",
 "first_seen": "2026-11-20"
 },
 {
@@ -14496,7 +13938,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://www.applitrack.com/greeley/onlineapp/default.aspx?AppliTrackJobId=11227&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-12-01",
+"last_seen": "2026-12-02",
 "first_seen": "2026-11-20"
 },
 {
@@ -14514,7 +13956,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://www.applitrack.com/greeley/onlineapp/default.aspx?AppliTrackJobId=10151&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-12-01",
+"last_seen": "2026-12-02",
 "first_seen": "2026-11-20"
 },
 {
@@ -14532,7 +13974,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://www.applitrack.com/greeley/onlineapp/default.aspx?AppliTrackJobId=7530&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-12-01",
+"last_seen": "2026-12-02",
 "first_seen": "2026-11-20"
 }
 ]
