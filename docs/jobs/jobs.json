@@ -1,15 +1,15 @@
 {
-"updated": "2026-12-03T06:40-07:00",
+"updated": "2026-12-04T05:47-07:00",
 "sources": {
 "Employer sites": {
 "ok": true,
-"count": 328,
-"ran": "2026-12-03"
+"count": 311,
+"ran": "2026-12-04"
 },
 "Google Jobs": {
-"ok": true,
 "count": 167,
-"ran": "2026-12-03"
+"ran": "2026-12-03",
+"skipped": "only runs Mondays and Thursdays (free plan)"
 }
 },
 "serpapi_usage": {
@@ -44,6 +44,24 @@
 "Other"
 ],
 "jobs": [
+{
+"id": "1b74acc709d1",
+"title": "MAINTENANCE TECHNICIAN I",
+"company": "Odell Brewing",
+"town": "Fort Collins",
+"type": "Full time",
+"category": "Trades & Construction",
+"pay": "$25–$30/hr",
+"pay_sort": 62400.0,
+"posted": "2026-12-04",
+"description": "",
+"via": "Odell Brewing",
+"direct": true,
+"source": "Employer sites",
+"apply_url": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=d30b7861-ea36-4a20-9426-8f090e74d18a&ccId=19000101_000001&lang=en_US&jobId=601052&utm_source=scoutandtell&utm_medium=jobboard",
+"last_seen": "2026-12-04",
+"first_seen": "2026-12-04"
+},
 {
 "id": "55c5e43abfc5",
 "title": "Street Technicisn I-III",
@@ -169,6 +187,24 @@
 "source": "Google Jobs",
 "last_seen": "2026-12-03",
 "first_seen": "2026-12-03"
+},
+{
+"id": "420a734486a2",
+"title": "QI Coordinator/MA Trainer",
+"company": "Sunrise Community Health",
+"town": "Evans",
+"type": "Full time",
+"category": "Salons & Wellness",
+"pay": "$23.65–$31.29/hr",
+"pay_sort": 65083.2,
+"posted": "2026-12-03",
+"description": "",
+"via": "Sunrise Community Health",
+"direct": true,
+"source": "Employer sites",
+"apply_url": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=a70b4e51-0f48-41f7-bde6-f9a90b335781&ccId=19000101_000001&lang=en_US&jobId=971641&utm_source=scoutandtell&utm_medium=jobboard",
+"last_seen": "2026-12-04",
+"first_seen": "2026-12-04"
 },
 {
 "id": "7f30c3baa1e3",
@@ -382,8 +418,8 @@
 "via": "Salud Family Health",
 "direct": true,
 "source": "Employer sites",
-"apply_url": "https://jobs.smartrecruiters.com/SaludFamilyHealthCenters/744000164948609?utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-12-03",
+"apply_url": "https://jobs.smartrecruiters.com/SaludFamilyHealthCenters/744000165108700?utm_source=scoutandtell&utm_medium=jobboard",
+"last_seen": "2026-12-04",
 "first_seen": "2026-12-03"
 },
 {
@@ -401,8 +437,188 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://jobs.smartrecruiters.com/SaludFamilyHealthCenters/744000164932198?utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-12-03",
+"last_seen": "2026-12-04",
 "first_seen": "2026-12-03"
+},
+{
+"id": "44a8b8ac8056",
+"title": "Coach-Head Middle School Unified Basketball-Boltz Middle School",
+"company": "Poudre School District",
+"town": "Fort Collins",
+"type": "",
+"category": "Education & Childcare",
+"pay": "",
+"pay_sort": 0,
+"posted": "2026-12-03",
+"description": "",
+"via": "Poudre School District",
+"direct": true,
+"source": "Employer sites",
+"apply_url": "https://psdschools.schoolspring.com/?jobid=6009044&utm_source=scoutandtell&utm_medium=jobboard",
+"last_seen": "2026-12-04",
+"first_seen": "2026-12-04"
+},
+{
+"id": "9f92b5311d57",
+"title": "Coach-Head Middle School Softball Coach-Boltz Middle School",
+"company": "Poudre School District",
+"town": "Fort Collins",
+"type": "",
+"category": "Education & Childcare",
+"pay": "",
+"pay_sort": 0,
+"posted": "2026-12-03",
+"description": "",
+"via": "Poudre School District",
+"direct": true,
+"source": "Employer sites",
+"apply_url": "https://psdschools.schoolspring.com/?jobid=6009000&utm_source=scoutandtell&utm_medium=jobboard",
+"last_seen": "2026-12-04",
+"first_seen": "2026-12-04"
+},
+{
+"id": "e31d812fc58f",
+"title": "Coach-Head Middle School Girls Soccer-Boltz Middle School",
+"company": "Poudre School District",
+"town": "Fort Collins",
+"type": "",
+"category": "Education & Childcare",
+"pay": "",
+"pay_sort": 0,
+"posted": "2026-12-03",
+"description": "",
+"via": "Poudre School District",
+"direct": true,
+"source": "Employer sites",
+"apply_url": "https://psdschools.schoolspring.com/?jobid=6009060&utm_source=scoutandtell&utm_medium=jobboard",
+"last_seen": "2026-12-04",
+"first_seen": "2026-12-04"
+},
+{
+"id": "d5069549f08e",
+"title": "Coach-Head Middle School Boys Golf-Boltz Middle School",
+"company": "Poudre School District",
+"town": "Fort Collins",
+"type": "",
+"category": "Education & Childcare",
+"pay": "",
+"pay_sort": 0,
+"posted": "2026-12-03",
+"description": "",
+"via": "Poudre School District",
+"direct": true,
+"source": "Employer sites",
+"apply_url": "https://psdschools.schoolspring.com/?jobid=6009028&utm_source=scoutandtell&utm_medium=jobboard",
+"last_seen": "2026-12-04",
+"first_seen": "2026-12-04"
+},
+{
+"id": "4906efcc7fd2",
+"title": "Coach-Assistant Middle School Unified Basketball-Boltz Middle School",
+"company": "Poudre School District",
+"town": "Fort Collins",
+"type": "",
+"category": "Education & Childcare",
+"pay": "",
+"pay_sort": 0,
+"posted": "2026-12-03",
+"description": "",
+"via": "Poudre School District",
+"direct": true,
+"source": "Employer sites",
+"apply_url": "https://psdschools.schoolspring.com/?jobid=6009052&utm_source=scoutandtell&utm_medium=jobboard",
+"last_seen": "2026-12-04",
+"first_seen": "2026-12-04"
+},
+{
+"id": "06fa5904ef13",
+"title": "Coach-Assistant Middle School Softball-Boltz Middle School",
+"company": "Poudre School District",
+"town": "Fort Collins",
+"type": "",
+"category": "Education & Childcare",
+"pay": "",
+"pay_sort": 0,
+"posted": "2026-12-03",
+"description": "",
+"via": "Poudre School District",
+"direct": true,
+"source": "Employer sites",
+"apply_url": "https://psdschools.schoolspring.com/?jobid=6009003&utm_source=scoutandtell&utm_medium=jobboard",
+"last_seen": "2026-12-04",
+"first_seen": "2026-12-04"
+},
+{
+"id": "4806644cf01c",
+"title": "Coach-Assistant Middle School Girls Basketball-Blevins Middle School",
+"company": "Poudre School District",
+"town": "Fort Collins",
+"type": "",
+"category": "Education & Childcare",
+"pay": "",
+"pay_sort": 0,
+"posted": "2026-12-03",
+"description": "",
+"via": "Poudre School District",
+"direct": true,
+"source": "Employer sites",
+"apply_url": "https://psdschools.schoolspring.com/?jobid=5981380&utm_source=scoutandtell&utm_medium=jobboard",
+"last_seen": "2026-12-04",
+"first_seen": "2026-12-04"
+},
+{
+"id": "8e473248e36d",
+"title": "Coach-Assistant Middle School Coed Track-Boltz Middle School",
+"company": "Poudre School District",
+"town": "Fort Collins",
+"type": "",
+"category": "Education & Childcare",
+"pay": "",
+"pay_sort": 0,
+"posted": "2026-12-03",
+"description": "",
+"via": "Poudre School District",
+"direct": true,
+"source": "Employer sites",
+"apply_url": "https://psdschools.schoolspring.com/?jobid=6009036&utm_source=scoutandtell&utm_medium=jobboard",
+"last_seen": "2026-12-04",
+"first_seen": "2026-12-04"
+},
+{
+"id": "5814039742f1",
+"title": "Coach-Assistant High School Boys Volleyball-Fossil Ridge High School",
+"company": "Poudre School District",
+"town": "Fort Collins",
+"type": "",
+"category": "Education & Childcare",
+"pay": "",
+"pay_sort": 0,
+"posted": "2026-12-03",
+"description": "",
+"via": "Poudre School District",
+"direct": true,
+"source": "Employer sites",
+"apply_url": "https://psdschools.schoolspring.com/?jobid=6008813&utm_source=scoutandtell&utm_medium=jobboard",
+"last_seen": "2026-12-04",
+"first_seen": "2026-12-04"
+},
+{
+"id": "317e1b86a90a",
+"title": "Coach-Assistant Girls Middle School Soccer-Boltz Middle School",
+"company": "Poudre School District",
+"town": "Fort Collins",
+"type": "",
+"category": "Education & Childcare",
+"pay": "",
+"pay_sort": 0,
+"posted": "2026-12-03",
+"description": "",
+"via": "Poudre School District",
+"direct": true,
+"source": "Employer sites",
+"apply_url": "https://psdschools.schoolspring.com/?jobid=6009072&utm_source=scoutandtell&utm_medium=jobboard",
+"last_seen": "2026-12-04",
+"first_seen": "2026-12-04"
 },
 {
 "id": "58e5c0a7d14a",
@@ -423,6 +639,42 @@
 "first_seen": "2026-12-03"
 },
 {
+"title": "Calibration Technician (Level I or II) First Shift M-F",
+"company": "Woodward",
+"town": "Fort Collins",
+"type": "Full time",
+"category": "Trades & Construction",
+"pay": "",
+"pay_sort": 0,
+"posted": "2026-12-03",
+"description": "Woodward is committed to creating a great workplace for all team members. Our company and its members are committed to acting with integrity, being respectful and accountable to one another, and staying humble and driven, while maintaining the highest professional and ethical standards. We are steadfastly committed to attracting the best talent across our communities creating a rewarding workplace. Together we are fulfilling our purpose to design and deliver energy control solutions our partners count on to power a clean future. Woodward supports our members’ wellbeing and regularly…",
+"apply_url": "https://woodward.wd5.myworkdayjobs.com/woodward/job/Fort-Collins---Lincoln-Campus/Calibration-Technician--Level-I-or-II--First-Shift-M-F_JR114642?utm_source=scoutandtell&utm_medium=jobboard",
+"id": "34b90ff03bff",
+"via": "Woodward",
+"direct": true,
+"source": "Employer sites",
+"last_seen": "2026-12-04",
+"first_seen": "2026-12-04"
+},
+{
+"title": "CNC Machinist (Weekend Day Shift)",
+"company": "Woodward",
+"town": "Fort Collins",
+"type": "Full time",
+"category": "Office & Admin",
+"pay": "$25–$31/hr",
+"pay_sort": 64480.0,
+"posted": "2026-12-03",
+"description": "Woodward is committed to creating a great workplace for all team members. Our company and its members are committed to acting with integrity, being respectful and accountable to one another, and staying humble and driven, while maintaining the highest professional and ethical standards. We are steadfastly committed to attracting the best talent across our communities, creating a rewarding workplace. Together we are fulfilling our purpose to design and deliver energy control solutions our partners count on to power a clean future. Woodward supports our members’ wellbeing and regularly…",
+"apply_url": "https://woodward.wd5.myworkdayjobs.com/woodward/job/Fort-Collins---Lincoln-Campus/CNC-Machinist--Weekend-Day-Shift-_JR114820?utm_source=scoutandtell&utm_medium=jobboard",
+"id": "e8d225ebfa6e",
+"via": "Woodward",
+"direct": true,
+"source": "Employer sites",
+"last_seen": "2026-12-04",
+"first_seen": "2026-12-04"
+},
+{
 "id": "eaa2b361021d",
 "title": "Business Assistant/Front Office",
 "company": "Endodontic Specialists of Northern Colorado",
@@ -439,6 +691,78 @@
 "source": "Google Jobs",
 "last_seen": "2026-12-03",
 "first_seen": "2026-12-03"
+},
+{
+"id": "ae2128f8a702",
+"title": "2026-27 School Office Manager Elementary-Beattie Elementary School",
+"company": "Poudre School District",
+"town": "Fort Collins",
+"type": "",
+"category": "Education & Childcare",
+"pay": "",
+"pay_sort": 0,
+"posted": "2026-12-03",
+"description": "",
+"via": "Poudre School District",
+"direct": true,
+"source": "Employer sites",
+"apply_url": "https://psdschools.schoolspring.com/?jobid=6009274&utm_source=scoutandtell&utm_medium=jobboard",
+"last_seen": "2026-12-04",
+"first_seen": "2026-12-04"
+},
+{
+"id": "1ede3760cff4",
+"title": "2026-27 Paraprofessional II Special Education-Fort Collins High School",
+"company": "Poudre School District",
+"town": "Fort Collins",
+"type": "",
+"category": "Education & Childcare",
+"pay": "",
+"pay_sort": 0,
+"posted": "2026-12-03",
+"description": "",
+"via": "Poudre School District",
+"direct": true,
+"source": "Employer sites",
+"apply_url": "https://psdschools.schoolspring.com/?jobid=6009013&utm_source=scoutandtell&utm_medium=jobboard",
+"last_seen": "2026-12-04",
+"first_seen": "2026-12-04"
+},
+{
+"id": "eb4774c5a0ef",
+"title": "2026-27 Integrated Services Center-Based Floating Support-Webber Middle School",
+"company": "Poudre School District",
+"town": "Fort Collins",
+"type": "",
+"category": "Education & Childcare",
+"pay": "",
+"pay_sort": 0,
+"posted": "2026-12-03",
+"description": "",
+"via": "Poudre School District",
+"direct": true,
+"source": "Employer sites",
+"apply_url": "https://psdschools.schoolspring.com/?jobid=5997516&utm_source=scoutandtell&utm_medium=jobboard",
+"last_seen": "2026-12-04",
+"first_seen": "2026-12-04"
+},
+{
+"id": "0c75eae7a80e",
+"title": "2026-27 Health Technician-Bethke Elementary School",
+"company": "Poudre School District",
+"town": "Timnath",
+"type": "",
+"category": "Healthcare",
+"pay": "",
+"pay_sort": 0,
+"posted": "2026-12-03",
+"description": "",
+"via": "Poudre School District",
+"direct": true,
+"source": "Employer sites",
+"apply_url": "https://psdschools.schoolspring.com/?jobid=6009100&utm_source=scoutandtell&utm_medium=jobboard",
+"last_seen": "2026-12-04",
+"first_seen": "2026-12-04"
 },
 {
 "id": "5381b2e749be",
@@ -491,7 +815,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://fcgov.csod.com/ux/ats/careersite/12/home/requisition/8710?c=fcgov&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-12-03",
+"last_seen": "2026-12-04",
 "first_seen": "2026-12-03"
 },
 {
@@ -581,7 +905,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://fcgov.csod.com/ux/ats/careersite/12/home/requisition/8719?c=fcgov&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-12-03",
+"last_seen": "2026-12-04",
 "first_seen": "2026-12-03"
 },
 {
@@ -653,7 +977,7 @@
 "via": "Aims Community College",
 "direct": true,
 "source": "Employer sites",
-"last_seen": "2026-12-03",
+"last_seen": "2026-12-04",
 "first_seen": "2026-12-03"
 },
 {
@@ -671,7 +995,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://psdschools.schoolspring.com/?jobid=6008096&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-12-03",
+"last_seen": "2026-12-04",
 "first_seen": "2026-12-03"
 },
 {
@@ -689,7 +1013,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://psdschools.schoolspring.com/?jobid=6008141&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-12-03",
+"last_seen": "2026-12-04",
 "first_seen": "2026-12-03"
 },
 {
@@ -707,7 +1031,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://psdschools.schoolspring.com/?jobid=5976404&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-12-03",
+"last_seen": "2026-12-04",
 "first_seen": "2026-12-03"
 },
 {
@@ -923,7 +1247,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://fcgov.csod.com/ux/ats/careersite/12/home/requisition/8716?c=fcgov&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-12-03",
+"last_seen": "2026-12-04",
 "first_seen": "2026-12-02"
 },
 {
@@ -963,6 +1287,24 @@
 "first_seen": "2026-12-01"
 },
 {
+"id": "b4c770b62ff1",
+"title": "Patient Specialist",
+"company": "Sunrise Community Health",
+"town": "Loveland",
+"type": "Full time",
+"category": "Healthcare",
+"pay": "$19.11–$25.29/hr",
+"pay_sort": 52603.2,
+"posted": "2026-12-01",
+"description": "",
+"via": "Sunrise Community Health",
+"direct": true,
+"source": "Employer sites",
+"apply_url": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=a70b4e51-0f48-41f7-bde6-f9a90b335781&ccId=19000101_000001&lang=en_US&jobId=971234&utm_source=scoutandtell&utm_medium=jobboard",
+"last_seen": "2026-12-04",
+"first_seen": "2026-12-04"
+},
+{
 "id": "1221d8274e27",
 "title": "PACKAGING OPERATOR",
 "company": "Odell Brewing",
@@ -977,7 +1319,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=d30b7861-ea36-4a20-9426-8f090e74d18a&ccId=19000101_000001&lang=en_US&jobId=600943&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-12-03",
+"last_seen": "2026-12-04",
 "first_seen": "2026-12-02"
 },
 {
@@ -1103,7 +1445,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://psdschools.schoolspring.com/?jobid=5996245&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-12-03",
+"last_seen": "2026-12-04",
 "first_seen": "2026-12-02"
 },
 {
@@ -1157,7 +1499,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://www.applitrack.com/greeley/onlineapp/default.aspx?AppliTrackJobId=16193&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-12-03",
+"last_seen": "2026-12-04",
 "first_seen": "2026-12-02"
 },
 {
@@ -1535,7 +1877,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://psdschools.schoolspring.com/?jobid=6006458&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-12-03",
+"last_seen": "2026-12-04",
 "first_seen": "2026-12-02"
 },
 {
@@ -1555,6 +1897,24 @@
 "apply_url": "https://psdschools.schoolspring.com/?jobid=5982946&utm_source=scoutandtell&utm_medium=jobboard",
 "last_seen": "2026-12-03",
 "first_seen": "2026-12-02"
+},
+{
+"id": "c7afc4c92acd",
+"title": "Coach-Assistant High School Coed Track-Timnath Middle/High School",
+"company": "Poudre School District",
+"town": "Fort Collins",
+"type": "",
+"category": "Education & Childcare",
+"pay": "",
+"pay_sort": 0,
+"posted": "2026-12-01",
+"description": "",
+"via": "Poudre School District",
+"direct": true,
+"source": "Employer sites",
+"apply_url": "https://psdschools.schoolspring.com/?jobid=5982946&utm_source=scoutandtell&utm_medium=jobboard",
+"last_seen": "2026-12-04",
+"first_seen": "2026-12-04"
 },
 {
 "title": "Client Care Coordinator",
@@ -1625,7 +1985,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://www.applitrack.com/greeley/onlineapp/default.aspx?AppliTrackJobId=16160&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-12-03",
+"last_seen": "2026-12-04",
 "first_seen": "2026-12-02"
 },
 {
@@ -1715,7 +2075,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://psdschools.schoolspring.com/?jobid=6006322&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-12-03",
+"last_seen": "2026-12-04",
 "first_seen": "2026-12-02"
 },
 {
@@ -1733,7 +2093,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://psdschools.schoolspring.com/?jobid=5984715&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-12-03",
+"last_seen": "2026-12-04",
 "first_seen": "2026-12-02"
 },
 {
@@ -1751,7 +2111,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://psdschools.schoolspring.com/?jobid=5982889&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-12-03",
+"last_seen": "2026-12-04",
 "first_seen": "2026-12-02"
 },
 {
@@ -1769,7 +2129,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://psdschools.schoolspring.com/?jobid=6006333&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-12-03",
+"last_seen": "2026-12-04",
 "first_seen": "2026-12-02"
 },
 {
@@ -1787,7 +2147,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://psdschools.schoolspring.com/?jobid=6006309&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-12-03",
+"last_seen": "2026-12-04",
 "first_seen": "2026-12-02"
 },
 {
@@ -1805,7 +2165,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://psdschools.schoolspring.com/?jobid=5991323&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-12-03",
+"last_seen": "2026-12-04",
 "first_seen": "2026-12-02"
 },
 {
@@ -1823,7 +2183,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://psdschools.schoolspring.com/?jobid=6005936&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-12-03",
+"last_seen": "2026-12-04",
 "first_seen": "2026-12-02"
 },
 {
@@ -1913,7 +2273,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://fcgov.csod.com/ux/ats/careersite/12/home/requisition/8713?c=fcgov&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-12-03",
+"last_seen": "2026-12-04",
 "first_seen": "2026-12-02"
 },
 {
@@ -2057,7 +2417,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://fcgov.csod.com/ux/ats/careersite/12/home/requisition/8689?c=fcgov&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-12-03",
+"last_seen": "2026-12-04",
 "first_seen": "2026-12-01"
 },
 {
@@ -2093,7 +2453,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://fcgov.csod.com/ux/ats/careersite/12/home/requisition/8714?c=fcgov&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-12-03",
+"last_seen": "2026-12-04",
 "first_seen": "2026-12-01"
 },
 {
@@ -2255,7 +2615,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://psdschools.schoolspring.com/?jobid=6004384&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-12-03",
+"last_seen": "2026-12-04",
 "first_seen": "2026-12-01"
 },
 {
@@ -4757,7 +5117,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=a70b4e51-0f48-41f7-bde6-f9a90b335781&ccId=19000101_000001&lang=en_US&jobId=970074&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-12-03",
+"last_seen": "2026-12-04",
 "first_seen": "2026-12-03"
 },
 {
@@ -5279,7 +5639,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://fcgov.csod.com/ux/ats/careersite/12/home/requisition/8708?c=fcgov&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-12-03",
+"last_seen": "2026-12-04",
 "first_seen": "2026-12-01"
 },
 {
@@ -5387,7 +5747,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://fcgov.csod.com/ux/ats/careersite/12/home/requisition/8705?c=fcgov&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-12-03",
+"last_seen": "2026-12-04",
 "first_seen": "2026-11-25"
 },
 {
@@ -5603,7 +5963,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://jobs.smartrecruiters.com/SaludFamilyHealthCenters/744000164372669?utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-12-03",
+"last_seen": "2026-12-04",
 "first_seen": "2026-11-24"
 },
 {
@@ -5621,7 +5981,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://fcgov.csod.com/ux/ats/careersite/12/home/requisition/8709?c=fcgov&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-12-03",
+"last_seen": "2026-12-04",
 "first_seen": "2026-11-25"
 },
 {
@@ -5801,7 +6161,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://fcgov.csod.com/ux/ats/careersite/12/home/requisition/8703?c=fcgov&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-12-03",
+"last_seen": "2026-12-04",
 "first_seen": "2026-11-24"
 },
 {
@@ -5837,7 +6197,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://www.applitrack.com/greeley/onlineapp/default.aspx?AppliTrackJobId=16186&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-12-03",
+"last_seen": "2026-12-04",
 "first_seen": "2026-11-24"
 },
 {
@@ -5855,7 +6215,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://www.applitrack.com/greeley/onlineapp/default.aspx?AppliTrackJobId=16185&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-12-03",
+"last_seen": "2026-12-04",
 "first_seen": "2026-11-24"
 },
 {
@@ -5893,24 +6253,6 @@
 "source": "Google Jobs",
 "last_seen": "2026-11-30",
 "first_seen": "2026-11-30"
-},
-{
-"id": "bc247034d9fc",
-"title": "Sr Coordinator, Communications",
-"company": "City of Fort Collins",
-"town": "Fort Collins",
-"type": "",
-"category": "Office & Admin",
-"pay": "",
-"pay_sort": 0,
-"posted": "2026-11-23",
-"description": "Job Summary The Sr Communications Coordinator position works with department staff and clients to support the delivery of internal and external marketing, advertising and public awareness campaigns, communications plans, policies and procedures for various City departments. This position encompasses a broad scope of duties including curating, writing, and editing written and visual content for online platforms and social media (Facebook, Twitter/X, Instagram and NextDoor), news releases, e-newsletters, web pages, reports and presentations, as well as print media print media (posters…",
-"via": "City of Fort Collins",
-"direct": true,
-"source": "Employer sites",
-"apply_url": "https://fcgov.csod.com/ux/ats/careersite/12/home/requisition/8707?c=fcgov&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-12-01",
-"first_seen": "2026-11-24"
 },
 {
 "id": "9138eff4230d",
@@ -6305,7 +6647,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://psdschools.schoolspring.com/?jobid=6000222&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-12-03",
+"last_seen": "2026-12-04",
 "first_seen": "2026-11-23"
 },
 {
@@ -6449,7 +6791,7 @@
 "via": "Woodward",
 "direct": true,
 "source": "Employer sites",
-"last_seen": "2026-12-02",
+"last_seen": "2026-12-04",
 "first_seen": "2026-11-24"
 },
 {
@@ -6539,7 +6881,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://psdschools.schoolspring.com/?jobid=5911338&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-12-03",
+"last_seen": "2026-12-04",
 "first_seen": "2026-11-24"
 },
 {
@@ -6557,7 +6899,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://psdschools.schoolspring.com/?jobid=5982972&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-12-03",
+"last_seen": "2026-12-04",
 "first_seen": "2026-11-24"
 },
 {
@@ -6611,7 +6953,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://psdschools.schoolspring.com/?jobid=5996229&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-12-03",
+"last_seen": "2026-12-04",
 "first_seen": "2026-11-23"
 },
 {
@@ -6629,7 +6971,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://psdschools.schoolspring.com/?jobid=6001482&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-12-03",
+"last_seen": "2026-12-04",
 "first_seen": "2026-11-24"
 },
 {
@@ -6647,7 +6989,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://psdschools.schoolspring.com/?jobid=6001470&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-12-03",
+"last_seen": "2026-12-04",
 "first_seen": "2026-11-24"
 },
 {
@@ -7583,7 +7925,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://unco.csod.com/ux/ats/careersite/1/home/requisition/1123?c=unco&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-12-03",
+"last_seen": "2026-12-04",
 "first_seen": "2026-11-20"
 },
 {
@@ -7727,7 +8069,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://psdschools.schoolspring.com/?jobid=5960861&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-12-03",
+"last_seen": "2026-12-04",
 "first_seen": "2026-11-21"
 },
 {
@@ -7763,7 +8105,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://www.applitrack.com/greeley/onlineapp/default.aspx?AppliTrackJobId=16184&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-12-03",
+"last_seen": "2026-12-04",
 "first_seen": "2026-11-21"
 },
 {
@@ -7943,7 +8285,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://www.applitrack.com/greeley/onlineapp/default.aspx?AppliTrackJobId=16182&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-12-03",
+"last_seen": "2026-12-04",
 "first_seen": "2026-12-01"
 },
 {
@@ -8033,7 +8375,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://psdschools.schoolspring.com/?jobid=5981374&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-12-03",
+"last_seen": "2026-12-04",
 "first_seen": "2026-11-20"
 },
 {
@@ -8051,7 +8393,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://psdschools.schoolspring.com/?jobid=5981366&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-12-03",
+"last_seen": "2026-12-04",
 "first_seen": "2026-11-20"
 },
 {
@@ -8141,7 +8483,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://psdschools.schoolspring.com/?jobid=5999070&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-12-03",
+"last_seen": "2026-12-04",
 "first_seen": "2026-11-20"
 },
 {
@@ -8267,7 +8609,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=efc2917c-9851-47b5-9929-8d0a710b4ca2&ccId=19000101_000001&lang=en_US&jobId=588600&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-12-03",
+"last_seen": "2026-12-04",
 "first_seen": "2026-11-20"
 },
 {
@@ -8289,24 +8631,6 @@
 "first_seen": "2026-11-23"
 },
 {
-"id": "437173bd847c",
-"title": "Child Nutrition Team Member-Webber Middle School",
-"company": "Poudre School District",
-"town": "Fort Collins",
-"type": "",
-"category": "Education & Childcare",
-"pay": "",
-"pay_sort": 0,
-"posted": "2026-11-18",
-"description": "",
-"via": "Poudre School District",
-"direct": true,
-"source": "Employer sites",
-"apply_url": "https://psdschools.schoolspring.com/?jobid=5997645&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-12-01",
-"first_seen": "2026-11-20"
-},
-{
 "id": "67547c1ce6fb",
 "title": "COLORADO | Full-Time Key Carrier | Wellington",
 "company": "Bomgaars Supply Inc.",
@@ -8325,42 +8649,6 @@
 "first_seen": "2026-11-20"
 },
 {
-"id": "b4df7eebc479",
-"title": "2026-27 Paraprofessional II Special Education-Affective Needs (AN)-Linton Elementary School",
-"company": "Poudre School District",
-"town": "Fort Collins",
-"type": "",
-"category": "Education & Childcare",
-"pay": "",
-"pay_sort": 0,
-"posted": "2026-11-18",
-"description": "",
-"via": "Poudre School District",
-"direct": true,
-"source": "Employer sites",
-"apply_url": "https://psdschools.schoolspring.com/?jobid=5997496&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-12-01",
-"first_seen": "2026-11-20"
-},
-{
-"id": "7186fbf7543d",
-"title": "2026-27 Paraprofessional I/II-Multi Categorical & Center Based Autism (CBA)-Preston Middle School",
-"company": "Poudre School District",
-"town": "Fort Collins",
-"type": "",
-"category": "Education & Childcare",
-"pay": "",
-"pay_sort": 0,
-"posted": "2026-11-18",
-"description": "",
-"via": "Poudre School District",
-"direct": true,
-"source": "Employer sites",
-"apply_url": "https://psdschools.schoolspring.com/?jobid=5997586&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-12-01",
-"first_seen": "2026-11-20"
-},
-{
 "id": "d79a0af9248b",
 "title": "Special Education Assistant (IFL), Franklin Middle School",
 "company": "Greeley-Evans School District 6",
@@ -8375,7 +8663,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://www.applitrack.com/greeley/onlineapp/default.aspx?AppliTrackJobId=16179&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-12-03",
+"last_seen": "2026-12-04",
 "first_seen": "2026-11-20"
 },
 {
@@ -8393,7 +8681,7 @@
 "via": "Woodward",
 "direct": true,
 "source": "Employer sites",
-"last_seen": "2026-12-02",
+"last_seen": "2026-12-04",
 "first_seen": "2026-11-20"
 },
 {
@@ -8447,7 +8735,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://www.applitrack.com/greeley/onlineapp/default.aspx?AppliTrackJobId=16181&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-12-03",
+"last_seen": "2026-12-04",
 "first_seen": "2026-11-20"
 },
 {
@@ -8465,7 +8753,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=efc2917c-9851-47b5-9929-8d0a710b4ca2&ccId=19000101_000001&lang=en_US&jobId=594351&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-12-03",
+"last_seen": "2026-12-04",
 "first_seen": "2026-11-20"
 },
 {
@@ -8483,7 +8771,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://www.applitrack.com/greeley/onlineapp/default.aspx?AppliTrackJobId=16180&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-12-03",
+"last_seen": "2026-12-04",
 "first_seen": "2026-11-20"
 },
 {
@@ -8591,7 +8879,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://psdschools.schoolspring.com/?jobid=5979848&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-12-03",
+"last_seen": "2026-12-04",
 "first_seen": "2026-11-20"
 },
 {
@@ -8609,7 +8897,7 @@
 "via": "Woodward",
 "direct": true,
 "source": "Employer sites",
-"last_seen": "2026-12-02",
+"last_seen": "2026-12-04",
 "first_seen": "2026-11-20"
 },
 {
@@ -8663,7 +8951,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://www.applitrack.com/greeley/onlineapp/default.aspx?AppliTrackJobId=16187&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-12-03",
+"last_seen": "2026-12-04",
 "first_seen": "2026-11-20"
 },
 {
@@ -8753,7 +9041,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://fcgov.csod.com/ux/ats/careersite/12/home/requisition/8697?c=fcgov&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-12-03",
+"last_seen": "2026-12-04",
 "first_seen": "2026-11-20"
 },
 {
@@ -8771,7 +9059,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://fcgov.csod.com/ux/ats/careersite/12/home/requisition/8698?c=fcgov&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-12-03",
+"last_seen": "2026-12-04",
 "first_seen": "2026-11-20"
 },
 {
@@ -8789,7 +9077,7 @@
 "via": "Woodward",
 "direct": true,
 "source": "Employer sites",
-"last_seen": "2026-12-02",
+"last_seen": "2026-12-04",
 "first_seen": "2026-11-20"
 },
 {
@@ -8807,7 +9095,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=a70b4e51-0f48-41f7-bde6-f9a90b335781&ccId=19000101_000001&lang=en_US&jobId=970938&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-12-03",
+"last_seen": "2026-12-04",
 "first_seen": "2026-11-20"
 },
 {
@@ -8825,7 +9113,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://www.applitrack.com/greeley/onlineapp/default.aspx?AppliTrackJobId=16167&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-12-03",
+"last_seen": "2026-12-04",
 "first_seen": "2026-11-20"
 },
 {
@@ -8843,7 +9131,7 @@
 "via": "Woodward",
 "direct": true,
 "source": "Employer sites",
-"last_seen": "2026-12-02",
+"last_seen": "2026-12-04",
 "first_seen": "2026-11-20"
 },
 {
@@ -8879,7 +9167,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://psdschools.schoolspring.com/?jobid=5972478&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-12-03",
+"last_seen": "2026-12-04",
 "first_seen": "2026-11-20"
 },
 {
@@ -8897,7 +9185,7 @@
 "via": "Aims Community College",
 "direct": true,
 "source": "Employer sites",
-"last_seen": "2026-12-03",
+"last_seen": "2026-12-04",
 "first_seen": "2026-12-03"
 },
 {
@@ -8915,7 +9203,7 @@
 "via": "Aims Community College",
 "direct": true,
 "source": "Employer sites",
-"last_seen": "2026-12-03",
+"last_seen": "2026-12-04",
 "first_seen": "2026-12-03"
 },
 {
@@ -8933,26 +9221,8 @@
 "via": "Aims Community College",
 "direct": true,
 "source": "Employer sites",
-"last_seen": "2026-12-03",
+"last_seen": "2026-12-04",
 "first_seen": "2026-12-03"
-},
-{
-"id": "a13c9c486f1a",
-"title": "Coach-Assistant Middle School Wrestling-Wellington Middle/High School",
-"company": "Poudre School District",
-"town": "Wellington",
-"type": "",
-"category": "Education & Childcare",
-"pay": "",
-"pay_sort": 0,
-"posted": "2026-11-11",
-"description": "",
-"via": "Poudre School District",
-"direct": true,
-"source": "Employer sites",
-"apply_url": "https://psdschools.schoolspring.com/?jobid=5989725&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-12-01",
-"first_seen": "2026-11-20"
 },
 {
 "id": "99ef5ca550e3",
@@ -8969,7 +9239,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=efc2917c-9851-47b5-9929-8d0a710b4ca2&ccId=19000101_000001&lang=en_US&jobId=599355&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-12-03",
+"last_seen": "2026-12-04",
 "first_seen": "2026-11-20"
 },
 {
@@ -9005,25 +9275,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://psdschools.schoolspring.com/?jobid=5969688&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-12-03",
-"first_seen": "2026-11-20"
-},
-{
-"id": "e15d0995f3db",
-"title": "2026-27 Nurse-Long Term Substitute-Student Services Department",
-"company": "Poudre School District",
-"town": "Fort Collins",
-"type": "",
-"category": "Healthcare",
-"pay": "",
-"pay_sort": 0,
-"posted": "2026-11-11",
-"description": "",
-"via": "Poudre School District",
-"direct": true,
-"source": "Employer sites",
-"apply_url": "https://psdschools.schoolspring.com/?jobid=5989935&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-12-01",
+"last_seen": "2026-12-04",
 "first_seen": "2026-11-20"
 },
 {
@@ -9041,7 +9293,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://www.applitrack.com/greeley/onlineapp/default.aspx?AppliTrackJobId=16170&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-12-03",
+"last_seen": "2026-12-04",
 "first_seen": "2026-11-20"
 },
 {
@@ -9059,7 +9311,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://www.applitrack.com/greeley/onlineapp/default.aspx?AppliTrackJobId=16169&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-12-03",
+"last_seen": "2026-12-04",
 "first_seen": "2026-11-20"
 },
 {
@@ -9095,7 +9347,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://psdschools.schoolspring.com/?jobid=5826080&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-12-03",
+"last_seen": "2026-12-04",
 "first_seen": "2026-11-20"
 },
 {
@@ -9113,7 +9365,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://unco.csod.com/ux/ats/careersite/1/home/requisition/1116?c=unco&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-12-03",
+"last_seen": "2026-12-04",
 "first_seen": "2026-11-20"
 },
 {
@@ -9149,7 +9401,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://www.applitrack.com/greeley/onlineapp/default.aspx?AppliTrackJobId=16168&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-12-03",
+"last_seen": "2026-12-04",
 "first_seen": "2026-11-20"
 },
 {
@@ -9167,7 +9419,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://www.applitrack.com/greeley/onlineapp/default.aspx?AppliTrackJobId=16165&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-12-03",
+"last_seen": "2026-12-04",
 "first_seen": "2026-11-20"
 },
 {
@@ -9185,7 +9437,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://unco.csod.com/ux/ats/careersite/1/home/requisition/1112?c=unco&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-12-03",
+"last_seen": "2026-12-04",
 "first_seen": "2026-11-20"
 },
 {
@@ -9203,7 +9455,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://unco.csod.com/ux/ats/careersite/1/home/requisition/1119?c=unco&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-12-03",
+"last_seen": "2026-12-04",
 "first_seen": "2026-11-20"
 },
 {
@@ -9221,7 +9473,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://psdschools.schoolspring.com/?jobid=5928516&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-12-03",
+"last_seen": "2026-12-04",
 "first_seen": "2026-11-20"
 },
 {
@@ -9275,7 +9527,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=a70b4e51-0f48-41f7-bde6-f9a90b335781&ccId=19000101_000001&lang=en_US&jobId=970760&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-12-03",
+"last_seen": "2026-12-04",
 "first_seen": "2026-11-20"
 },
 {
@@ -9311,7 +9563,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://unco.csod.com/ux/ats/careersite/1/home/requisition/1117?c=unco&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-12-03",
+"last_seen": "2026-12-04",
 "first_seen": "2026-11-20"
 },
 {
@@ -9329,7 +9581,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://www.applitrack.com/greeley/onlineapp/default.aspx?AppliTrackJobId=16164&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-12-03",
+"last_seen": "2026-12-04",
 "first_seen": "2026-11-20"
 },
 {
@@ -9347,7 +9599,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://psdschools.schoolspring.com/?jobid=5497752&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-12-03",
+"last_seen": "2026-12-04",
 "first_seen": "2026-11-20"
 },
 {
@@ -9365,7 +9617,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://psdschools.schoolspring.com/?jobid=5986041&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-12-03",
+"last_seen": "2026-12-04",
 "first_seen": "2026-11-20"
 },
 {
@@ -9383,7 +9635,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://psdschools.schoolspring.com/?jobid=5954813&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-12-03",
+"last_seen": "2026-12-04",
 "first_seen": "2026-11-20"
 },
 {
@@ -9401,7 +9653,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://www.applitrack.com/greeley/onlineapp/default.aspx?AppliTrackJobId=16163&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-12-03",
+"last_seen": "2026-12-04",
 "first_seen": "2026-11-20"
 },
 {
@@ -9473,26 +9725,8 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://www.applitrack.com/greeley/onlineapp/default.aspx?AppliTrackJobId=16162&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-12-03",
+"last_seen": "2026-12-04",
 "first_seen": "2026-12-02"
-},
-{
-"id": "410fd6fcc075",
-"title": "Head Girls Volleyball Coach (Fall 2027), Greeley Central High School",
-"company": "Greeley-Evans School District 6",
-"town": "Greeley",
-"type": "",
-"category": "Education & Childcare",
-"pay": "",
-"pay_sort": 0,
-"posted": "2026-11-05",
-"description": "",
-"via": "Greeley-Evans School District 6",
-"direct": true,
-"source": "Employer sites",
-"apply_url": "https://www.applitrack.com/greeley/onlineapp/default.aspx?AppliTrackJobId=16162&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-12-01",
-"first_seen": "2026-11-20"
 },
 {
 "id": "5eae0cb079da",
@@ -9509,7 +9743,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://www.applitrack.com/greeley/onlineapp/default.aspx?AppliTrackJobId=16161&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-12-03",
+"last_seen": "2026-12-04",
 "first_seen": "2026-11-20"
 },
 {
@@ -9527,7 +9761,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://fcgov.csod.com/ux/ats/careersite/12/home/requisition/7980?c=fcgov&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-12-03",
+"last_seen": "2026-12-04",
 "first_seen": "2026-11-20"
 },
 {
@@ -9581,7 +9815,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://psdschools.schoolspring.com/?jobid=5972415&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-12-03",
+"last_seen": "2026-12-04",
 "first_seen": "2026-11-20"
 },
 {
@@ -9599,7 +9833,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=efc2917c-9851-47b5-9929-8d0a710b4ca2&ccId=19000101_000001&lang=en_US&jobId=490069&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-12-03",
+"last_seen": "2026-12-04",
 "first_seen": "2026-11-20"
 },
 {
@@ -9653,7 +9887,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=efc2917c-9851-47b5-9929-8d0a710b4ca2&ccId=19000101_000001&lang=en_US&jobId=596203&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-12-03",
+"last_seen": "2026-12-04",
 "first_seen": "2026-11-20"
 },
 {
@@ -9671,7 +9905,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://jobs.smartrecruiters.com/SaludFamilyHealthCenters/744000164407439?utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-12-03",
+"last_seen": "2026-12-04",
 "first_seen": "2026-11-20"
 },
 {
@@ -9707,7 +9941,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://psdschools.schoolspring.com/?jobid=5751706&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-12-03",
+"last_seen": "2026-12-04",
 "first_seen": "2026-11-20"
 },
 {
@@ -9779,7 +10013,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=a70b4e51-0f48-41f7-bde6-f9a90b335781&ccId=19000101_000001&lang=en_US&jobId=970539&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-12-03",
+"last_seen": "2026-12-04",
 "first_seen": "2026-11-20"
 },
 {
@@ -9797,7 +10031,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://psdschools.schoolspring.com/?jobid=5979668&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-12-03",
+"last_seen": "2026-12-04",
 "first_seen": "2026-11-20"
 },
 {
@@ -9815,7 +10049,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=a70b4e51-0f48-41f7-bde6-f9a90b335781&ccId=19000101_000001&lang=en_US&jobId=970527&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-12-03",
+"last_seen": "2026-12-04",
 "first_seen": "2026-11-20"
 },
 {
@@ -9833,7 +10067,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=a70b4e51-0f48-41f7-bde6-f9a90b335781&ccId=19000101_000001&lang=en_US&jobId=970533&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-12-03",
+"last_seen": "2026-12-04",
 "first_seen": "2026-11-20"
 },
 {
@@ -9851,7 +10085,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=a70b4e51-0f48-41f7-bde6-f9a90b335781&ccId=19000101_000001&lang=en_US&jobId=970531&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-12-03",
+"last_seen": "2026-12-04",
 "first_seen": "2026-11-20"
 },
 {
@@ -9869,7 +10103,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=a70b4e51-0f48-41f7-bde6-f9a90b335781&ccId=19000101_000001&lang=en_US&jobId=970534&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-12-03",
+"last_seen": "2026-12-04",
 "first_seen": "2026-11-20"
 },
 {
@@ -9887,7 +10121,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=a70b4e51-0f48-41f7-bde6-f9a90b335781&ccId=19000101_000001&lang=en_US&jobId=970529&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-12-03",
+"last_seen": "2026-12-04",
 "first_seen": "2026-11-20"
 },
 {
@@ -9905,7 +10139,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=a70b4e51-0f48-41f7-bde6-f9a90b335781&ccId=19000101_000001&lang=en_US&jobId=970248&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-12-03",
+"last_seen": "2026-12-04",
 "first_seen": "2026-11-20"
 },
 {
@@ -9923,7 +10157,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://www.applitrack.com/greeley/onlineapp/default.aspx?AppliTrackJobId=16157&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-12-03",
+"last_seen": "2026-12-04",
 "first_seen": "2026-11-20"
 },
 {
@@ -9941,7 +10175,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://psdschools.schoolspring.com/?jobid=5948683&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-12-03",
+"last_seen": "2026-12-04",
 "first_seen": "2026-11-20"
 },
 {
@@ -9959,7 +10193,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://jobs.smartrecruiters.com/SaludFamilyHealthCenters/744000164399219?utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-12-03",
+"last_seen": "2026-12-04",
 "first_seen": "2026-11-20"
 },
 {
@@ -9977,7 +10211,7 @@
 "via": "Woodward",
 "direct": true,
 "source": "Employer sites",
-"last_seen": "2026-12-02",
+"last_seen": "2026-12-04",
 "first_seen": "2026-11-20"
 },
 {
@@ -9995,7 +10229,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://jobs.smartrecruiters.com/SaludFamilyHealthCenters/744000164381299?utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-12-03",
+"last_seen": "2026-12-04",
 "first_seen": "2026-11-20"
 },
 {
@@ -10013,7 +10247,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://www.applitrack.com/greeley/onlineapp/default.aspx?AppliTrackJobId=16154&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-12-03",
+"last_seen": "2026-12-04",
 "first_seen": "2026-11-20"
 },
 {
@@ -10031,7 +10265,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://jobs.smartrecruiters.com/SaludFamilyHealthCenters/744000164387359?utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-12-03",
+"last_seen": "2026-12-04",
 "first_seen": "2026-11-20"
 },
 {
@@ -10049,7 +10283,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://www.applitrack.com/greeley/onlineapp/default.aspx?AppliTrackJobId=16156&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-12-03",
+"last_seen": "2026-12-04",
 "first_seen": "2026-11-20"
 },
 {
@@ -10067,7 +10301,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://www.applitrack.com/greeley/onlineapp/default.aspx?AppliTrackJobId=16155&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-12-03",
+"last_seen": "2026-12-04",
 "first_seen": "2026-11-20"
 },
 {
@@ -10085,7 +10319,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://psdschools.schoolspring.com/?jobid=5976674&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-12-03",
+"last_seen": "2026-12-04",
 "first_seen": "2026-11-20"
 },
 {
@@ -10103,7 +10337,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=efc2917c-9851-47b5-9929-8d0a710b4ca2&ccId=19000101_000001&lang=en_US&jobId=599859&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-12-03",
+"last_seen": "2026-12-04",
 "first_seen": "2026-11-20"
 },
 {
@@ -10121,7 +10355,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://psdschools.schoolspring.com/?jobid=5960856&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-12-03",
+"last_seen": "2026-12-04",
 "first_seen": "2026-11-20"
 },
 {
@@ -10139,7 +10373,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://psdschools.schoolspring.com/?jobid=5975411&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-12-03",
+"last_seen": "2026-12-04",
 "first_seen": "2026-11-24"
 },
 {
@@ -10193,7 +10427,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://www.applitrack.com/greeley/onlineapp/default.aspx?AppliTrackJobId=16152&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-12-03",
+"last_seen": "2026-12-04",
 "first_seen": "2026-11-20"
 },
 {
@@ -10229,7 +10463,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://www.applitrack.com/greeley/onlineapp/default.aspx?AppliTrackJobId=16150&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-12-03",
+"last_seen": "2026-12-04",
 "first_seen": "2026-11-20"
 },
 {
@@ -10247,7 +10481,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://psdschools.schoolspring.com/?jobid=5895695&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-12-03",
+"last_seen": "2026-12-04",
 "first_seen": "2026-11-20"
 },
 {
@@ -10265,7 +10499,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=a70b4e51-0f48-41f7-bde6-f9a90b335781&ccId=19000101_000001&lang=en_US&jobId=970235&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-12-03",
+"last_seen": "2026-12-04",
 "first_seen": "2026-11-20"
 },
 {
@@ -10283,7 +10517,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=a70b4e51-0f48-41f7-bde6-f9a90b335781&ccId=19000101_000001&lang=en_US&jobId=970234&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-12-03",
+"last_seen": "2026-12-04",
 "first_seen": "2026-11-20"
 },
 {
@@ -10301,7 +10535,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://www.applitrack.com/greeley/onlineapp/default.aspx?AppliTrackJobId=16151&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-12-03",
+"last_seen": "2026-12-04",
 "first_seen": "2026-11-20"
 },
 {
@@ -10319,7 +10553,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://unco.csod.com/ux/ats/careersite/1/home/requisition/1103?c=unco&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-12-03",
+"last_seen": "2026-12-04",
 "first_seen": "2026-11-20"
 },
 {
@@ -10337,7 +10571,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://psdschools.schoolspring.com/?jobid=5885746&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-12-03",
+"last_seen": "2026-12-04",
 "first_seen": "2026-11-20"
 },
 {
@@ -10355,7 +10589,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://unco.csod.com/ux/ats/careersite/1/home/requisition/1109?c=unco&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-12-03",
+"last_seen": "2026-12-04",
 "first_seen": "2026-11-20"
 },
 {
@@ -10391,7 +10625,7 @@
 "via": "Woodward",
 "direct": true,
 "source": "Employer sites",
-"last_seen": "2026-12-02",
+"last_seen": "2026-12-04",
 "first_seen": "2026-11-20"
 },
 {
@@ -10409,7 +10643,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://unco.csod.com/ux/ats/careersite/1/home/requisition/1107?c=unco&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-12-03",
+"last_seen": "2026-12-04",
 "first_seen": "2026-11-20"
 },
 {
@@ -10445,7 +10679,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://www.applitrack.com/greeley/onlineapp/default.aspx?AppliTrackJobId=16147&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-12-03",
+"last_seen": "2026-12-04",
 "first_seen": "2026-11-20"
 },
 {
@@ -10463,7 +10697,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://unco.csod.com/ux/ats/careersite/1/home/requisition/1105?c=unco&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-12-03",
+"last_seen": "2026-12-04",
 "first_seen": "2026-11-20"
 },
 {
@@ -10499,7 +10733,7 @@
 "via": "Woodward",
 "direct": true,
 "source": "Employer sites",
-"last_seen": "2026-12-02",
+"last_seen": "2026-12-04",
 "first_seen": "2026-11-20"
 },
 {
@@ -10517,7 +10751,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://psdschools.schoolspring.com/?jobid=5889006&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-12-03",
+"last_seen": "2026-12-04",
 "first_seen": "2026-11-20"
 },
 {
@@ -10535,7 +10769,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://www.applitrack.com/greeley/onlineapp/default.aspx?AppliTrackJobId=16145&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-12-03",
+"last_seen": "2026-12-04",
 "first_seen": "2026-11-20"
 },
 {
@@ -10553,7 +10787,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://www.applitrack.com/greeley/onlineapp/default.aspx?AppliTrackJobId=16146&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-12-03",
+"last_seen": "2026-12-04",
 "first_seen": "2026-12-01"
 },
 {
@@ -10571,7 +10805,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://unco.csod.com/ux/ats/careersite/1/home/requisition/1106?c=unco&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-12-03",
+"last_seen": "2026-12-04",
 "first_seen": "2026-11-20"
 },
 {
@@ -10589,7 +10823,7 @@
 "via": "Aims Community College",
 "direct": true,
 "source": "Employer sites",
-"last_seen": "2026-12-03",
+"last_seen": "2026-12-04",
 "first_seen": "2026-12-03"
 },
 {
@@ -10607,8 +10841,26 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://www.applitrack.com/greeley/onlineapp/default.aspx?AppliTrackJobId=16140&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-12-03",
+"last_seen": "2026-12-04",
 "first_seen": "2026-11-20"
+},
+{
+"id": "8dcd7debd731",
+"title": "Coach-Assistant Middle School Boys Basketball-Lesher Middle School",
+"company": "Poudre School District",
+"town": "Fort Collins",
+"type": "",
+"category": "Education & Childcare",
+"pay": "",
+"pay_sort": 0,
+"posted": "2026-10-16",
+"description": "",
+"via": "Poudre School District",
+"direct": true,
+"source": "Employer sites",
+"apply_url": "https://psdschools.schoolspring.com/?jobid=5905086&utm_source=scoutandtell&utm_medium=jobboard",
+"last_seen": "2026-12-04",
+"first_seen": "2026-12-04"
 },
 {
 "id": "1e81338ad377",
@@ -10661,7 +10913,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=a70b4e51-0f48-41f7-bde6-f9a90b335781&ccId=19000101_000001&lang=en_US&jobId=969908&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-12-03",
+"last_seen": "2026-12-04",
 "first_seen": "2026-11-20"
 },
 {
@@ -10679,7 +10931,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://www.applitrack.com/greeley/onlineapp/default.aspx?AppliTrackJobId=16138&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-12-03",
+"last_seen": "2026-12-04",
 "first_seen": "2026-11-20"
 },
 {
@@ -10697,7 +10949,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=efc2917c-9851-47b5-9929-8d0a710b4ca2&ccId=19000101_000001&lang=en_US&jobId=599353&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-12-03",
+"last_seen": "2026-12-04",
 "first_seen": "2026-11-20"
 },
 {
@@ -10715,7 +10967,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://www.applitrack.com/greeley/onlineapp/default.aspx?AppliTrackJobId=16136&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-12-03",
+"last_seen": "2026-12-04",
 "first_seen": "2026-11-28"
 },
 {
@@ -10733,7 +10985,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://psdschools.schoolspring.com/?jobid=5909864&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-12-03",
+"last_seen": "2026-12-04",
 "first_seen": "2026-11-20"
 },
 {
@@ -10751,7 +11003,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://psdschools.schoolspring.com/?jobid=5900723&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-12-03",
+"last_seen": "2026-12-04",
 "first_seen": "2026-11-20"
 },
 {
@@ -10769,7 +11021,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=efc2917c-9851-47b5-9929-8d0a710b4ca2&ccId=19000101_000001&lang=en_US&jobId=599306&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-12-03",
+"last_seen": "2026-12-04",
 "first_seen": "2026-11-20"
 },
 {
@@ -10787,7 +11039,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=efc2917c-9851-47b5-9929-8d0a710b4ca2&ccId=19000101_000001&lang=en_US&jobId=597652&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-12-03",
+"last_seen": "2026-12-04",
 "first_seen": "2026-11-20"
 },
 {
@@ -10805,7 +11057,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://www.applitrack.com/greeley/onlineapp/default.aspx?AppliTrackJobId=16134&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-12-03",
+"last_seen": "2026-12-04",
 "first_seen": "2026-11-24"
 },
 {
@@ -10823,7 +11075,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=efc2917c-9851-47b5-9929-8d0a710b4ca2&ccId=19000101_000001&lang=en_US&jobId=576361&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-12-03",
+"last_seen": "2026-12-04",
 "first_seen": "2026-11-20"
 },
 {
@@ -10841,7 +11093,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://fcgov.csod.com/ux/ats/careersite/12/home/requisition/8207?c=fcgov&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-12-03",
+"last_seen": "2026-12-04",
 "first_seen": "2026-11-20"
 },
 {
@@ -10877,7 +11129,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=efc2917c-9851-47b5-9929-8d0a710b4ca2&ccId=19000101_000001&lang=en_US&jobId=595733&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-12-03",
+"last_seen": "2026-12-04",
 "first_seen": "2026-11-20"
 },
 {
@@ -10895,7 +11147,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://www.applitrack.com/greeley/onlineapp/default.aspx?AppliTrackJobId=16132&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-12-03",
+"last_seen": "2026-12-04",
 "first_seen": "2026-11-20"
 },
 {
@@ -10913,26 +11165,8 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://www.applitrack.com/greeley/onlineapp/default.aspx?AppliTrackJobId=16133&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-12-03",
+"last_seen": "2026-12-04",
 "first_seen": "2026-11-29"
-},
-{
-"id": "ce94420903a9",
-"title": "Assistant Wrestling Coach, James Madison STEAM Academy'); document.write('",
-"company": "Greeley-Evans School District 6",
-"town": "Greeley",
-"type": "",
-"category": "Office & Admin",
-"pay": "",
-"pay_sort": 0,
-"posted": "2026-10-06",
-"description": "",
-"via": "Greeley-Evans School District 6",
-"direct": true,
-"source": "Employer sites",
-"apply_url": "https://www.applitrack.com/greeley/onlineapp/default.aspx?AppliTrackJobId=16130&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-12-01",
-"first_seen": "2026-11-28"
 },
 {
 "id": "3596fac0045a",
@@ -10949,7 +11183,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://www.applitrack.com/greeley/onlineapp/default.aspx?AppliTrackJobId=16130&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-12-03",
+"last_seen": "2026-12-04",
 "first_seen": "2026-11-20"
 },
 {
@@ -10967,7 +11201,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://unco.csod.com/ux/ats/careersite/1/home/requisition/1102?c=unco&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-12-03",
+"last_seen": "2026-12-04",
 "first_seen": "2026-11-20"
 },
 {
@@ -10985,7 +11219,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://unco.csod.com/ux/ats/careersite/1/home/requisition/1101?c=unco&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-12-03",
+"last_seen": "2026-12-04",
 "first_seen": "2026-11-20"
 },
 {
@@ -11003,7 +11237,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://www.applitrack.com/greeley/onlineapp/default.aspx?AppliTrackJobId=16125&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-12-03",
+"last_seen": "2026-12-04",
 "first_seen": "2026-11-20"
 },
 {
@@ -11021,7 +11255,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://www.applitrack.com/greeley/onlineapp/default.aspx?AppliTrackJobId=16118&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-12-03",
+"last_seen": "2026-12-04",
 "first_seen": "2026-11-20"
 },
 {
@@ -11057,7 +11291,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://psdschools.schoolspring.com/?jobid=5928520&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-12-03",
+"last_seen": "2026-12-04",
 "first_seen": "2026-11-20"
 },
 {
@@ -11075,7 +11309,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://www.applitrack.com/greeley/onlineapp/default.aspx?AppliTrackJobId=16121&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-12-03",
+"last_seen": "2026-12-04",
 "first_seen": "2026-11-20"
 },
 {
@@ -11111,7 +11345,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://www.applitrack.com/greeley/onlineapp/default.aspx?AppliTrackJobId=16124&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-12-03",
+"last_seen": "2026-12-04",
 "first_seen": "2026-11-20"
 },
 {
@@ -11147,7 +11381,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://www.applitrack.com/greeley/onlineapp/default.aspx?AppliTrackJobId=16111&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-12-03",
+"last_seen": "2026-12-04",
 "first_seen": "2026-11-20"
 },
 {
@@ -11165,7 +11399,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://unco.csod.com/ux/ats/careersite/1/home/requisition/1098?c=unco&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-12-03",
+"last_seen": "2026-12-04",
 "first_seen": "2026-11-20"
 },
 {
@@ -11183,7 +11417,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://www.applitrack.com/greeley/onlineapp/default.aspx?AppliTrackJobId=16112&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-12-03",
+"last_seen": "2026-12-04",
 "first_seen": "2026-11-20"
 },
 {
@@ -11201,7 +11435,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://unco.csod.com/ux/ats/careersite/1/home/requisition/1100?c=unco&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-12-03",
+"last_seen": "2026-12-04",
 "first_seen": "2026-11-20"
 },
 {
@@ -11219,7 +11453,7 @@
 "via": "Aims Community College",
 "direct": true,
 "source": "Employer sites",
-"last_seen": "2026-12-03",
+"last_seen": "2026-12-04",
 "first_seen": "2026-12-03"
 },
 {
@@ -11255,7 +11489,7 @@
 "via": "Aims Community College",
 "direct": true,
 "source": "Employer sites",
-"last_seen": "2026-12-03",
+"last_seen": "2026-12-04",
 "first_seen": "2026-12-03"
 },
 {
@@ -11273,7 +11507,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://www.applitrack.com/greeley/onlineapp/default.aspx?AppliTrackJobId=16108&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-12-03",
+"last_seen": "2026-12-04",
 "first_seen": "2026-11-20"
 },
 {
@@ -11291,7 +11525,7 @@
 "via": "Aims Community College",
 "direct": true,
 "source": "Employer sites",
-"last_seen": "2026-12-03",
+"last_seen": "2026-12-04",
 "first_seen": "2026-12-03"
 },
 {
@@ -11309,7 +11543,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://psdschools.schoolspring.com/?jobid=5941871&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-12-03",
+"last_seen": "2026-12-04",
 "first_seen": "2026-11-20"
 },
 {
@@ -11327,7 +11561,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=efc2917c-9851-47b5-9929-8d0a710b4ca2&ccId=19000101_000001&lang=en_US&jobId=598715&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-12-03",
+"last_seen": "2026-12-04",
 "first_seen": "2026-11-24"
 },
 {
@@ -11345,7 +11579,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://www.applitrack.com/greeley/onlineapp/default.aspx?AppliTrackJobId=16106&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-12-03",
+"last_seen": "2026-12-04",
 "first_seen": "2026-11-20"
 },
 {
@@ -11363,7 +11597,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://www.applitrack.com/greeley/onlineapp/default.aspx?AppliTrackJobId=16101&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-12-03",
+"last_seen": "2026-12-04",
 "first_seen": "2026-11-20"
 },
 {
@@ -11381,7 +11615,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://www.applitrack.com/greeley/onlineapp/default.aspx?AppliTrackJobId=16102&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-12-03",
+"last_seen": "2026-12-04",
 "first_seen": "2026-11-20"
 },
 {
@@ -11399,7 +11633,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://unco.csod.com/ux/ats/careersite/1/home/requisition/1092?c=unco&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-12-03",
+"last_seen": "2026-12-04",
 "first_seen": "2026-11-20"
 },
 {
@@ -11417,25 +11651,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://unco.csod.com/ux/ats/careersite/1/home/requisition/1093?c=unco&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-12-03",
-"first_seen": "2026-11-20"
-},
-{
-"id": "ca8d25cf6658",
-"title": "Assistant Wrestling Coach, Franklin Middle School",
-"company": "Greeley-Evans School District 6",
-"town": "Greeley",
-"type": "",
-"category": "Education & Childcare",
-"pay": "",
-"pay_sort": 0,
-"posted": "2026-09-17",
-"description": "",
-"via": "Greeley-Evans School District 6",
-"direct": true,
-"source": "Employer sites",
-"apply_url": "https://www.applitrack.com/greeley/onlineapp/default.aspx?AppliTrackJobId=16099&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-12-01",
+"last_seen": "2026-12-04",
 "first_seen": "2026-11-20"
 },
 {
@@ -11453,7 +11669,7 @@
 "via": "Aims Community College",
 "direct": true,
 "source": "Employer sites",
-"last_seen": "2026-12-03",
+"last_seen": "2026-12-04",
 "first_seen": "2026-12-03"
 },
 {
@@ -11471,7 +11687,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://www.applitrack.com/greeley/onlineapp/default.aspx?AppliTrackJobId=16095&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-12-03",
+"last_seen": "2026-12-04",
 "first_seen": "2026-11-20"
 },
 {
@@ -11489,7 +11705,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://unco.csod.com/ux/ats/careersite/1/home/requisition/1086?c=unco&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-12-03",
+"last_seen": "2026-12-04",
 "first_seen": "2026-11-20"
 },
 {
@@ -11507,7 +11723,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://www.applitrack.com/greeley/onlineapp/default.aspx?AppliTrackJobId=16093&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-12-03",
+"last_seen": "2026-12-04",
 "first_seen": "2026-11-20"
 },
 {
@@ -11525,7 +11741,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://unco.csod.com/ux/ats/careersite/1/home/requisition/1088?c=unco&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-12-03",
+"last_seen": "2026-12-04",
 "first_seen": "2026-11-20"
 },
 {
@@ -11543,7 +11759,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://unco.csod.com/ux/ats/careersite/1/home/requisition/1087?c=unco&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-12-03",
+"last_seen": "2026-12-04",
 "first_seen": "2026-11-20"
 },
 {
@@ -11561,7 +11777,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://psdschools.schoolspring.com/?jobid=5747646&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-12-03",
+"last_seen": "2026-12-04",
 "first_seen": "2026-11-20"
 },
 {
@@ -11579,7 +11795,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://www.applitrack.com/greeley/onlineapp/default.aspx?AppliTrackJobId=16092&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-12-03",
+"last_seen": "2026-12-04",
 "first_seen": "2026-12-03"
 },
 {
@@ -11615,7 +11831,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://www.applitrack.com/greeley/onlineapp/default.aspx?AppliTrackJobId=16088&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-12-03",
+"last_seen": "2026-12-04",
 "first_seen": "2026-11-20"
 },
 {
@@ -11651,7 +11867,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://www.applitrack.com/greeley/onlineapp/default.aspx?AppliTrackJobId=16089&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-12-03",
+"last_seen": "2026-12-04",
 "first_seen": "2026-11-20"
 },
 {
@@ -11669,25 +11885,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://www.applitrack.com/greeley/onlineapp/default.aspx?AppliTrackJobId=16085&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-12-03",
-"first_seen": "2026-11-20"
-},
-{
-"id": "abb068efcaf6",
-"title": "Special Education Assistant, James Madison STEAM Academy",
-"company": "Greeley-Evans School District 6",
-"town": "Greeley",
-"type": "",
-"category": "Education & Childcare",
-"pay": "",
-"pay_sort": 0,
-"posted": "2026-09-01",
-"description": "",
-"via": "Greeley-Evans School District 6",
-"direct": true,
-"source": "Employer sites",
-"apply_url": "https://www.applitrack.com/greeley/onlineapp/default.aspx?AppliTrackJobId=16082&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-12-01",
+"last_seen": "2026-12-04",
 "first_seen": "2026-11-20"
 },
 {
@@ -11709,6 +11907,24 @@
 "first_seen": "2026-11-20"
 },
 {
+"id": "d466cc793183",
+"title": "2026-27 Crossing Guard-Timnath Middle/High School",
+"company": "Poudre School District",
+"town": "Fort Collins",
+"type": "",
+"category": "Education & Childcare",
+"pay": "",
+"pay_sort": 0,
+"posted": "2026-09-01",
+"description": "",
+"via": "Poudre School District",
+"direct": true,
+"source": "Employer sites",
+"apply_url": "https://psdschools.schoolspring.com/?jobid=5900905&utm_source=scoutandtell&utm_medium=jobboard",
+"last_seen": "2026-12-04",
+"first_seen": "2026-12-04"
+},
+{
 "id": "3171e47fa65d",
 "title": "2026-27 Crossing Guard-Preston Middle School",
 "company": "Poudre School District",
@@ -11723,7 +11939,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://psdschools.schoolspring.com/?jobid=5876676&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-12-03",
+"last_seen": "2026-12-04",
 "first_seen": "2026-11-20"
 },
 {
@@ -11741,7 +11957,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://psdschools.schoolspring.com/?jobid=5913529&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-12-03",
+"last_seen": "2026-12-04",
 "first_seen": "2026-11-20"
 },
 {
@@ -11759,25 +11975,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://www.applitrack.com/greeley/onlineapp/default.aspx?AppliTrackJobId=16078&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-12-03",
-"first_seen": "2026-11-20"
-},
-{
-"id": "533b5f206fa1",
-"title": "21st Century After School Teacher (Primary Grades, 2 positions), Maplewood Elementary School",
-"company": "Greeley-Evans School District 6",
-"town": "Greeley",
-"type": "",
-"category": "Education & Childcare",
-"pay": "",
-"pay_sort": 0,
-"posted": "2026-08-31",
-"description": "",
-"via": "Greeley-Evans School District 6",
-"direct": true,
-"source": "Employer sites",
-"apply_url": "https://www.applitrack.com/greeley/onlineapp/default.aspx?AppliTrackJobId=16079&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-12-01",
+"last_seen": "2026-12-04",
 "first_seen": "2026-11-20"
 },
 {
@@ -11795,7 +11993,7 @@
 "via": "Aims Community College",
 "direct": true,
 "source": "Employer sites",
-"last_seen": "2026-12-03",
+"last_seen": "2026-12-04",
 "first_seen": "2026-12-03"
 },
 {
@@ -11813,7 +12011,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://unco.csod.com/ux/ats/careersite/1/home/requisition/1078?c=unco&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-12-03",
+"last_seen": "2026-12-04",
 "first_seen": "2026-11-20"
 },
 {
@@ -11831,7 +12029,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://unco.csod.com/ux/ats/careersite/1/home/requisition/1075?c=unco&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-12-03",
+"last_seen": "2026-12-04",
 "first_seen": "2026-11-20"
 },
 {
@@ -11849,7 +12047,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://www.applitrack.com/greeley/onlineapp/default.aspx?AppliTrackJobId=16069&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-12-03",
+"last_seen": "2026-12-04",
 "first_seen": "2026-11-20"
 },
 {
@@ -11921,7 +12119,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://unco.csod.com/ux/ats/careersite/1/home/requisition/1073?c=unco&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-12-03",
+"last_seen": "2026-12-04",
 "first_seen": "2026-11-20"
 },
 {
@@ -11939,7 +12137,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://psdschools.schoolspring.com/?jobid=5895185&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-12-03",
+"last_seen": "2026-12-04",
 "first_seen": "2026-11-20"
 },
 {
@@ -11957,7 +12155,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://psdschools.schoolspring.com/?jobid=5892234&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-12-03",
+"last_seen": "2026-12-04",
 "first_seen": "2026-11-20"
 },
 {
@@ -11975,7 +12173,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://psdschools.schoolspring.com/?jobid=5885629&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-12-03",
+"last_seen": "2026-12-04",
 "first_seen": "2026-11-20"
 },
 {
@@ -11993,7 +12191,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://www.applitrack.com/greeley/onlineapp/default.aspx?AppliTrackJobId=16041&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-12-03",
+"last_seen": "2026-12-04",
 "first_seen": "2026-11-20"
 },
 {
@@ -12011,7 +12209,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://psdschools.schoolspring.com/?jobid=5881503&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-12-03",
+"last_seen": "2026-12-04",
 "first_seen": "2026-11-20"
 },
 {
@@ -12029,7 +12227,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://psdschools.schoolspring.com/?jobid=5877877&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-12-03",
+"last_seen": "2026-12-04",
 "first_seen": "2026-11-20"
 },
 {
@@ -12047,7 +12245,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://unco.csod.com/ux/ats/careersite/1/home/requisition/1064?c=unco&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-12-03",
+"last_seen": "2026-12-04",
 "first_seen": "2026-11-20"
 },
 {
@@ -12065,7 +12263,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://unco.csod.com/ux/ats/careersite/1/home/requisition/1061?c=unco&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-12-03",
+"last_seen": "2026-12-04",
 "first_seen": "2026-11-20"
 },
 {
@@ -12083,7 +12281,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://www.applitrack.com/greeley/onlineapp/default.aspx?AppliTrackJobId=16030&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-12-03",
+"last_seen": "2026-12-04",
 "first_seen": "2026-11-20"
 },
 {
@@ -12101,7 +12299,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://unco.csod.com/ux/ats/careersite/1/home/requisition/1058?c=unco&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-12-03",
+"last_seen": "2026-12-04",
 "first_seen": "2026-11-20"
 },
 {
@@ -12119,7 +12317,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://www.applitrack.com/greeley/onlineapp/default.aspx?AppliTrackJobId=16027&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-12-03",
+"last_seen": "2026-12-04",
 "first_seen": "2026-11-20"
 },
 {
@@ -12137,7 +12335,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://www.applitrack.com/greeley/onlineapp/default.aspx?AppliTrackJobId=16026&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-12-03",
+"last_seen": "2026-12-04",
 "first_seen": "2026-11-20"
 },
 {
@@ -12155,7 +12353,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://www.applitrack.com/greeley/onlineapp/default.aspx?AppliTrackJobId=16011&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-12-03",
+"last_seen": "2026-12-04",
 "first_seen": "2026-11-20"
 },
 {
@@ -12173,7 +12371,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://unco.csod.com/ux/ats/careersite/1/home/requisition/936?c=unco&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-12-03",
+"last_seen": "2026-12-04",
 "first_seen": "2026-11-20"
 },
 {
@@ -12209,7 +12407,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://psdschools.schoolspring.com/?jobid=5835203&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-12-03",
+"last_seen": "2026-12-04",
 "first_seen": "2026-11-20"
 },
 {
@@ -12245,7 +12443,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://www.applitrack.com/greeley/onlineapp/default.aspx?AppliTrackJobId=16190&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-12-03",
+"last_seen": "2026-12-04",
 "first_seen": "2026-12-01"
 },
 {
@@ -12263,7 +12461,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://www.applitrack.com/greeley/onlineapp/default.aspx?AppliTrackJobId=16191&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-12-03",
+"last_seen": "2026-12-04",
 "first_seen": "2026-12-01"
 },
 {
@@ -12281,7 +12479,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://unco.csod.com/ux/ats/careersite/1/home/requisition/1035?c=unco&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-12-03",
+"last_seen": "2026-12-04",
 "first_seen": "2026-11-20"
 },
 {
@@ -12317,7 +12515,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://unco.csod.com/ux/ats/careersite/1/home/requisition/1031?c=unco&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-12-03",
+"last_seen": "2026-12-04",
 "first_seen": "2026-11-20"
 },
 {
@@ -12335,7 +12533,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://unco.csod.com/ux/ats/careersite/1/home/requisition/978?c=unco&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-12-03",
+"last_seen": "2026-12-04",
 "first_seen": "2026-11-20"
 },
 {
@@ -12371,7 +12569,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://unco.csod.com/ux/ats/careersite/1/home/requisition/1018?c=unco&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-12-03",
+"last_seen": "2026-12-04",
 "first_seen": "2026-11-20"
 },
 {
@@ -12389,7 +12587,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://unco.csod.com/ux/ats/careersite/1/home/requisition/1001?c=unco&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-12-03",
+"last_seen": "2026-12-04",
 "first_seen": "2026-11-20"
 },
 {
@@ -12407,7 +12605,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://unco.csod.com/ux/ats/careersite/1/home/requisition/1006?c=unco&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-12-03",
+"last_seen": "2026-12-04",
 "first_seen": "2026-11-20"
 },
 {
@@ -12425,7 +12623,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://unco.csod.com/ux/ats/careersite/1/home/requisition/1007?c=unco&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-12-03",
+"last_seen": "2026-12-04",
 "first_seen": "2026-11-20"
 },
 {
@@ -12443,7 +12641,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://unco.csod.com/ux/ats/careersite/1/home/requisition/1004?c=unco&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-12-03",
+"last_seen": "2026-12-04",
 "first_seen": "2026-11-20"
 },
 {
@@ -12461,7 +12659,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://unco.csod.com/ux/ats/careersite/1/home/requisition/1005?c=unco&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-12-03",
+"last_seen": "2026-12-04",
 "first_seen": "2026-11-20"
 },
 {
@@ -12479,7 +12677,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://unco.csod.com/ux/ats/careersite/1/home/requisition/1009?c=unco&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-12-03",
+"last_seen": "2026-12-04",
 "first_seen": "2026-11-20"
 },
 {
@@ -12497,7 +12695,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://unco.csod.com/ux/ats/careersite/1/home/requisition/1008?c=unco&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-12-03",
+"last_seen": "2026-12-04",
 "first_seen": "2026-11-20"
 },
 {
@@ -12515,7 +12713,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://unco.csod.com/ux/ats/careersite/1/home/requisition/968?c=unco&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-12-03",
+"last_seen": "2026-12-04",
 "first_seen": "2026-11-20"
 },
 {
@@ -12533,7 +12731,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://unco.csod.com/ux/ats/careersite/1/home/requisition/969?c=unco&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-12-03",
+"last_seen": "2026-12-04",
 "first_seen": "2026-11-20"
 },
 {
@@ -12551,7 +12749,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://unco.csod.com/ux/ats/careersite/1/home/requisition/941?c=unco&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-12-03",
+"last_seen": "2026-12-04",
 "first_seen": "2026-11-20"
 },
 {
@@ -12569,7 +12767,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://unco.csod.com/ux/ats/careersite/1/home/requisition/1003?c=unco&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-12-03",
+"last_seen": "2026-12-04",
 "first_seen": "2026-11-20"
 },
 {
@@ -12587,7 +12785,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://unco.csod.com/ux/ats/careersite/1/home/requisition/990?c=unco&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-12-03",
+"last_seen": "2026-12-04",
 "first_seen": "2026-11-20"
 },
 {
@@ -12605,7 +12803,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://unco.csod.com/ux/ats/careersite/1/home/requisition/1002?c=unco&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-12-03",
+"last_seen": "2026-12-04",
 "first_seen": "2026-11-20"
 },
 {
@@ -12623,7 +12821,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://unco.csod.com/ux/ats/careersite/1/home/requisition/1010?c=unco&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-12-03",
+"last_seen": "2026-12-04",
 "first_seen": "2026-11-20"
 },
 {
@@ -12641,7 +12839,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://unco.csod.com/ux/ats/careersite/1/home/requisition/992?c=unco&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-12-03",
+"last_seen": "2026-12-04",
 "first_seen": "2026-11-20"
 },
 {
@@ -12659,7 +12857,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://unco.csod.com/ux/ats/careersite/1/home/requisition/937?c=unco&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-12-03",
+"last_seen": "2026-12-04",
 "first_seen": "2026-11-20"
 },
 {
@@ -12677,7 +12875,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://unco.csod.com/ux/ats/careersite/1/home/requisition/935?c=unco&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-12-03",
+"last_seen": "2026-12-04",
 "first_seen": "2026-11-20"
 },
 {
@@ -12695,7 +12893,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://unco.csod.com/ux/ats/careersite/1/home/requisition/970?c=unco&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-12-03",
+"last_seen": "2026-12-04",
 "first_seen": "2026-11-20"
 },
 {
@@ -12713,7 +12911,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://unco.csod.com/ux/ats/careersite/1/home/requisition/947?c=unco&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-12-03",
+"last_seen": "2026-12-04",
 "first_seen": "2026-11-20"
 },
 {
@@ -12731,7 +12929,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://unco.csod.com/ux/ats/careersite/1/home/requisition/958?c=unco&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-12-03",
+"last_seen": "2026-12-04",
 "first_seen": "2026-11-20"
 },
 {
@@ -12749,7 +12947,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://unco.csod.com/ux/ats/careersite/1/home/requisition/959?c=unco&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-12-03",
+"last_seen": "2026-12-04",
 "first_seen": "2026-11-20"
 },
 {
@@ -12767,7 +12965,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://unco.csod.com/ux/ats/careersite/1/home/requisition/960?c=unco&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-12-03",
+"last_seen": "2026-12-04",
 "first_seen": "2026-11-20"
 },
 {
@@ -12785,7 +12983,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://unco.csod.com/ux/ats/careersite/1/home/requisition/1016?c=unco&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-12-03",
+"last_seen": "2026-12-04",
 "first_seen": "2026-11-20"
 },
 {
@@ -12803,7 +13001,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://psdschools.schoolspring.com/?jobid=5756069&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-12-03",
+"last_seen": "2026-12-04",
 "first_seen": "2026-11-20"
 },
 {
@@ -12821,7 +13019,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://psdschools.schoolspring.com/?jobid=5756070&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-12-03",
+"last_seen": "2026-12-04",
 "first_seen": "2026-11-20"
 },
 {
@@ -12839,7 +13037,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://psdschools.schoolspring.com/?jobid=5756068&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-12-03",
+"last_seen": "2026-12-04",
 "first_seen": "2026-11-20"
 },
 {
@@ -12857,7 +13055,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://psdschools.schoolspring.com/?jobid=5756071&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-12-03",
+"last_seen": "2026-12-04",
 "first_seen": "2026-11-20"
 },
 {
@@ -12875,8 +13073,26 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://psdschools.schoolspring.com/?jobid=5756063&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-12-03",
+"last_seen": "2026-12-04",
 "first_seen": "2026-11-20"
+},
+{
+"title": "Manager, Engineering",
+"company": "Water Pik",
+"town": "Fort Collins",
+"type": "Full time",
+"category": "Office & Admin",
+"pay": "",
+"pay_sort": 0,
+"posted": "2026-06-01",
+"description": "A collective energy and ambition. A place where you can make a real difference. We’re a company that genuinely cares about our people, our products, our consumers and the environment. Our unique, informal culture champions courage, determination and collaboration. Knowing we have an open and supportive team means each of us has the freedom to take responsibility and ownership. We have a shared passion to work hard, innovate and push boundaries. United by the belief that when we strive for growth, anything is possible. While we might not be the largest company in our industry, we believe we…",
+"apply_url": "https://churchdwight.wd1.myworkdayjobs.com/waterpikcareers/job/USA-Fort-Collins-CO/Manager--Engineering_R2026-15058?utm_source=scoutandtell&utm_medium=jobboard",
+"id": "1a620ab6cde7",
+"via": "Water Pik",
+"direct": true,
+"source": "Employer sites",
+"last_seen": "2026-12-04",
+"first_seen": "2026-12-04"
 },
 {
 "id": "290c0d671268",
@@ -12893,7 +13109,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://unco.csod.com/ux/ats/careersite/1/home/requisition/999?c=unco&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-12-03",
+"last_seen": "2026-12-04",
 "first_seen": "2026-11-20"
 },
 {
@@ -12911,7 +13127,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://unco.csod.com/ux/ats/careersite/1/home/requisition/983?c=unco&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-12-03",
+"last_seen": "2026-12-04",
 "first_seen": "2026-11-20"
 },
 {
@@ -12929,7 +13145,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://unco.csod.com/ux/ats/careersite/1/home/requisition/961?c=unco&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-12-03",
+"last_seen": "2026-12-04",
 "first_seen": "2026-11-20"
 },
 {
@@ -12947,7 +13163,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://unco.csod.com/ux/ats/careersite/1/home/requisition/993?c=unco&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-12-03",
+"last_seen": "2026-12-04",
 "first_seen": "2026-11-20"
 },
 {
@@ -12965,7 +13181,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://unco.csod.com/ux/ats/careersite/1/home/requisition/963?c=unco&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-12-03",
+"last_seen": "2026-12-04",
 "first_seen": "2026-11-20"
 },
 {
@@ -12983,7 +13199,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://unco.csod.com/ux/ats/careersite/1/home/requisition/964?c=unco&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-12-03",
+"last_seen": "2026-12-04",
 "first_seen": "2026-11-20"
 },
 {
@@ -13001,7 +13217,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://unco.csod.com/ux/ats/careersite/1/home/requisition/945?c=unco&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-12-03",
+"last_seen": "2026-12-04",
 "first_seen": "2026-11-20"
 },
 {
@@ -13019,7 +13235,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://unco.csod.com/ux/ats/careersite/1/home/requisition/1000?c=unco&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-12-03",
+"last_seen": "2026-12-04",
 "first_seen": "2026-11-20"
 },
 {
@@ -13037,7 +13253,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://unco.csod.com/ux/ats/careersite/1/home/requisition/962?c=unco&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-12-03",
+"last_seen": "2026-12-04",
 "first_seen": "2026-11-20"
 },
 {
@@ -13055,7 +13271,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://unco.csod.com/ux/ats/careersite/1/home/requisition/998?c=unco&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-12-03",
+"last_seen": "2026-12-04",
 "first_seen": "2026-11-20"
 },
 {
@@ -13073,7 +13289,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://unco.csod.com/ux/ats/careersite/1/home/requisition/997?c=unco&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-12-03",
+"last_seen": "2026-12-04",
 "first_seen": "2026-11-20"
 },
 {
@@ -13091,7 +13307,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://unco.csod.com/ux/ats/careersite/1/home/requisition/989?c=unco&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-12-03",
+"last_seen": "2026-12-04",
 "first_seen": "2026-11-20"
 },
 {
@@ -13109,7 +13325,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://unco.csod.com/ux/ats/careersite/1/home/requisition/984?c=unco&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-12-03",
+"last_seen": "2026-12-04",
 "first_seen": "2026-11-20"
 },
 {
@@ -13127,7 +13343,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://unco.csod.com/ux/ats/careersite/1/home/requisition/991?c=unco&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-12-03",
+"last_seen": "2026-12-04",
 "first_seen": "2026-11-20"
 },
 {
@@ -13145,7 +13361,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://unco.csod.com/ux/ats/careersite/1/home/requisition/988?c=unco&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-12-03",
+"last_seen": "2026-12-04",
 "first_seen": "2026-11-20"
 },
 {
@@ -13163,7 +13379,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://unco.csod.com/ux/ats/careersite/1/home/requisition/944?c=unco&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-12-03",
+"last_seen": "2026-12-04",
 "first_seen": "2026-11-20"
 },
 {
@@ -13181,7 +13397,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://unco.csod.com/ux/ats/careersite/1/home/requisition/965?c=unco&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-12-03",
+"last_seen": "2026-12-04",
 "first_seen": "2026-11-20"
 },
 {
@@ -13199,7 +13415,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://unco.csod.com/ux/ats/careersite/1/home/requisition/981?c=unco&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-12-03",
+"last_seen": "2026-12-04",
 "first_seen": "2026-11-20"
 },
 {
@@ -13217,7 +13433,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://unco.csod.com/ux/ats/careersite/1/home/requisition/979?c=unco&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-12-03",
+"last_seen": "2026-12-04",
 "first_seen": "2026-11-20"
 },
 {
@@ -13235,7 +13451,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://unco.csod.com/ux/ats/careersite/1/home/requisition/980?c=unco&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-12-03",
+"last_seen": "2026-12-04",
 "first_seen": "2026-11-20"
 },
 {
@@ -13253,7 +13469,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://unco.csod.com/ux/ats/careersite/1/home/requisition/982?c=unco&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-12-03",
+"last_seen": "2026-12-04",
 "first_seen": "2026-11-20"
 },
 {
@@ -13271,7 +13487,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://unco.csod.com/ux/ats/careersite/1/home/requisition/986?c=unco&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-12-03",
+"last_seen": "2026-12-04",
 "first_seen": "2026-11-20"
 },
 {
@@ -13289,7 +13505,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://unco.csod.com/ux/ats/careersite/1/home/requisition/987?c=unco&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-12-03",
+"last_seen": "2026-12-04",
 "first_seen": "2026-11-20"
 },
 {
@@ -13307,7 +13523,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://unco.csod.com/ux/ats/careersite/1/home/requisition/994?c=unco&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-12-03",
+"last_seen": "2026-12-04",
 "first_seen": "2026-11-20"
 },
 {
@@ -13433,7 +13649,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://unco.csod.com/ux/ats/careersite/1/home/requisition/971?c=unco&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-12-03",
+"last_seen": "2026-12-04",
 "first_seen": "2026-11-20"
 },
 {
@@ -13487,7 +13703,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://www.applitrack.com/greeley/onlineapp/default.aspx?AppliTrackJobId=15736&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-12-03",
+"last_seen": "2026-12-04",
 "first_seen": "2026-11-20"
 },
 {
@@ -13505,7 +13721,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://psdschools.schoolspring.com/?jobid=5510742&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-12-03",
+"last_seen": "2026-12-04",
 "first_seen": "2026-11-20"
 },
 {
@@ -13523,7 +13739,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://psdschools.schoolspring.com/?jobid=5510732&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-12-03",
+"last_seen": "2026-12-04",
 "first_seen": "2026-11-20"
 },
 {
@@ -13541,7 +13757,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://psdschools.schoolspring.com/?jobid=5510685&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-12-03",
+"last_seen": "2026-12-04",
 "first_seen": "2026-11-20"
 },
 {
@@ -13559,7 +13775,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://www.applitrack.com/greeley/onlineapp/default.aspx?AppliTrackJobId=15323&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-12-03",
+"last_seen": "2026-12-04",
 "first_seen": "2026-11-20"
 },
 {
@@ -13577,7 +13793,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://unco.csod.com/ux/ats/careersite/1/home/requisition/655?c=unco&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-12-03",
+"last_seen": "2026-12-04",
 "first_seen": "2026-11-20"
 },
 {
@@ -13595,7 +13811,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://fcgov.csod.com/ux/ats/careersite/12/home/requisition/8002?c=fcgov&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-12-03",
+"last_seen": "2026-12-04",
 "first_seen": "2026-11-20"
 },
 {
@@ -13613,7 +13829,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://fcgov.csod.com/ux/ats/careersite/12/home/requisition/7826?c=fcgov&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-12-03",
+"last_seen": "2026-12-04",
 "first_seen": "2026-11-20"
 },
 {
@@ -13631,7 +13847,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://www.applitrack.com/greeley/onlineapp/default.aspx?AppliTrackJobId=14397&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-12-03",
+"last_seen": "2026-12-04",
 "first_seen": "2026-11-20"
 },
 {
@@ -13649,7 +13865,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://www.applitrack.com/greeley/onlineapp/default.aspx?AppliTrackJobId=14348&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-12-03",
+"last_seen": "2026-12-04",
 "first_seen": "2026-11-20"
 },
 {
@@ -13667,7 +13883,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://fcgov.csod.com/ux/ats/careersite/12/home/requisition/7491?c=fcgov&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-12-03",
+"last_seen": "2026-12-04",
 "first_seen": "2026-11-20"
 },
 {
@@ -13685,7 +13901,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://fcgov.csod.com/ux/ats/careersite/12/home/requisition/7493?c=fcgov&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-12-03",
+"last_seen": "2026-12-04",
 "first_seen": "2026-11-20"
 },
 {
@@ -13703,7 +13919,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://fcgov.csod.com/ux/ats/careersite/12/home/requisition/5832?c=fcgov&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-12-03",
+"last_seen": "2026-12-04",
 "first_seen": "2026-11-20"
 },
 {
@@ -13721,7 +13937,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://www.applitrack.com/greeley/onlineapp/default.aspx?AppliTrackJobId=11227&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-12-03",
+"last_seen": "2026-12-04",
 "first_seen": "2026-11-20"
 },
 {
@@ -13739,7 +13955,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://www.applitrack.com/greeley/onlineapp/default.aspx?AppliTrackJobId=10151&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-12-03",
+"last_seen": "2026-12-04",
 "first_seen": "2026-11-20"
 },
 {
@@ -13757,7 +13973,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://www.applitrack.com/greeley/onlineapp/default.aspx?AppliTrackJobId=7530&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-12-03",
+"last_seen": "2026-12-04",
 "first_seen": "2026-11-20"
 }
 ]
