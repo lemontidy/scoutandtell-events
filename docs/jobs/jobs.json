@@ -1,10 +1,10 @@
 {
-"updated": "2026-12-08T05:45-07:00",
+"updated": "2026-12-09T06:04-07:00",
 "sources": {
 "Employer sites": {
 "ok": true,
-"count": 658,
-"ran": "2026-12-08"
+"count": 652,
+"ran": "2026-12-09"
 },
 "Google Jobs": {
 "count": 170,
@@ -45,6 +45,294 @@
 ],
 "jobs": [
 {
+"id": "cdf18f8bd051",
+"title": "Registered Nurse (RN) – Residential - Days",
+"company": "SummitStone Health Partners",
+"town": "Fort Collins",
+"type": "Full time",
+"category": "Healthcare",
+"pay": "$36.47–$45.59/hr",
+"pay_sort": 94827.20000000001,
+"posted": "2026-12-09",
+"description": "",
+"via": "SummitStone Health Partners",
+"direct": true,
+"source": "Employer sites",
+"apply_url": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=efc2917c-9851-47b5-9929-8d0a710b4ca2&ccId=19000101_000001&lang=en_US&jobId=600917&utm_source=scoutandtell&utm_medium=jobboard",
+"last_seen": "2026-12-09",
+"first_seen": "2026-12-09"
+},
+{
+"id": "ef6465dbf7b3",
+"title": "Registered Nurse (RN) – Adolescent Behavioral Health",
+"company": "SummitStone Health Partners",
+"town": "Fort Collins",
+"type": "Full time",
+"category": "Healthcare",
+"pay": "$36.47–$45.59/hr",
+"pay_sort": 94827.20000000001,
+"posted": "2026-12-09",
+"description": "",
+"via": "SummitStone Health Partners",
+"direct": true,
+"source": "Employer sites",
+"apply_url": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=efc2917c-9851-47b5-9929-8d0a710b4ca2&ccId=19000101_000001&lang=en_US&jobId=600984&utm_source=scoutandtell&utm_medium=jobboard",
+"last_seen": "2026-12-09",
+"first_seen": "2026-12-09"
+},
+{
+"id": "d783c1a09c47",
+"title": "Technician I, Traffic Control (Traffic Control Supervisor)",
+"company": "City of Fort Collins",
+"town": "Fort Collins",
+"type": "Full time",
+"category": "Trades & Construction",
+"pay": "$26.44–$31.25/hr",
+"pay_sort": 65000.0,
+"posted": "2026-12-08",
+"description": "Job Summary Do you have your Traffic Control Supervisor Certification (TCS), or do you have the amount of hours necessary for one? The City of Fort Collins is searching for a certified Traffic Control Supervisor for a full time, benefited position within the City’s Streets Department. The anticipated hiring range for this position is $26.44-$31.25 per hour with opportunities for overtime which is paid at time and half (that’s up to $46.87 for overtime!). The position also includes the City of Fort Collins exceptional benefits (medical, dental, vision, 401k, Paid Time Off, access to our…",
+"via": "City of Fort Collins",
+"direct": true,
+"source": "Employer sites",
+"apply_url": "https://fcgov.csod.com/ux/ats/careersite/12/home/requisition/8671?c=fcgov&utm_source=scoutandtell&utm_medium=jobboard",
+"last_seen": "2026-12-09",
+"first_seen": "2026-12-09"
+},
+{
+"title": "Stewart Postdoctoral Scholar - Mycology",
+"company": "Colorado State University",
+"town": "Fort Collins",
+"type": "Full time",
+"category": "Education & Childcare",
+"pay": "$60k–$65k/yr",
+"pay_sort": 65000.0,
+"posted": "2026-12-08",
+"description": "Job Description Position Summary: This post-doctoral researcher will perform bioinformatic analysis of fungal genomes and develop AI software. The job focuses on annotation and analysis of genomes generated as part The Mycological Curriculum for Education and Discovery (MycoED) which is a program aimed at scaling fungal genomics research and training through partnership with undergraduate and graduate level teaching laboratories. In addition to leading independent analysis of Myco-Ed generated data for first-author publication(s), this postdoc will also develop AI and traditional tools for…",
+"apply_url": "https://csusystem.wd12.myworkdayjobs.com/fortcollins_careers/job/Fort-Collins-CO/Stewart-Postdoctoral-Scholar---Mycology_R2026108190?utm_source=scoutandtell&utm_medium=jobboard",
+"id": "e3b8e3fe1efd",
+"via": "Colorado State University",
+"direct": true,
+"source": "Employer sites",
+"last_seen": "2026-12-09",
+"first_seen": "2026-12-09"
+},
+{
+"id": "6013233e06a7",
+"title": "Specialist, Communications",
+"company": "City of Fort Collins",
+"town": "Fort Collins",
+"type": "",
+"category": "Healthcare",
+"pay": "",
+"pay_sort": 0,
+"posted": "2026-12-08",
+"description": "Job Summary Supports strategy, development and delivery of integrated communications and marketing programs that connect residents with City services, programs and facilities. Partners with internal teams and departments to align messaging, channels and creative across marketing, public relations, digital and community engagement efforts. Essential Duties and Responsibilities The following duties and responsibilities are illustrative of the primary functions of this position and are not intended to be all inclusive. Prepares and edits internal and external communication materials, including…",
+"via": "City of Fort Collins",
+"direct": true,
+"source": "Employer sites",
+"apply_url": "https://fcgov.csod.com/ux/ats/careersite/12/home/requisition/8723?c=fcgov&utm_source=scoutandtell&utm_medium=jobboard",
+"last_seen": "2026-12-09",
+"first_seen": "2026-12-09"
+},
+{
+"title": "RamCorps Native Plant Nursery Horticulturist",
+"company": "Colorado State University",
+"town": "Fort Collins",
+"type": "Full time",
+"category": "Healthcare",
+"pay": "",
+"pay_sort": 0,
+"posted": "2026-12-08",
+"description": "Job Description Position Summary: The primary role of this position will be to facilitate the propagation of regionally native plant material and participate in managing volunteer events. Duties may include: collecting, preparing, storing and sowing seed; transplanting; facilitating weekly to bi-weekly volunteers; record keeping; watering/irrigating; preparing trays, flats, and pots/potting media; and preparing plants for pick-up. Some fieldwork projects with sister organizations may occur throughout the year (e.g. bioblitz, Earth Day clean up, seed collection, or outplanting in a restoration…",
+"apply_url": "https://csusystem.wd12.myworkdayjobs.com/fortcollins_careers/job/Loveland-CO/RamCorps-Native-Plant-Nursery-Horticulturist_R2026109042?utm_source=scoutandtell&utm_medium=jobboard",
+"id": "798b14ad8544",
+"via": "Colorado State University",
+"direct": true,
+"source": "Employer sites",
+"last_seen": "2026-12-09",
+"first_seen": "2026-12-09"
+},
+{
+"title": "RamCorps Member, Extension and 4-H, Fremont County",
+"company": "Colorado State University",
+"town": "Fort Collins",
+"type": "Part time",
+"category": "Government & Public Service",
+"pay": "",
+"pay_sort": 0,
+"posted": "2026-12-08",
+"description": "Job Description Position Summary: This member serves in Fremont County developing, strengthening and delivering youth development programs emphasizing 4-H Health Rocks, 4-H STEM, and general youth development to ensure that children and youth (ages 8-18) have the tools and opportunities that will lead to graduation from high school and preparation for entering the workforce while developing protective factors for making healthy choices and developing life skills. This position will also support special projects including: expansion of Master Gardener Volunteer Resources, Master Gardener Class…",
+"apply_url": "https://csusystem.wd12.myworkdayjobs.com/fortcollins_careers/job/Florence-CO/RamCorps-Member--Extension-and-4-H--Fremont-County_R2026109039?utm_source=scoutandtell&utm_medium=jobboard",
+"id": "2cc5a4427a1e",
+"via": "Colorado State University",
+"direct": true,
+"source": "Employer sites",
+"last_seen": "2026-12-09",
+"first_seen": "2026-12-09"
+},
+{
+"title": "RamCorps Member Rock Ledge Ranch Landscape and Livestock Technician",
+"company": "Colorado State University",
+"town": "Fort Collins",
+"type": "Full time",
+"category": "Trades & Construction",
+"pay": "",
+"pay_sort": 0,
+"posted": "2026-12-08",
+"description": "Job Description Position Summary: The RamCorps member serving in this role will provide support to the Rock Ledge Ranch Historic Site to improve agricultural production and educational opportunities for Farm/Ranch volunteers and visitors. Rock Ledge Ranch is an experiential learning site with limited resources to physically manage its agricultural resources and to plan for future developments. The primary goal of this service opportunity is to provide hands-on support with farm upkeep and physical land management practices, while engaging with Ranch staff, volunteers, and visitors. Term of…",
+"apply_url": "https://csusystem.wd12.myworkdayjobs.com/fortcollins_careers/job/Colorado-Springs-CO-80924/RamCorps-Member-Rock-Ledge-Ranch-Landscape-and-Livestock-Technician_R2026109038?utm_source=scoutandtell&utm_medium=jobboard",
+"id": "080de9bdd6a3",
+"via": "Colorado State University",
+"direct": true,
+"source": "Employer sites",
+"last_seen": "2026-12-09",
+"first_seen": "2026-12-09"
+},
+{
+"title": "RamCorps Member Good Fire Coordinator",
+"company": "Colorado State University",
+"town": "Fort Collins",
+"type": "Full time",
+"category": "Office & Admin",
+"pay": "",
+"pay_sort": 0,
+"posted": "2026-12-08",
+"description": "Job Description Position Summary: Fire Adapt Colorado (FACO) is seeking an AmeriCorps Good Fire Coordinator to support the Executive Director with scoping and establishing a statewide umbrella prescribed burn association framework to enable more prescribed burning, especially on private lands. Primary responsibilities will include designing a programmatic framework to support localized prescribed burn association efforts, following other statewide models; supporting cooperative burns while learning the obstacles and building systems to overcome them; and establishing incentive programs that…",
+"apply_url": "https://csusystem.wd12.myworkdayjobs.com/fortcollins_careers/job/Fort-Collins-CO/RamCorps-Member-Good-Fire-Coordinator_R2026109040?utm_source=scoutandtell&utm_medium=jobboard",
+"id": "7adea5a29a88",
+"via": "Colorado State University",
+"direct": true,
+"source": "Employer sites",
+"last_seen": "2026-12-09",
+"first_seen": "2026-12-09"
+},
+{
+"title": "RamCorps Member Forest Health Monitoring and Outreach",
+"company": "Colorado State University",
+"town": "Fort Collins",
+"type": "Full time",
+"category": "Healthcare",
+"pay": "",
+"pay_sort": 0,
+"posted": "2026-12-08",
+"description": "Job Description Position Summary: The AmeriCorps Forest Health Monitoring and Outreach position will support the Colorado State Forest Service (CSFS) Forest Health Program, with an emphasis on responding to the ongoing mountain pine beetle (MPB) outbreak along Colorado’s Front Range. Service activities will focus on forest health monitoring, applied forest entomology, landowner education, and community outreach to improve understanding of MPB population dynamics and support informed forest management decisions. The AmeriCorps member will assist with monitoring emerging and expanding MPB…",
+"apply_url": "https://csusystem.wd12.myworkdayjobs.com/fortcollins_careers/job/CSFS-Foothills/RamCorps-Member-Forest-Health-Monitoring-and-Outreach_R2026109041?utm_source=scoutandtell&utm_medium=jobboard",
+"id": "2010e27a537b",
+"via": "Colorado State University",
+"direct": true,
+"source": "Employer sites",
+"last_seen": "2026-12-09",
+"first_seen": "2026-12-09"
+},
+{
+"title": "RamCorps Member AgrAbility Financial Planning Program Support",
+"company": "Colorado State University",
+"town": "Fort Collins",
+"type": "Part time",
+"category": "Healthcare",
+"pay": "",
+"pay_sort": 0,
+"posted": "2026-12-08",
+"description": "Job Description Position Summary: The AmeriCorps Member will work directly with the AgrAbility team, which serves the entire state of Colorado. AgrAbility focuses on providing supportive services to anyone in agriculture in Colorado who lives with a disability of any sort, including physical or emotional. More can be learned about AgrAbility by visiting our website: https://agrability.colostate.edu/ . The individual will work with the AgrAbility team to help develop the financial and succession planning portions of the Be Prepared Not Scared Program. They will also work with the broader…",
+"apply_url": "https://csusystem.wd12.myworkdayjobs.com/fortcollins_careers/job/Fort-Collins-CO/RamCorps-Member-AgrAbility-Financial-Planning-Program-Support_R2026108973?utm_source=scoutandtell&utm_medium=jobboard",
+"id": "474334812a78",
+"via": "Colorado State University",
+"direct": true,
+"source": "Employer sites",
+"last_seen": "2026-12-09",
+"first_seen": "2026-12-09"
+},
+{
+"title": "Payroll Supervisor",
+"company": "Colorado State University",
+"town": "Fort Collins",
+"type": "Full time",
+"category": "Office & Admin",
+"pay": "",
+"pay_sort": 0,
+"posted": "2026-12-08",
+"description": "Job Description Position Summary The Payroll Supervisor oversees the daily work of Payroll within Shared Services, supporting accurate, timely, compliant, and responsive payroll services. Reporting to the Director, Shared Services, this hands-on role assigns work, coaches staff, monitors payroll cycles and service standards, and participates in payroll processing and accounting activities in Workday and the financial system. The Supervisor applies established policies and procedures to resolve operational issues, coordinates with payroll subject matter experts and campus partners, and…",
+"apply_url": "https://csusystem.wd12.myworkdayjobs.com/fortcollins_careers/job/Fort-Collins-CO/Payroll-Supervisor_R2026108569?utm_source=scoutandtell&utm_medium=jobboard",
+"id": "4e17c902feee",
+"via": "Colorado State University",
+"direct": true,
+"source": "Employer sites",
+"last_seen": "2026-12-09",
+"first_seen": "2026-12-09"
+},
+{
+"title": "Patient Financial Services Representative General Surgery Loveland",
+"company": "Banner Health",
+"town": "Loveland",
+"type": "Full time",
+"category": "Healthcare",
+"pay": "$18.38–$27.56/hr",
+"pay_sort": 57324.799999999996,
+"posted": "2026-12-08",
+"description": "Primary City/State: Loveland, Colorado Department Name: Loveland Surgical Assoc Work Shift: Day Job Category: Revenue Cycle The future is full of possibilities. At Banner Health, we’re excited about what the future holds for health care. That’s why we’re changing the industry to make the experience the best it can be. If you’re ready to change lives, we want to hear from you. Great options and opportunities. We’re certified as a Great Place To Work® and are looking for professionals to help us make Banner Health the best place to work and receive care. Apply today! At our Banner Health…",
+"apply_url": "https://bannerhealth.wd108.myworkdayjobs.com/Careers/job/Loveland-Surgical-Associates-1900-N-Boise-Suite-420/Patient-Financial-Services-Representative-General-Surgery-Loveland_R4462664?utm_source=scoutandtell&utm_medium=jobboard",
+"id": "60a1b12c7610",
+"via": "Banner Health",
+"direct": true,
+"source": "Employer sites",
+"last_seen": "2026-12-09",
+"first_seen": "2026-12-09"
+},
+{
+"id": "f09cd75fe789",
+"title": "INTERNAL ONLY Child Nutrition Manager Elementary-Werner Elementary School",
+"company": "Poudre School District",
+"town": "Fort Collins",
+"type": "",
+"category": "Healthcare",
+"pay": "",
+"pay_sort": 0,
+"posted": "2026-12-08",
+"description": "",
+"via": "Poudre School District",
+"direct": true,
+"source": "Employer sites",
+"apply_url": "https://psdschools.schoolspring.com/?jobid=6014600&utm_source=scoutandtell&utm_medium=jobboard",
+"last_seen": "2026-12-09",
+"first_seen": "2026-12-09"
+},
+{
+"title": "Forestry Technician Seasonal Hourly 6 Month Fort McCoy, Wisconsin",
+"company": "Colorado State University",
+"town": "Fort Collins",
+"type": "Contract / Seasonal",
+"category": "Trades & Construction",
+"pay": "",
+"pay_sort": 0,
+"posted": "2026-12-08",
+"description": "Job Description Position Summary Location: Fort McCoy is a United States Army installation on 60,000 acres between Sparta and Tomah, Wisconsin, in Monroe County. Located about 30 miles east of La Crosse, Wisconsin, the region contains a mix of rolling hardwood ridges, jack pine and red pine plantations. CEMML is a research, education, and service unit within the Warner College of Natural Resources at Colorado State University. CEMML applies the latest and most appropriate science to promote the sustainable management of natural and cultural resources on Department of Defense and other public…",
+"apply_url": "https://csusystem.wd12.myworkdayjobs.com/fortcollins_careers/job/Tomah-WI/Forestry-Technician-Seasonal-Hourly-6-Month-Fort-McCoy--Wisconsin_R2026106680?utm_source=scoutandtell&utm_medium=jobboard",
+"id": "4df0434f83b0",
+"via": "Colorado State University",
+"direct": true,
+"source": "Employer sites",
+"last_seen": "2026-12-09",
+"first_seen": "2026-12-09"
+},
+{
+"id": "c219d6ed3bca",
+"title": "Custodian-Timnath Middle/High School",
+"company": "Poudre School District",
+"town": "Fort Collins",
+"type": "",
+"category": "Education & Childcare",
+"pay": "",
+"pay_sort": 0,
+"posted": "2026-12-08",
+"description": "",
+"via": "Poudre School District",
+"direct": true,
+"source": "Employer sites",
+"apply_url": "https://psdschools.schoolspring.com/?jobid=6014569&utm_source=scoutandtell&utm_medium=jobboard",
+"last_seen": "2026-12-09",
+"first_seen": "2026-12-09"
+},
+{
 "id": "7b482c3c174e",
 "title": "Crisis Professional - Mobile Crisis",
 "company": "SummitStone Health Partners",
@@ -59,7 +347,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=efc2917c-9851-47b5-9929-8d0a710b4ca2&ccId=19000101_000001&lang=en_US&jobId=599543&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "first_seen": "2026-12-08"
 },
 {
@@ -77,8 +365,98 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=a70b4e51-0f48-41f7-bde6-f9a90b335781&ccId=19000101_000001&lang=en_US&jobId=971689&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "first_seen": "2026-12-08"
+},
+{
+"id": "3ad930bf29f2",
+"title": "Applicant Pool-Student Teachers (Spring 2027 - Waitlist)",
+"company": "Poudre School District",
+"town": "Fort Collins",
+"type": "",
+"category": "Education & Childcare",
+"pay": "",
+"pay_sort": 0,
+"posted": "2026-12-08",
+"description": "",
+"via": "Poudre School District",
+"direct": true,
+"source": "Employer sites",
+"apply_url": "https://psdschools.schoolspring.com/?jobid=5911263&utm_source=scoutandtell&utm_medium=jobboard",
+"last_seen": "2026-12-09",
+"first_seen": "2026-12-09"
+},
+{
+"id": "9670c5931d54",
+"title": "Accountant II (Grant Accountant)",
+"company": "City of Fort Collins",
+"town": "Fort Collins",
+"type": "",
+"category": "Office & Admin",
+"pay": "",
+"pay_sort": 0,
+"posted": "2026-12-08",
+"description": "Job Summary This position ensures the accurate compilation, categorization and reporting of grant financial transactions through the application of government accounting principles and grant regulations. The position supports financial compliance with applicable grant terms and conditions by reviewing transactions, preparing and submitting reports, and analyzing financial data. This position applies judgment to complex tasks, evaluating options and identifying solutions within established policies and procedures, while seeking guidance on unusual or high-risk issues. The position works under…",
+"via": "City of Fort Collins",
+"direct": true,
+"source": "Employer sites",
+"apply_url": "https://fcgov.csod.com/ux/ats/careersite/12/home/requisition/8678?c=fcgov&utm_source=scoutandtell&utm_medium=jobboard",
+"last_seen": "2026-12-09",
+"first_seen": "2026-12-09"
+},
+{
+"id": "a25b7e47ef2b",
+"title": "2026-27 Teacher Elementary Special Education Long Term Substitute-Bacon Elementary School",
+"company": "Poudre School District",
+"town": "Fort Collins",
+"type": "",
+"category": "Education & Childcare",
+"pay": "",
+"pay_sort": 0,
+"posted": "2026-12-08",
+"description": "",
+"via": "Poudre School District",
+"direct": true,
+"source": "Employer sites",
+"apply_url": "https://psdschools.schoolspring.com/?jobid=6014591&utm_source=scoutandtell&utm_medium=jobboard",
+"last_seen": "2026-12-09",
+"first_seen": "2026-12-09"
+},
+{
+"id": "d68a3cf45f38",
+"title": "2026-27 Student Worker-Future Ready Internship-Career & Innovation",
+"company": "Poudre School District",
+"town": "Fort Collins",
+"type": "",
+"category": "Healthcare",
+"pay": "",
+"pay_sort": 0,
+"posted": "2026-12-08",
+"description": "",
+"via": "Poudre School District",
+"direct": true,
+"source": "Employer sites",
+"apply_url": "https://psdschools.schoolspring.com/?jobid=5936573&utm_source=scoutandtell&utm_medium=jobboard",
+"last_seen": "2026-12-09",
+"first_seen": "2026-12-09"
+},
+{
+"id": "621c092cce51",
+"title": "2026-27 Paraprofessional Instructional K-12-Putnam Elementary School",
+"company": "Poudre School District",
+"town": "Fort Collins",
+"type": "",
+"category": "Education & Childcare",
+"pay": "",
+"pay_sort": 0,
+"posted": "2026-12-08",
+"description": "",
+"via": "Poudre School District",
+"direct": true,
+"source": "Employer sites",
+"apply_url": "https://psdschools.schoolspring.com/?jobid=6014583&utm_source=scoutandtell&utm_medium=jobboard",
+"last_seen": "2026-12-09",
+"first_seen": "2026-12-09"
 },
 {
 "id": "1778aba242de",
@@ -95,7 +473,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://www.applitrack.com/greeley/onlineapp/default.aspx?AppliTrackJobId=16201&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "first_seen": "2026-12-08"
 },
 {
@@ -185,7 +563,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=efc2917c-9851-47b5-9929-8d0a710b4ca2&ccId=19000101_000001&lang=en_US&jobId=587204&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "first_seen": "2026-12-08"
 },
 {
@@ -203,7 +581,7 @@
 "via": "Colorado State University",
 "direct": true,
 "source": "Employer sites",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "first_seen": "2026-12-08"
 },
 {
@@ -221,7 +599,7 @@
 "via": "New Belgium Brewing",
 "direct": true,
 "source": "Employer sites",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "first_seen": "2026-12-08"
 },
 {
@@ -275,7 +653,7 @@
 "via": "Colorado State University",
 "direct": true,
 "source": "Employer sites",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "first_seen": "2026-12-08"
 },
 {
@@ -293,7 +671,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://psdschools.schoolspring.com/?jobid=5989736&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "first_seen": "2026-12-08"
 },
 {
@@ -311,7 +689,7 @@
 "via": "Banner Health",
 "direct": true,
 "source": "Employer sites",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "first_seen": "2026-12-08"
 },
 {
@@ -329,7 +707,7 @@
 "via": "Banner Health",
 "direct": true,
 "source": "Employer sites",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "first_seen": "2026-12-08"
 },
 {
@@ -347,7 +725,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://unco.csod.com/ux/ats/careersite/1/home/requisition/1127?c=unco&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "first_seen": "2026-12-08"
 },
 {
@@ -365,7 +743,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://psdschools.schoolspring.com/?jobid=5997496&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "first_seen": "2026-12-08"
 },
 {
@@ -779,7 +1157,7 @@
 "via": "Colorado State University",
 "direct": true,
 "source": "Employer sites",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "first_seen": "2026-12-05"
 },
 {
@@ -799,6 +1177,24 @@
 "source": "Google Jobs",
 "last_seen": "2026-12-07",
 "first_seen": "2026-12-07"
+},
+{
+"id": "e3b0aa155f8d",
+"title": "Title I Instructional Assistant (Elementary School), James Madison STEAM Academy",
+"company": "Greeley-Evans School District 6",
+"town": "Greeley",
+"type": "",
+"category": "Education & Childcare",
+"pay": "",
+"pay_sort": 0,
+"posted": "2026-12-04",
+"description": "",
+"via": "Greeley-Evans School District 6",
+"direct": true,
+"source": "Employer sites",
+"apply_url": "https://www.applitrack.com/greeley/onlineapp/default.aspx?AppliTrackJobId=16205&utm_source=scoutandtell&utm_medium=jobboard",
+"last_seen": "2026-12-09",
+"first_seen": "2026-12-09"
 },
 {
 "id": "a56003562a69",
@@ -869,7 +1265,7 @@
 "via": "Colorado State University",
 "direct": true,
 "source": "Employer sites",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "first_seen": "2026-12-05"
 },
 {
@@ -923,7 +1319,7 @@
 "via": "Colorado State University",
 "direct": true,
 "source": "Employer sites",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "first_seen": "2026-12-05"
 },
 {
@@ -941,7 +1337,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=a70b4e51-0f48-41f7-bde6-f9a90b335781&ccId=19000101_000001&lang=en_US&jobId=971646&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "first_seen": "2026-12-05"
 },
 {
@@ -959,7 +1355,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=a70b4e51-0f48-41f7-bde6-f9a90b335781&ccId=19000101_000001&lang=en_US&jobId=971645&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "first_seen": "2026-12-05"
 },
 {
@@ -977,7 +1373,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://fcgov.csod.com/ux/ats/careersite/12/home/requisition/8327?c=fcgov&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "first_seen": "2026-12-05"
 },
 {
@@ -1031,7 +1427,7 @@
 "via": "Banner Health",
 "direct": true,
 "source": "Employer sites",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "first_seen": "2026-12-06"
 },
 {
@@ -1067,8 +1463,26 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=d30b7861-ea36-4a20-9426-8f090e74d18a&ccId=19000101_000001&lang=en_US&jobId=601052&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "first_seen": "2026-12-04"
+},
+{
+"id": "94cf0a8cc3cf",
+"title": "Lunch Monitor, James Madison STEAM Academy",
+"company": "Greeley-Evans School District 6",
+"town": "Greeley",
+"type": "",
+"category": "Education & Childcare",
+"pay": "",
+"pay_sort": 0,
+"posted": "2026-12-04",
+"description": "",
+"via": "Greeley-Evans School District 6",
+"direct": true,
+"source": "Employer sites",
+"apply_url": "https://www.applitrack.com/greeley/onlineapp/default.aspx?AppliTrackJobId=16203&utm_source=scoutandtell&utm_medium=jobboard",
+"last_seen": "2026-12-09",
+"first_seen": "2026-12-09"
 },
 {
 "id": "e4f566cbb517",
@@ -1121,7 +1535,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://www.applitrack.com/greeley/onlineapp/default.aspx?AppliTrackJobId=16199&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "first_seen": "2026-12-05"
 },
 {
@@ -1157,7 +1571,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://psdschools.schoolspring.com/?jobid=6011157&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "first_seen": "2026-12-05"
 },
 {
@@ -1193,7 +1607,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://psdschools.schoolspring.com/?jobid=6011098&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "first_seen": "2026-12-05"
 },
 {
@@ -1211,7 +1625,7 @@
 "via": "Colorado State University",
 "direct": true,
 "source": "Employer sites",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "first_seen": "2026-12-05"
 },
 {
@@ -1229,7 +1643,7 @@
 "via": "Colorado State University",
 "direct": true,
 "source": "Employer sites",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "first_seen": "2026-12-05"
 },
 {
@@ -1265,7 +1679,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://psdschools.schoolspring.com/?jobid=6011117&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "first_seen": "2026-12-05"
 },
 {
@@ -1301,7 +1715,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=a70b4e51-0f48-41f7-bde6-f9a90b335781&ccId=19000101_000001&lang=en_US&jobId=971667&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "first_seen": "2026-12-08"
 },
 {
@@ -1355,7 +1769,7 @@
 "via": "Colorado State University",
 "direct": true,
 "source": "Employer sites",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "first_seen": "2026-12-05"
 },
 {
@@ -1373,7 +1787,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://psdschools.schoolspring.com/?jobid=6011103&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "first_seen": "2026-12-05"
 },
 {
@@ -1391,7 +1805,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://psdschools.schoolspring.com/?jobid=6011090&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "first_seen": "2026-12-05"
 },
 {
@@ -1409,7 +1823,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://psdschools.schoolspring.com/?jobid=5997645&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "first_seen": "2026-12-05"
 },
 {
@@ -1481,7 +1895,7 @@
 "via": "Colorado State University",
 "direct": true,
 "source": "Employer sites",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "first_seen": "2026-12-05"
 },
 {
@@ -1517,7 +1931,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://www.applitrack.com/greeley/onlineapp/default.aspx?AppliTrackJobId=16202&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "first_seen": "2026-12-08"
 },
 {
@@ -1571,7 +1985,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://psdschools.schoolspring.com/?jobid=6011146&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "first_seen": "2026-12-05"
 },
 {
@@ -1589,7 +2003,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://psdschools.schoolspring.com/?jobid=5976563&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "first_seen": "2026-12-05"
 },
 {
@@ -1607,7 +2021,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://psdschools.schoolspring.com/?jobid=5987514&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "first_seen": "2026-12-05"
 },
 {
@@ -1625,7 +2039,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://psdschools.schoolspring.com/?jobid=6011070&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "first_seen": "2026-12-05"
 },
 {
@@ -1643,7 +2057,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://psdschools.schoolspring.com/?jobid=5984119&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "first_seen": "2026-12-05"
 },
 {
@@ -1661,7 +2075,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://psdschools.schoolspring.com/?jobid=6011081&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "first_seen": "2026-12-05"
 },
 {
@@ -1679,7 +2093,7 @@
 "via": "Colorado State University",
 "direct": true,
 "source": "Employer sites",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "first_seen": "2026-12-05"
 },
 {
@@ -1985,7 +2399,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=a70b4e51-0f48-41f7-bde6-f9a90b335781&ccId=19000101_000001&lang=en_US&jobId=971641&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "first_seen": "2026-12-04"
 },
 {
@@ -2075,7 +2489,7 @@
 "via": "Banner Health",
 "direct": true,
 "source": "Employer sites",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "first_seen": "2026-12-05"
 },
 {
@@ -2147,7 +2561,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://fcgov.csod.com/ux/ats/careersite/12/home/requisition/8715?c=fcgov&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "first_seen": "2026-12-05"
 },
 {
@@ -2255,7 +2669,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://www.applitrack.com/greeley/onlineapp/default.aspx?AppliTrackJobId=16200&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "first_seen": "2026-12-05"
 },
 {
@@ -2399,7 +2813,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://jobs.smartrecruiters.com/SaludFamilyHealthCenters/744000165108700?utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "first_seen": "2026-12-03"
 },
 {
@@ -2435,7 +2849,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://jobs.smartrecruiters.com/SaludFamilyHealthCenters/744000165846289?utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "first_seen": "2026-12-03"
 },
 {
@@ -2471,7 +2885,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://psdschools.schoolspring.com/?jobid=6009044&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "first_seen": "2026-12-04"
 },
 {
@@ -2489,7 +2903,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://psdschools.schoolspring.com/?jobid=6009000&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "first_seen": "2026-12-04"
 },
 {
@@ -2507,7 +2921,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://psdschools.schoolspring.com/?jobid=6009060&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "first_seen": "2026-12-04"
 },
 {
@@ -2525,7 +2939,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://psdschools.schoolspring.com/?jobid=6009028&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "first_seen": "2026-12-04"
 },
 {
@@ -2543,7 +2957,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://psdschools.schoolspring.com/?jobid=6009052&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "first_seen": "2026-12-04"
 },
 {
@@ -2561,7 +2975,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://psdschools.schoolspring.com/?jobid=6009003&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "first_seen": "2026-12-04"
 },
 {
@@ -2579,7 +2993,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://psdschools.schoolspring.com/?jobid=5981380&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "first_seen": "2026-12-04"
 },
 {
@@ -2597,7 +3011,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://psdschools.schoolspring.com/?jobid=6009036&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "first_seen": "2026-12-04"
 },
 {
@@ -2615,7 +3029,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://psdschools.schoolspring.com/?jobid=6008813&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "first_seen": "2026-12-04"
 },
 {
@@ -2633,7 +3047,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://psdschools.schoolspring.com/?jobid=6009072&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "first_seen": "2026-12-04"
 },
 {
@@ -2795,7 +3209,7 @@
 "via": "Colorado State University",
 "direct": true,
 "source": "Employer sites",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "first_seen": "2026-12-05"
 },
 {
@@ -2813,7 +3227,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://psdschools.schoolspring.com/?jobid=6009274&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "first_seen": "2026-12-04"
 },
 {
@@ -2831,7 +3245,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://psdschools.schoolspring.com/?jobid=6009013&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "first_seen": "2026-12-04"
 },
 {
@@ -2849,7 +3263,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://psdschools.schoolspring.com/?jobid=5997516&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "first_seen": "2026-12-04"
 },
 {
@@ -2867,7 +3281,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://psdschools.schoolspring.com/?jobid=6009100&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "first_seen": "2026-12-04"
 },
 {
@@ -2887,24 +3301,6 @@
 "source": "Google Jobs",
 "last_seen": "2026-12-07",
 "first_seen": "2026-12-07"
-},
-{
-"title": "UAV Pilot / Instructor",
-"company": "Colorado State University",
-"town": "Fort Collins",
-"type": "Part time",
-"category": "Healthcare",
-"pay": "",
-"pay_sort": 0,
-"posted": "2026-12-02",
-"description": "Job Description Job Description Summary This position serves as both a UAV pilot and part-time instructor supporting flight line and classroom education on an as-needed basis for our UAV Summer Programs and vocational education seminars across Colorado. Full Consideration date: November 5, 2026 Learn More about the CSU Drone Center here: https://dronecenter.colostate.edu/ Essential Job Duties: Assist in flight line instruction, logistics and program support. Deliver Drone Center curriculum to a wide variety of clients and students pursuant to the CSU and WSCOE mission. Pilot UAV systems in a…",
-"apply_url": "https://csusystem.wd12.myworkdayjobs.com/fortcollins_careers/job/Fort-Collins-CO/UAV-Pilot---Instructor_R2026108417?utm_source=scoutandtell&utm_medium=jobboard",
-"id": "c051d9134832",
-"via": "Colorado State University",
-"direct": true,
-"source": "Employer sites",
-"last_seen": "2026-12-06",
-"first_seen": "2026-12-05"
 },
 {
 "id": "d468058a5612",
@@ -2957,7 +3353,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://unco.csod.com/ux/ats/careersite/1/home/requisition/1126?c=unco&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "first_seen": "2026-12-05"
 },
 {
@@ -3029,7 +3425,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://fcgov.csod.com/ux/ats/careersite/12/home/requisition/8710?c=fcgov&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "first_seen": "2026-12-03"
 },
 {
@@ -3101,7 +3497,7 @@
 "via": "Colorado State University",
 "direct": true,
 "source": "Employer sites",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "first_seen": "2026-12-05"
 },
 {
@@ -3281,7 +3677,7 @@
 "via": "Banner Health",
 "direct": true,
 "source": "Employer sites",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "first_seen": "2026-12-05"
 },
 {
@@ -3299,7 +3695,7 @@
 "via": "Banner Health",
 "direct": true,
 "source": "Employer sites",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "first_seen": "2026-12-05"
 },
 {
@@ -3317,7 +3713,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://fcgov.csod.com/ux/ats/careersite/12/home/requisition/8719?c=fcgov&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "first_seen": "2026-12-03"
 },
 {
@@ -3371,7 +3767,7 @@
 "via": "Colorado State University",
 "direct": true,
 "source": "Employer sites",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "first_seen": "2026-12-05"
 },
 {
@@ -3407,7 +3803,7 @@
 "via": "Colorado State University",
 "direct": true,
 "source": "Employer sites",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "first_seen": "2026-12-05"
 },
 {
@@ -3479,7 +3875,7 @@
 "via": "Colorado State University",
 "direct": true,
 "source": "Employer sites",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "first_seen": "2026-12-05"
 },
 {
@@ -3551,7 +3947,7 @@
 "via": "Colorado State University",
 "direct": true,
 "source": "Employer sites",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "first_seen": "2026-12-05"
 },
 {
@@ -3605,7 +4001,7 @@
 "via": "Colorado State University",
 "direct": true,
 "source": "Employer sites",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "first_seen": "2026-12-05"
 },
 {
@@ -3645,24 +4041,6 @@
 "first_seen": "2026-12-07"
 },
 {
-"title": "Cultural Resources Specialist- Guam",
-"company": "Colorado State University",
-"town": "Fort Collins",
-"type": "Full time",
-"category": "Office & Admin",
-"pay": "$65k–$75k/yr",
-"pay_sort": 75000.0,
-"posted": "2026-12-02",
-"description": "Job Description Position Summary: The Cultural Resources Specialist provides technical, administrative, and compliance support to the Joint Region Marianas (JRM) Cultural Resources Program, supporting National Historic Preservation Act (NHPA) responsibilities, Programmatic Agreements (PAs), Integrated Cultural Resources Management Plan (ICRMP) implementation, and military training and testing activities throughout the JRM Area of Responsibility, including Guam and the Commonwealth of the Northern Mariana Islands (CNMI). Each of the three positions directly supports the JRM Regional…",
-"apply_url": "https://csusystem.wd12.myworkdayjobs.com/fortcollins_careers/job/Santa-Rita-GU/Cultural-Resources-Specialist--Guam_R2026108484?utm_source=scoutandtell&utm_medium=jobboard",
-"id": "7e35e89305d1",
-"via": "Colorado State University",
-"direct": true,
-"source": "Employer sites",
-"last_seen": "2026-12-06",
-"first_seen": "2026-12-05"
-},
-{
 "id": "6119f3552ebb",
 "title": "Coach-Assistant High School Baseball-Fossil Ridge High School",
 "company": "Poudre School District",
@@ -3677,7 +4055,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://psdschools.schoolspring.com/?jobid=6008096&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "first_seen": "2026-12-03"
 },
 {
@@ -3695,7 +4073,7 @@
 "via": "Colorado State University",
 "direct": true,
 "source": "Employer sites",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "first_seen": "2026-12-05"
 },
 {
@@ -3857,7 +4235,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://psdschools.schoolspring.com/?jobid=6008141&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "first_seen": "2026-12-03"
 },
 {
@@ -3875,7 +4253,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://psdschools.schoolspring.com/?jobid=5976404&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "first_seen": "2026-12-03"
 },
 {
@@ -3893,7 +4271,7 @@
 "via": "Colorado State University",
 "direct": true,
 "source": "Employer sites",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "first_seen": "2026-12-02"
 },
 {
@@ -4037,7 +4415,7 @@
 "via": "Colorado State University",
 "direct": true,
 "source": "Employer sites",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "first_seen": "2026-12-05"
 },
 {
@@ -4199,7 +4577,7 @@
 "via": "Banner Health",
 "direct": true,
 "source": "Employer sites",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "first_seen": "2026-12-02"
 },
 {
@@ -4253,7 +4631,7 @@
 "via": "Colorado State University",
 "direct": true,
 "source": "Employer sites",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "first_seen": "2026-12-05"
 },
 {
@@ -4271,7 +4649,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://fcgov.csod.com/ux/ats/careersite/12/home/requisition/8716?c=fcgov&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "first_seen": "2026-12-02"
 },
 {
@@ -4289,7 +4667,7 @@
 "via": "Colorado State University",
 "direct": true,
 "source": "Employer sites",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "first_seen": "2026-12-03"
 },
 {
@@ -4307,7 +4685,7 @@
 "via": "Colorado State University",
 "direct": true,
 "source": "Employer sites",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "first_seen": "2026-12-05"
 },
 {
@@ -4325,7 +4703,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=a70b4e51-0f48-41f7-bde6-f9a90b335781&ccId=19000101_000001&lang=en_US&jobId=971234&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "first_seen": "2026-12-04"
 },
 {
@@ -4361,7 +4739,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=d30b7861-ea36-4a20-9426-8f090e74d18a&ccId=19000101_000001&lang=en_US&jobId=600943&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "first_seen": "2026-12-02"
 },
 {
@@ -4397,7 +4775,7 @@
 "via": "Colorado State University",
 "direct": true,
 "source": "Employer sites",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "first_seen": "2026-12-02"
 },
 {
@@ -4415,7 +4793,7 @@
 "via": "Colorado State University",
 "direct": true,
 "source": "Employer sites",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "first_seen": "2026-12-05"
 },
 {
@@ -4523,7 +4901,7 @@
 "via": "Colorado State University",
 "direct": true,
 "source": "Employer sites",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "first_seen": "2026-12-05"
 },
 {
@@ -4541,7 +4919,7 @@
 "via": "Colorado State University",
 "direct": true,
 "source": "Employer sites",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "first_seen": "2026-12-02"
 },
 {
@@ -4559,7 +4937,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://psdschools.schoolspring.com/?jobid=5996245&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "first_seen": "2026-12-02"
 },
 {
@@ -4613,7 +4991,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://www.applitrack.com/greeley/onlineapp/default.aspx?AppliTrackJobId=16193&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "first_seen": "2026-12-02"
 },
 {
@@ -4631,7 +5009,7 @@
 "via": "Colorado State University",
 "direct": true,
 "source": "Employer sites",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "first_seen": "2026-12-05"
 },
 {
@@ -4955,7 +5333,7 @@
 "via": "Colorado State University",
 "direct": true,
 "source": "Employer sites",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "first_seen": "2026-12-02"
 },
 {
@@ -5081,7 +5459,7 @@
 "via": "Colorado State University",
 "direct": true,
 "source": "Employer sites",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "first_seen": "2026-12-02"
 },
 {
@@ -5135,7 +5513,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://psdschools.schoolspring.com/?jobid=6006458&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "first_seen": "2026-12-02"
 },
 {
@@ -5153,7 +5531,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://psdschools.schoolspring.com/?jobid=5982946&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "first_seen": "2026-12-04"
 },
 {
@@ -5171,7 +5549,7 @@
 "via": "Colorado State University",
 "direct": true,
 "source": "Employer sites",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "first_seen": "2026-12-02"
 },
 {
@@ -5243,7 +5621,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://www.applitrack.com/greeley/onlineapp/default.aspx?AppliTrackJobId=16160&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "first_seen": "2026-12-02"
 },
 {
@@ -5333,7 +5711,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://psdschools.schoolspring.com/?jobid=6006322&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "first_seen": "2026-12-02"
 },
 {
@@ -5351,7 +5729,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://psdschools.schoolspring.com/?jobid=5984715&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "first_seen": "2026-12-02"
 },
 {
@@ -5369,7 +5747,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://psdschools.schoolspring.com/?jobid=5982889&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "first_seen": "2026-12-02"
 },
 {
@@ -5387,7 +5765,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://psdschools.schoolspring.com/?jobid=6009138&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "first_seen": "2026-12-02"
 },
 {
@@ -5423,7 +5801,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://psdschools.schoolspring.com/?jobid=5991323&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "first_seen": "2026-12-02"
 },
 {
@@ -5463,6 +5841,42 @@
 "first_seen": "2026-12-07"
 },
 {
+"id": "920264829ca7",
+"title": "Special Education Assistant (Resource), Dos Rios Elementary School",
+"company": "Greeley-Evans School District 6",
+"town": "Greeley",
+"type": "",
+"category": "Education & Childcare",
+"pay": "",
+"pay_sort": 0,
+"posted": "2026-11-30",
+"description": "",
+"via": "Greeley-Evans School District 6",
+"direct": true,
+"source": "Employer sites",
+"apply_url": "https://www.applitrack.com/greeley/onlineapp/default.aspx?AppliTrackJobId=16189&utm_source=scoutandtell&utm_medium=jobboard",
+"last_seen": "2026-12-09",
+"first_seen": "2026-12-09"
+},
+{
+"id": "1edf1c89ae40",
+"title": "Special Education Assistant (MAB), Dos Rios Elementary School",
+"company": "Greeley-Evans School District 6",
+"town": "Greeley",
+"type": "",
+"category": "Education & Childcare",
+"pay": "",
+"pay_sort": 0,
+"posted": "2026-11-30",
+"description": "",
+"via": "Greeley-Evans School District 6",
+"direct": true,
+"source": "Employer sites",
+"apply_url": "https://www.applitrack.com/greeley/onlineapp/default.aspx?AppliTrackJobId=16188&utm_source=scoutandtell&utm_medium=jobboard",
+"last_seen": "2026-12-09",
+"first_seen": "2026-12-09"
+},
+{
 "title": "Senior Extraordinary Service Specialist",
 "company": "Banner Health",
 "town": "Greeley",
@@ -5477,7 +5891,7 @@
 "via": "Banner Health",
 "direct": true,
 "source": "Employer sites",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "first_seen": "2026-12-03"
 },
 {
@@ -5639,7 +6053,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://fcgov.csod.com/ux/ats/careersite/12/home/requisition/8713?c=fcgov&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "first_seen": "2026-12-02"
 },
 {
@@ -5657,7 +6071,7 @@
 "via": "Colorado State University",
 "direct": true,
 "source": "Employer sites",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "first_seen": "2026-12-05"
 },
 {
@@ -5675,7 +6089,7 @@
 "via": "Colorado State University",
 "direct": true,
 "source": "Employer sites",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "first_seen": "2026-12-05"
 },
 {
@@ -5855,7 +6269,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://fcgov.csod.com/ux/ats/careersite/12/home/requisition/8689?c=fcgov&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "first_seen": "2026-12-01"
 },
 {
@@ -5891,7 +6305,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://fcgov.csod.com/ux/ats/careersite/12/home/requisition/8714?c=fcgov&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "first_seen": "2026-12-01"
 },
 {
@@ -6107,7 +6521,7 @@
 "via": "Colorado State University",
 "direct": true,
 "source": "Employer sites",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "first_seen": "2026-12-05"
 },
 {
@@ -6125,7 +6539,7 @@
 "via": "Colorado State University",
 "direct": true,
 "source": "Employer sites",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "first_seen": "2026-12-05"
 },
 {
@@ -6161,7 +6575,7 @@
 "via": "Colorado State University",
 "direct": true,
 "source": "Employer sites",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "first_seen": "2026-12-05"
 },
 {
@@ -6179,7 +6593,7 @@
 "via": "Colorado State University",
 "direct": true,
 "source": "Employer sites",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "first_seen": "2026-12-02"
 },
 {
@@ -6197,7 +6611,7 @@
 "via": "Colorado State University",
 "direct": true,
 "source": "Employer sites",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "first_seen": "2026-12-05"
 },
 {
@@ -6215,7 +6629,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://psdschools.schoolspring.com/?jobid=6004384&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "first_seen": "2026-12-01"
 },
 {
@@ -6287,7 +6701,7 @@
 "via": "Colorado State University",
 "direct": true,
 "source": "Employer sites",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "first_seen": "2026-12-02"
 },
 {
@@ -6377,7 +6791,7 @@
 "via": "Colorado State University",
 "direct": true,
 "source": "Employer sites",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "first_seen": "2026-12-05"
 },
 {
@@ -8213,7 +8627,7 @@
 "via": "Colorado State University",
 "direct": true,
 "source": "Employer sites",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "first_seen": "2026-12-05"
 },
 {
@@ -8555,7 +8969,7 @@
 "via": "Banner Health",
 "direct": true,
 "source": "Employer sites",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "first_seen": "2026-11-25"
 },
 {
@@ -8627,7 +9041,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=a70b4e51-0f48-41f7-bde6-f9a90b335781&ccId=19000101_000001&lang=en_US&jobId=970074&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "first_seen": "2026-12-03"
 },
 {
@@ -9077,7 +9491,7 @@
 "via": "Banner Health",
 "direct": true,
 "source": "Employer sites",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "first_seen": "2026-12-05"
 },
 {
@@ -9095,7 +9509,7 @@
 "via": "Banner Health",
 "direct": true,
 "source": "Employer sites",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "first_seen": "2026-12-05"
 },
 {
@@ -9185,7 +9599,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://fcgov.csod.com/ux/ats/careersite/12/home/requisition/8705?c=fcgov&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "first_seen": "2026-11-25"
 },
 {
@@ -9365,7 +9779,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://jobs.smartrecruiters.com/SaludFamilyHealthCenters/744000164372669?utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "first_seen": "2026-11-24"
 },
 {
@@ -9401,7 +9815,7 @@
 "via": "Banner Health",
 "direct": true,
 "source": "Employer sites",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "first_seen": "2026-12-05"
 },
 {
@@ -9455,7 +9869,7 @@
 "via": "Banner Health",
 "direct": true,
 "source": "Employer sites",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "first_seen": "2026-11-30"
 },
 {
@@ -9527,7 +9941,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://www.applitrack.com/greeley/onlineapp/default.aspx?AppliTrackJobId=16186&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "first_seen": "2026-11-24"
 },
 {
@@ -9545,7 +9959,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://www.applitrack.com/greeley/onlineapp/default.aspx?AppliTrackJobId=16185&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "first_seen": "2026-11-24"
 },
 {
@@ -9887,7 +10301,7 @@
 "via": "Banner Health",
 "direct": true,
 "source": "Employer sites",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "first_seen": "2026-11-29"
 },
 {
@@ -9923,7 +10337,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://psdschools.schoolspring.com/?jobid=5911338&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "first_seen": "2026-11-24"
 },
 {
@@ -9941,7 +10355,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://psdschools.schoolspring.com/?jobid=5982972&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "first_seen": "2026-11-24"
 },
 {
@@ -9959,7 +10373,7 @@
 "via": "Banner Health",
 "direct": true,
 "source": "Employer sites",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "first_seen": "2026-12-05"
 },
 {
@@ -10157,7 +10571,7 @@
 "via": "Colorado State University",
 "direct": true,
 "source": "Employer sites",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "first_seen": "2026-12-05"
 },
 {
@@ -10175,7 +10589,7 @@
 "via": "Colorado State University",
 "direct": true,
 "source": "Employer sites",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "first_seen": "2026-12-05"
 },
 {
@@ -10193,7 +10607,7 @@
 "via": "Colorado State University",
 "direct": true,
 "source": "Employer sites",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "first_seen": "2026-12-05"
 },
 {
@@ -10229,7 +10643,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://unco.csod.com/ux/ats/careersite/1/home/requisition/1123?c=unco&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "first_seen": "2026-11-20"
 },
 {
@@ -10247,7 +10661,7 @@
 "via": "Colorado State University",
 "direct": true,
 "source": "Employer sites",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "first_seen": "2026-12-05"
 },
 {
@@ -10265,7 +10679,7 @@
 "via": "Colorado State University",
 "direct": true,
 "source": "Employer sites",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "first_seen": "2026-12-05"
 },
 {
@@ -10283,7 +10697,7 @@
 "via": "Colorado State University",
 "direct": true,
 "source": "Employer sites",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "first_seen": "2026-12-05"
 },
 {
@@ -10301,7 +10715,7 @@
 "via": "Colorado State University",
 "direct": true,
 "source": "Employer sites",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "first_seen": "2026-12-05"
 },
 {
@@ -10319,7 +10733,7 @@
 "via": "Colorado State University",
 "direct": true,
 "source": "Employer sites",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "first_seen": "2026-12-05"
 },
 {
@@ -10337,7 +10751,7 @@
 "via": "Colorado State University",
 "direct": true,
 "source": "Employer sites",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "first_seen": "2026-12-05"
 },
 {
@@ -10355,7 +10769,7 @@
 "via": "Colorado State University",
 "direct": true,
 "source": "Employer sites",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "first_seen": "2026-12-05"
 },
 {
@@ -10373,7 +10787,7 @@
 "via": "Colorado State University",
 "direct": true,
 "source": "Employer sites",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "first_seen": "2026-12-05"
 },
 {
@@ -10391,7 +10805,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://psdschools.schoolspring.com/?jobid=5960861&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "first_seen": "2026-11-21"
 },
 {
@@ -10409,7 +10823,7 @@
 "via": "Colorado State University",
 "direct": true,
 "source": "Employer sites",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "first_seen": "2026-12-05"
 },
 {
@@ -10427,7 +10841,7 @@
 "via": "Colorado State University",
 "direct": true,
 "source": "Employer sites",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "first_seen": "2026-12-05"
 },
 {
@@ -10445,7 +10859,7 @@
 "via": "Colorado State University",
 "direct": true,
 "source": "Employer sites",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "first_seen": "2026-12-05"
 },
 {
@@ -10463,7 +10877,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://www.applitrack.com/greeley/onlineapp/default.aspx?AppliTrackJobId=16184&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "first_seen": "2026-11-21"
 },
 {
@@ -10481,7 +10895,7 @@
 "via": "Colorado State University",
 "direct": true,
 "source": "Employer sites",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "first_seen": "2026-12-05"
 },
 {
@@ -10499,7 +10913,7 @@
 "via": "Colorado State University",
 "direct": true,
 "source": "Employer sites",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "first_seen": "2026-12-05"
 },
 {
@@ -10517,7 +10931,7 @@
 "via": "Colorado State University",
 "direct": true,
 "source": "Employer sites",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "first_seen": "2026-12-05"
 },
 {
@@ -10535,7 +10949,7 @@
 "via": "Colorado State University",
 "direct": true,
 "source": "Employer sites",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "first_seen": "2026-12-05"
 },
 {
@@ -10553,7 +10967,7 @@
 "via": "Colorado State University",
 "direct": true,
 "source": "Employer sites",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "first_seen": "2026-12-05"
 },
 {
@@ -10571,7 +10985,7 @@
 "via": "Colorado State University",
 "direct": true,
 "source": "Employer sites",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "first_seen": "2026-12-05"
 },
 {
@@ -10589,7 +11003,7 @@
 "via": "Colorado State University",
 "direct": true,
 "source": "Employer sites",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "first_seen": "2026-12-05"
 },
 {
@@ -10607,7 +11021,7 @@
 "via": "Banner Health",
 "direct": true,
 "source": "Employer sites",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "first_seen": "2026-11-29"
 },
 {
@@ -10625,7 +11039,7 @@
 "via": "Colorado State University",
 "direct": true,
 "source": "Employer sites",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "first_seen": "2026-12-05"
 },
 {
@@ -10643,7 +11057,7 @@
 "via": "Colorado State University",
 "direct": true,
 "source": "Employer sites",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "first_seen": "2026-12-05"
 },
 {
@@ -10661,7 +11075,7 @@
 "via": "Colorado State University",
 "direct": true,
 "source": "Employer sites",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "first_seen": "2026-12-05"
 },
 {
@@ -10697,7 +11111,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://www.applitrack.com/greeley/onlineapp/default.aspx?AppliTrackJobId=16182&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "first_seen": "2026-12-01"
 },
 {
@@ -10751,7 +11165,7 @@
 "via": "Colorado State University",
 "direct": true,
 "source": "Employer sites",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "first_seen": "2026-12-05"
 },
 {
@@ -10769,7 +11183,7 @@
 "via": "Colorado State University",
 "direct": true,
 "source": "Employer sites",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "first_seen": "2026-12-05"
 },
 {
@@ -10787,7 +11201,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://psdschools.schoolspring.com/?jobid=5981374&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "first_seen": "2026-11-20"
 },
 {
@@ -10805,7 +11219,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://psdschools.schoolspring.com/?jobid=5981366&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "first_seen": "2026-11-20"
 },
 {
@@ -10823,7 +11237,7 @@
 "via": "Colorado State University",
 "direct": true,
 "source": "Employer sites",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "first_seen": "2026-12-05"
 },
 {
@@ -10841,7 +11255,7 @@
 "via": "Colorado State University",
 "direct": true,
 "source": "Employer sites",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "first_seen": "2026-12-05"
 },
 {
@@ -10859,7 +11273,7 @@
 "via": "Colorado State University",
 "direct": true,
 "source": "Employer sites",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "first_seen": "2026-12-05"
 },
 {
@@ -10877,7 +11291,7 @@
 "via": "Colorado State University",
 "direct": true,
 "source": "Employer sites",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "first_seen": "2026-12-05"
 },
 {
@@ -10913,7 +11327,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://psdschools.schoolspring.com/?jobid=5999070&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "first_seen": "2026-11-20"
 },
 {
@@ -10931,7 +11345,7 @@
 "via": "Colorado State University",
 "direct": true,
 "source": "Employer sites",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "first_seen": "2026-12-05"
 },
 {
@@ -10985,7 +11399,7 @@
 "via": "Colorado State University",
 "direct": true,
 "source": "Employer sites",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "first_seen": "2026-12-05"
 },
 {
@@ -11003,7 +11417,7 @@
 "via": "Colorado State University",
 "direct": true,
 "source": "Employer sites",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "first_seen": "2026-12-05"
 },
 {
@@ -11021,7 +11435,7 @@
 "via": "Colorado State University",
 "direct": true,
 "source": "Employer sites",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "first_seen": "2026-12-05"
 },
 {
@@ -11039,7 +11453,7 @@
 "via": "Colorado State University",
 "direct": true,
 "source": "Employer sites",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "first_seen": "2026-12-05"
 },
 {
@@ -11057,7 +11471,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=efc2917c-9851-47b5-9929-8d0a710b4ca2&ccId=19000101_000001&lang=en_US&jobId=588600&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "first_seen": "2026-11-20"
 },
 {
@@ -11075,7 +11489,7 @@
 "via": "Banner Health",
 "direct": true,
 "source": "Employer sites",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "first_seen": "2026-11-23"
 },
 {
@@ -11129,7 +11543,7 @@
 "via": "Colorado State University",
 "direct": true,
 "source": "Employer sites",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "first_seen": "2026-12-05"
 },
 {
@@ -11147,7 +11561,7 @@
 "via": "Colorado State University",
 "direct": true,
 "source": "Employer sites",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "first_seen": "2026-12-05"
 },
 {
@@ -11165,7 +11579,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://www.applitrack.com/greeley/onlineapp/default.aspx?AppliTrackJobId=16179&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "first_seen": "2026-11-20"
 },
 {
@@ -11183,7 +11597,7 @@
 "via": "Colorado State University",
 "direct": true,
 "source": "Employer sites",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "first_seen": "2026-12-05"
 },
 {
@@ -11237,7 +11651,7 @@
 "via": "Colorado State University",
 "direct": true,
 "source": "Employer sites",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "first_seen": "2026-12-05"
 },
 {
@@ -11255,7 +11669,7 @@
 "via": "Colorado State University",
 "direct": true,
 "source": "Employer sites",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "first_seen": "2026-12-05"
 },
 {
@@ -11273,7 +11687,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://www.applitrack.com/greeley/onlineapp/default.aspx?AppliTrackJobId=16181&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "first_seen": "2026-11-20"
 },
 {
@@ -11291,7 +11705,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=efc2917c-9851-47b5-9929-8d0a710b4ca2&ccId=19000101_000001&lang=en_US&jobId=594351&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "first_seen": "2026-11-20"
 },
 {
@@ -11309,7 +11723,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://www.applitrack.com/greeley/onlineapp/default.aspx?AppliTrackJobId=16180&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "first_seen": "2026-11-20"
 },
 {
@@ -11399,7 +11813,7 @@
 "via": "Colorado State University",
 "direct": true,
 "source": "Employer sites",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "first_seen": "2026-12-05"
 },
 {
@@ -11471,7 +11885,7 @@
 "via": "Colorado State University",
 "direct": true,
 "source": "Employer sites",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "first_seen": "2026-12-05"
 },
 {
@@ -11489,7 +11903,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://psdschools.schoolspring.com/?jobid=5979848&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "first_seen": "2026-11-20"
 },
 {
@@ -11525,7 +11939,7 @@
 "via": "Colorado State University",
 "direct": true,
 "source": "Employer sites",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "first_seen": "2026-12-05"
 },
 {
@@ -11543,7 +11957,7 @@
 "via": "Banner Health",
 "direct": true,
 "source": "Employer sites",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "first_seen": "2026-12-05"
 },
 {
@@ -11561,7 +11975,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://www.applitrack.com/greeley/onlineapp/default.aspx?AppliTrackJobId=16187&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "first_seen": "2026-11-20"
 },
 {
@@ -11615,7 +12029,7 @@
 "via": "Colorado State University",
 "direct": true,
 "source": "Employer sites",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "first_seen": "2026-12-05"
 },
 {
@@ -11633,7 +12047,7 @@
 "via": "Colorado State University",
 "direct": true,
 "source": "Employer sites",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "first_seen": "2026-12-05"
 },
 {
@@ -11669,7 +12083,7 @@
 "via": "Colorado State University",
 "direct": true,
 "source": "Employer sites",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "first_seen": "2026-12-05"
 },
 {
@@ -11687,7 +12101,7 @@
 "via": "Colorado State University",
 "direct": true,
 "source": "Employer sites",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "first_seen": "2026-12-05"
 },
 {
@@ -11705,7 +12119,7 @@
 "via": "Colorado State University",
 "direct": true,
 "source": "Employer sites",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "first_seen": "2026-12-05"
 },
 {
@@ -11723,7 +12137,7 @@
 "via": "Colorado State University",
 "direct": true,
 "source": "Employer sites",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "first_seen": "2026-12-05"
 },
 {
@@ -11741,7 +12155,7 @@
 "via": "Colorado State University",
 "direct": true,
 "source": "Employer sites",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "first_seen": "2026-12-05"
 },
 {
@@ -11759,7 +12173,7 @@
 "via": "Colorado State University",
 "direct": true,
 "source": "Employer sites",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "first_seen": "2026-12-05"
 },
 {
@@ -11777,7 +12191,7 @@
 "via": "Colorado State University",
 "direct": true,
 "source": "Employer sites",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "first_seen": "2026-12-05"
 },
 {
@@ -11795,7 +12209,7 @@
 "via": "Colorado State University",
 "direct": true,
 "source": "Employer sites",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "first_seen": "2026-12-05"
 },
 {
@@ -11813,7 +12227,7 @@
 "via": "Colorado State University",
 "direct": true,
 "source": "Employer sites",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "first_seen": "2026-12-05"
 },
 {
@@ -11831,7 +12245,7 @@
 "via": "Colorado State University",
 "direct": true,
 "source": "Employer sites",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "first_seen": "2026-12-05"
 },
 {
@@ -11849,7 +12263,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=a70b4e51-0f48-41f7-bde6-f9a90b335781&ccId=19000101_000001&lang=en_US&jobId=970938&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "first_seen": "2026-11-20"
 },
 {
@@ -11867,7 +12281,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://www.applitrack.com/greeley/onlineapp/default.aspx?AppliTrackJobId=16167&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "first_seen": "2026-11-20"
 },
 {
@@ -11903,7 +12317,7 @@
 "via": "Colorado State University",
 "direct": true,
 "source": "Employer sites",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "first_seen": "2026-12-05"
 },
 {
@@ -11921,7 +12335,7 @@
 "via": "Colorado State University",
 "direct": true,
 "source": "Employer sites",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "first_seen": "2026-12-05"
 },
 {
@@ -11957,7 +12371,7 @@
 "via": "Banner Health",
 "direct": true,
 "source": "Employer sites",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "first_seen": "2026-12-05"
 },
 {
@@ -11975,7 +12389,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://psdschools.schoolspring.com/?jobid=5972478&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "first_seen": "2026-11-20"
 },
 {
@@ -11993,7 +12407,7 @@
 "via": "Colorado State University",
 "direct": true,
 "source": "Employer sites",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "first_seen": "2026-12-05"
 },
 {
@@ -12011,7 +12425,7 @@
 "via": "Colorado State University",
 "direct": true,
 "source": "Employer sites",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "first_seen": "2026-12-05"
 },
 {
@@ -12029,7 +12443,7 @@
 "via": "Colorado State University",
 "direct": true,
 "source": "Employer sites",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "first_seen": "2026-12-05"
 },
 {
@@ -12101,7 +12515,7 @@
 "via": "Colorado State University",
 "direct": true,
 "source": "Employer sites",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "first_seen": "2026-12-05"
 },
 {
@@ -12119,7 +12533,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://psdschools.schoolspring.com/?jobid=5969688&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "first_seen": "2026-11-20"
 },
 {
@@ -12137,7 +12551,7 @@
 "via": "Colorado State University",
 "direct": true,
 "source": "Employer sites",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "first_seen": "2026-12-05"
 },
 {
@@ -12155,7 +12569,7 @@
 "via": "Colorado State University",
 "direct": true,
 "source": "Employer sites",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "first_seen": "2026-12-05"
 },
 {
@@ -12173,7 +12587,7 @@
 "via": "Colorado State University",
 "direct": true,
 "source": "Employer sites",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "first_seen": "2026-12-05"
 },
 {
@@ -12191,7 +12605,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://www.applitrack.com/greeley/onlineapp/default.aspx?AppliTrackJobId=16169&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "first_seen": "2026-11-20"
 },
 {
@@ -12209,7 +12623,7 @@
 "via": "Banner Health",
 "direct": true,
 "source": "Employer sites",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "first_seen": "2026-12-03"
 },
 {
@@ -12227,7 +12641,7 @@
 "via": "Colorado State University",
 "direct": true,
 "source": "Employer sites",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "first_seen": "2026-12-05"
 },
 {
@@ -12245,7 +12659,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://psdschools.schoolspring.com/?jobid=5826080&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "first_seen": "2026-11-20"
 },
 {
@@ -12263,7 +12677,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://unco.csod.com/ux/ats/careersite/1/home/requisition/1116?c=unco&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "first_seen": "2026-11-20"
 },
 {
@@ -12281,7 +12695,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://www.applitrack.com/greeley/onlineapp/default.aspx?AppliTrackJobId=16168&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "first_seen": "2026-11-20"
 },
 {
@@ -12299,7 +12713,7 @@
 "via": "Colorado State University",
 "direct": true,
 "source": "Employer sites",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "first_seen": "2026-12-05"
 },
 {
@@ -12317,7 +12731,7 @@
 "via": "Colorado State University",
 "direct": true,
 "source": "Employer sites",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "first_seen": "2026-12-05"
 },
 {
@@ -12335,7 +12749,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://www.applitrack.com/greeley/onlineapp/default.aspx?AppliTrackJobId=16165&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "first_seen": "2026-11-20"
 },
 {
@@ -12371,7 +12785,7 @@
 "via": "Colorado State University",
 "direct": true,
 "source": "Employer sites",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "first_seen": "2026-12-05"
 },
 {
@@ -12389,7 +12803,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://unco.csod.com/ux/ats/careersite/1/home/requisition/1112?c=unco&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "first_seen": "2026-11-20"
 },
 {
@@ -12425,7 +12839,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://psdschools.schoolspring.com/?jobid=5928516&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "first_seen": "2026-11-20"
 },
 {
@@ -12443,7 +12857,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=a70b4e51-0f48-41f7-bde6-f9a90b335781&ccId=19000101_000001&lang=en_US&jobId=970760&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "first_seen": "2026-11-20"
 },
 {
@@ -12461,7 +12875,7 @@
 "via": "Colorado State University",
 "direct": true,
 "source": "Employer sites",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "first_seen": "2026-12-05"
 },
 {
@@ -12479,7 +12893,7 @@
 "via": "Colorado State University",
 "direct": true,
 "source": "Employer sites",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "first_seen": "2026-12-05"
 },
 {
@@ -12497,7 +12911,7 @@
 "via": "Colorado State University",
 "direct": true,
 "source": "Employer sites",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "first_seen": "2026-12-05"
 },
 {
@@ -12515,7 +12929,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://unco.csod.com/ux/ats/careersite/1/home/requisition/1117?c=unco&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "first_seen": "2026-11-20"
 },
 {
@@ -12533,7 +12947,7 @@
 "via": "Colorado State University",
 "direct": true,
 "source": "Employer sites",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "first_seen": "2026-12-05"
 },
 {
@@ -12551,7 +12965,7 @@
 "via": "Banner Health",
 "direct": true,
 "source": "Employer sites",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "first_seen": "2026-12-05"
 },
 {
@@ -12569,7 +12983,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://www.applitrack.com/greeley/onlineapp/default.aspx?AppliTrackJobId=16164&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "first_seen": "2026-11-20"
 },
 {
@@ -12587,7 +13001,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://psdschools.schoolspring.com/?jobid=5497752&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "first_seen": "2026-11-20"
 },
 {
@@ -12605,7 +13019,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://psdschools.schoolspring.com/?jobid=5986041&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "first_seen": "2026-11-20"
 },
 {
@@ -12623,7 +13037,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://psdschools.schoolspring.com/?jobid=5954813&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "first_seen": "2026-11-20"
 },
 {
@@ -12641,7 +13055,7 @@
 "via": "Colorado State University",
 "direct": true,
 "source": "Employer sites",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "first_seen": "2026-12-05"
 },
 {
@@ -12659,7 +13073,7 @@
 "via": "Colorado State University",
 "direct": true,
 "source": "Employer sites",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "first_seen": "2026-12-05"
 },
 {
@@ -12677,7 +13091,7 @@
 "via": "Colorado State University",
 "direct": true,
 "source": "Employer sites",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "first_seen": "2026-12-05"
 },
 {
@@ -12695,7 +13109,7 @@
 "via": "Colorado State University",
 "direct": true,
 "source": "Employer sites",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "first_seen": "2026-12-05"
 },
 {
@@ -12713,7 +13127,7 @@
 "via": "Colorado State University",
 "direct": true,
 "source": "Employer sites",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "first_seen": "2026-12-05"
 },
 {
@@ -12731,7 +13145,7 @@
 "via": "Colorado State University",
 "direct": true,
 "source": "Employer sites",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "first_seen": "2026-12-05"
 },
 {
@@ -12749,7 +13163,7 @@
 "via": "Colorado State University",
 "direct": true,
 "source": "Employer sites",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "first_seen": "2026-12-05"
 },
 {
@@ -12767,7 +13181,7 @@
 "via": "Colorado State University",
 "direct": true,
 "source": "Employer sites",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "first_seen": "2026-12-05"
 },
 {
@@ -12785,7 +13199,7 @@
 "via": "Colorado State University",
 "direct": true,
 "source": "Employer sites",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "first_seen": "2026-12-05"
 },
 {
@@ -12803,7 +13217,7 @@
 "via": "Colorado State University",
 "direct": true,
 "source": "Employer sites",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "first_seen": "2026-12-05"
 },
 {
@@ -12861,24 +13275,6 @@
 "first_seen": "2026-12-05"
 },
 {
-"title": "Tobacco Interventionist",
-"company": "Colorado State University",
-"town": "Fort Collins",
-"type": "",
-"category": "Government & Public Service",
-"pay": "",
-"pay_sort": 0,
-"posted": "2026-11-05",
-"description": "",
-"apply_url": "https://csusystem.wd12.myworkdayjobs.com/fortcollins_careers/job/Fort-Collins-CO/Tobacco-Interventionist_R2026108142-1?utm_source=scoutandtell&utm_medium=jobboard",
-"id": "4975fc7c2169",
-"via": "Colorado State University",
-"direct": true,
-"source": "Employer sites",
-"last_seen": "2026-12-06",
-"first_seen": "2026-12-05"
-},
-{
 "title": "Theatre Instructor - Open Pool",
 "company": "Colorado State University",
 "town": "Fort Collins",
@@ -12893,7 +13289,7 @@
 "via": "Colorado State University",
 "direct": true,
 "source": "Employer sites",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "first_seen": "2026-12-05"
 },
 {
@@ -12911,7 +13307,7 @@
 "via": "Colorado State University",
 "direct": true,
 "source": "Employer sites",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "first_seen": "2026-12-05"
 },
 {
@@ -12947,7 +13343,7 @@
 "via": "Colorado State University",
 "direct": true,
 "source": "Employer sites",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "first_seen": "2026-12-05"
 },
 {
@@ -12965,7 +13361,7 @@
 "via": "Colorado State University",
 "direct": true,
 "source": "Employer sites",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "first_seen": "2026-12-05"
 },
 {
@@ -12983,7 +13379,7 @@
 "via": "Colorado State University",
 "direct": true,
 "source": "Employer sites",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "first_seen": "2026-12-05"
 },
 {
@@ -13001,7 +13397,7 @@
 "via": "Colorado State University",
 "direct": true,
 "source": "Employer sites",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "first_seen": "2026-12-05"
 },
 {
@@ -13019,7 +13415,7 @@
 "via": "Colorado State University",
 "direct": true,
 "source": "Employer sites",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "first_seen": "2026-12-05"
 },
 {
@@ -13037,7 +13433,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://www.applitrack.com/greeley/onlineapp/default.aspx?AppliTrackJobId=16163&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "first_seen": "2026-11-20"
 },
 {
@@ -13055,7 +13451,7 @@
 "via": "Colorado State University",
 "direct": true,
 "source": "Employer sites",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "first_seen": "2026-12-05"
 },
 {
@@ -13073,7 +13469,7 @@
 "via": "Colorado State University",
 "direct": true,
 "source": "Employer sites",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "first_seen": "2026-12-05"
 },
 {
@@ -13091,7 +13487,7 @@
 "via": "Colorado State University",
 "direct": true,
 "source": "Employer sites",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "first_seen": "2026-12-05"
 },
 {
@@ -13109,7 +13505,7 @@
 "via": "Colorado State University",
 "direct": true,
 "source": "Employer sites",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "first_seen": "2026-12-05"
 },
 {
@@ -13127,7 +13523,7 @@
 "via": "Colorado State University",
 "direct": true,
 "source": "Employer sites",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "first_seen": "2026-12-05"
 },
 {
@@ -13145,7 +13541,7 @@
 "via": "Colorado State University",
 "direct": true,
 "source": "Employer sites",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "first_seen": "2026-12-05"
 },
 {
@@ -13163,7 +13559,7 @@
 "via": "Colorado State University",
 "direct": true,
 "source": "Employer sites",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "first_seen": "2026-12-05"
 },
 {
@@ -13181,7 +13577,7 @@
 "via": "Colorado State University",
 "direct": true,
 "source": "Employer sites",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "first_seen": "2026-12-05"
 },
 {
@@ -13199,7 +13595,7 @@
 "via": "Colorado State University",
 "direct": true,
 "source": "Employer sites",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "first_seen": "2026-12-05"
 },
 {
@@ -13217,7 +13613,7 @@
 "via": "Colorado State University",
 "direct": true,
 "source": "Employer sites",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "first_seen": "2026-12-05"
 },
 {
@@ -13235,7 +13631,7 @@
 "via": "Colorado State University",
 "direct": true,
 "source": "Employer sites",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "first_seen": "2026-12-05"
 },
 {
@@ -13253,7 +13649,7 @@
 "via": "Colorado State University",
 "direct": true,
 "source": "Employer sites",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "first_seen": "2026-12-05"
 },
 {
@@ -13271,7 +13667,7 @@
 "via": "Colorado State University",
 "direct": true,
 "source": "Employer sites",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "first_seen": "2026-12-05"
 },
 {
@@ -13289,7 +13685,7 @@
 "via": "Colorado State University",
 "direct": true,
 "source": "Employer sites",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "first_seen": "2026-12-05"
 },
 {
@@ -13307,7 +13703,7 @@
 "via": "Colorado State University",
 "direct": true,
 "source": "Employer sites",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "first_seen": "2026-12-05"
 },
 {
@@ -13325,7 +13721,7 @@
 "via": "Colorado State University",
 "direct": true,
 "source": "Employer sites",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "first_seen": "2026-12-05"
 },
 {
@@ -13343,7 +13739,7 @@
 "via": "Colorado State University",
 "direct": true,
 "source": "Employer sites",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "first_seen": "2026-12-05"
 },
 {
@@ -13361,7 +13757,7 @@
 "via": "Colorado State University",
 "direct": true,
 "source": "Employer sites",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "first_seen": "2026-12-05"
 },
 {
@@ -13379,7 +13775,7 @@
 "via": "Colorado State University",
 "direct": true,
 "source": "Employer sites",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "first_seen": "2026-12-05"
 },
 {
@@ -13397,7 +13793,7 @@
 "via": "Colorado State University",
 "direct": true,
 "source": "Employer sites",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "first_seen": "2026-12-05"
 },
 {
@@ -13415,7 +13811,7 @@
 "via": "Colorado State University",
 "direct": true,
 "source": "Employer sites",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "first_seen": "2026-12-05"
 },
 {
@@ -13433,7 +13829,7 @@
 "via": "Colorado State University",
 "direct": true,
 "source": "Employer sites",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "first_seen": "2026-12-05"
 },
 {
@@ -13451,7 +13847,7 @@
 "via": "Colorado State University",
 "direct": true,
 "source": "Employer sites",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "first_seen": "2026-12-05"
 },
 {
@@ -13469,7 +13865,7 @@
 "via": "Colorado State University",
 "direct": true,
 "source": "Employer sites",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "first_seen": "2026-12-05"
 },
 {
@@ -13487,7 +13883,7 @@
 "via": "Banner Health",
 "direct": true,
 "source": "Employer sites",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "first_seen": "2026-11-30"
 },
 {
@@ -13505,7 +13901,7 @@
 "via": "Banner Health",
 "direct": true,
 "source": "Employer sites",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "first_seen": "2026-12-05"
 },
 {
@@ -13523,7 +13919,7 @@
 "via": "Banner Health",
 "direct": true,
 "source": "Employer sites",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "first_seen": "2026-11-29"
 },
 {
@@ -13541,7 +13937,7 @@
 "via": "Banner Health",
 "direct": true,
 "source": "Employer sites",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "first_seen": "2026-11-30"
 },
 {
@@ -13559,7 +13955,7 @@
 "via": "Colorado State University",
 "direct": true,
 "source": "Employer sites",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "first_seen": "2026-12-05"
 },
 {
@@ -13577,7 +13973,7 @@
 "via": "Colorado State University",
 "direct": true,
 "source": "Employer sites",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "first_seen": "2026-12-05"
 },
 {
@@ -13595,7 +13991,7 @@
 "via": "Colorado State University",
 "direct": true,
 "source": "Employer sites",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "first_seen": "2026-12-05"
 },
 {
@@ -13613,7 +14009,7 @@
 "via": "Colorado State University",
 "direct": true,
 "source": "Employer sites",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "first_seen": "2026-12-05"
 },
 {
@@ -13631,7 +14027,7 @@
 "via": "Colorado State University",
 "direct": true,
 "source": "Employer sites",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "first_seen": "2026-12-05"
 },
 {
@@ -13649,7 +14045,7 @@
 "via": "Colorado State University",
 "direct": true,
 "source": "Employer sites",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "first_seen": "2026-12-05"
 },
 {
@@ -13667,7 +14063,7 @@
 "via": "Colorado State University",
 "direct": true,
 "source": "Employer sites",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "first_seen": "2026-12-05"
 },
 {
@@ -13685,7 +14081,7 @@
 "via": "Colorado State University",
 "direct": true,
 "source": "Employer sites",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "first_seen": "2026-12-05"
 },
 {
@@ -13703,7 +14099,7 @@
 "via": "Colorado State University",
 "direct": true,
 "source": "Employer sites",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "first_seen": "2026-12-05"
 },
 {
@@ -13721,7 +14117,7 @@
 "via": "Colorado State University",
 "direct": true,
 "source": "Employer sites",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "first_seen": "2026-12-05"
 },
 {
@@ -13739,7 +14135,7 @@
 "via": "Colorado State University",
 "direct": true,
 "source": "Employer sites",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "first_seen": "2026-12-05"
 },
 {
@@ -13775,7 +14171,7 @@
 "via": "Colorado State University",
 "direct": true,
 "source": "Employer sites",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "first_seen": "2026-12-05"
 },
 {
@@ -13793,7 +14189,7 @@
 "via": "Colorado State University",
 "direct": true,
 "source": "Employer sites",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "first_seen": "2026-12-05"
 },
 {
@@ -13811,7 +14207,7 @@
 "via": "Colorado State University",
 "direct": true,
 "source": "Employer sites",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "first_seen": "2026-12-05"
 },
 {
@@ -13829,7 +14225,7 @@
 "via": "Colorado State University",
 "direct": true,
 "source": "Employer sites",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "first_seen": "2026-12-05"
 },
 {
@@ -13847,7 +14243,7 @@
 "via": "Colorado State University",
 "direct": true,
 "source": "Employer sites",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "first_seen": "2026-12-05"
 },
 {
@@ -13865,7 +14261,7 @@
 "via": "Colorado State University",
 "direct": true,
 "source": "Employer sites",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "first_seen": "2026-12-05"
 },
 {
@@ -13883,7 +14279,7 @@
 "via": "Colorado State University",
 "direct": true,
 "source": "Employer sites",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "first_seen": "2026-12-05"
 },
 {
@@ -13901,7 +14297,7 @@
 "via": "Colorado State University",
 "direct": true,
 "source": "Employer sites",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "first_seen": "2026-12-05"
 },
 {
@@ -13919,7 +14315,7 @@
 "via": "Colorado State University",
 "direct": true,
 "source": "Employer sites",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "first_seen": "2026-12-05"
 },
 {
@@ -13973,7 +14369,7 @@
 "via": "Colorado State University",
 "direct": true,
 "source": "Employer sites",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "first_seen": "2026-12-05"
 },
 {
@@ -13991,7 +14387,7 @@
 "via": "Colorado State University",
 "direct": true,
 "source": "Employer sites",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "first_seen": "2026-12-05"
 },
 {
@@ -14009,7 +14405,7 @@
 "via": "Colorado State University",
 "direct": true,
 "source": "Employer sites",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "first_seen": "2026-12-05"
 },
 {
@@ -14027,7 +14423,7 @@
 "via": "Colorado State University",
 "direct": true,
 "source": "Employer sites",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "first_seen": "2026-12-05"
 },
 {
@@ -14045,7 +14441,7 @@
 "via": "Colorado State University",
 "direct": true,
 "source": "Employer sites",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "first_seen": "2026-12-05"
 },
 {
@@ -14063,7 +14459,7 @@
 "via": "Colorado State University",
 "direct": true,
 "source": "Employer sites",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "first_seen": "2026-12-05"
 },
 {
@@ -14081,7 +14477,7 @@
 "via": "Colorado State University",
 "direct": true,
 "source": "Employer sites",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "first_seen": "2026-12-05"
 },
 {
@@ -14099,7 +14495,7 @@
 "via": "Colorado State University",
 "direct": true,
 "source": "Employer sites",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "first_seen": "2026-12-05"
 },
 {
@@ -14117,7 +14513,7 @@
 "via": "Colorado State University",
 "direct": true,
 "source": "Employer sites",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "first_seen": "2026-12-05"
 },
 {
@@ -14135,7 +14531,7 @@
 "via": "Colorado State University",
 "direct": true,
 "source": "Employer sites",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "first_seen": "2026-12-05"
 },
 {
@@ -14153,7 +14549,7 @@
 "via": "Colorado State University",
 "direct": true,
 "source": "Employer sites",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "first_seen": "2026-12-05"
 },
 {
@@ -14171,7 +14567,7 @@
 "via": "Colorado State University",
 "direct": true,
 "source": "Employer sites",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "first_seen": "2026-12-05"
 },
 {
@@ -14189,7 +14585,7 @@
 "via": "Colorado State University",
 "direct": true,
 "source": "Employer sites",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "first_seen": "2026-12-05"
 },
 {
@@ -14207,7 +14603,7 @@
 "via": "Colorado State University",
 "direct": true,
 "source": "Employer sites",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "first_seen": "2026-12-05"
 },
 {
@@ -14225,7 +14621,7 @@
 "via": "Colorado State University",
 "direct": true,
 "source": "Employer sites",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "first_seen": "2026-12-05"
 },
 {
@@ -14243,7 +14639,7 @@
 "via": "Colorado State University",
 "direct": true,
 "source": "Employer sites",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "first_seen": "2026-12-05"
 },
 {
@@ -14261,7 +14657,7 @@
 "via": "Colorado State University",
 "direct": true,
 "source": "Employer sites",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "first_seen": "2026-12-05"
 },
 {
@@ -14279,7 +14675,7 @@
 "via": "Colorado State University",
 "direct": true,
 "source": "Employer sites",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "first_seen": "2026-12-05"
 },
 {
@@ -14297,7 +14693,7 @@
 "via": "Colorado State University",
 "direct": true,
 "source": "Employer sites",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "first_seen": "2026-12-05"
 },
 {
@@ -14315,7 +14711,7 @@
 "via": "Colorado State University",
 "direct": true,
 "source": "Employer sites",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "first_seen": "2026-12-05"
 },
 {
@@ -14333,7 +14729,7 @@
 "via": "Colorado State University",
 "direct": true,
 "source": "Employer sites",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "first_seen": "2026-12-05"
 },
 {
@@ -14351,7 +14747,7 @@
 "via": "Colorado State University",
 "direct": true,
 "source": "Employer sites",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "first_seen": "2026-12-05"
 },
 {
@@ -14369,7 +14765,7 @@
 "via": "Colorado State University",
 "direct": true,
 "source": "Employer sites",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "first_seen": "2026-12-05"
 },
 {
@@ -14387,7 +14783,7 @@
 "via": "Colorado State University",
 "direct": true,
 "source": "Employer sites",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "first_seen": "2026-12-05"
 },
 {
@@ -14405,7 +14801,7 @@
 "via": "Colorado State University",
 "direct": true,
 "source": "Employer sites",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "first_seen": "2026-12-05"
 },
 {
@@ -14423,7 +14819,7 @@
 "via": "Colorado State University",
 "direct": true,
 "source": "Employer sites",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "first_seen": "2026-12-05"
 },
 {
@@ -14441,7 +14837,7 @@
 "via": "Colorado State University",
 "direct": true,
 "source": "Employer sites",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "first_seen": "2026-12-05"
 },
 {
@@ -14459,7 +14855,7 @@
 "via": "Colorado State University",
 "direct": true,
 "source": "Employer sites",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "first_seen": "2026-12-05"
 },
 {
@@ -14477,7 +14873,7 @@
 "via": "Colorado State University",
 "direct": true,
 "source": "Employer sites",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "first_seen": "2026-12-05"
 },
 {
@@ -14495,7 +14891,7 @@
 "via": "Colorado State University",
 "direct": true,
 "source": "Employer sites",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "first_seen": "2026-12-05"
 },
 {
@@ -14513,7 +14909,7 @@
 "via": "Colorado State University",
 "direct": true,
 "source": "Employer sites",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "first_seen": "2026-12-05"
 },
 {
@@ -14531,7 +14927,7 @@
 "via": "Colorado State University",
 "direct": true,
 "source": "Employer sites",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "first_seen": "2026-12-05"
 },
 {
@@ -14549,7 +14945,7 @@
 "via": "Colorado State University",
 "direct": true,
 "source": "Employer sites",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "first_seen": "2026-12-05"
 },
 {
@@ -14567,7 +14963,7 @@
 "via": "Colorado State University",
 "direct": true,
 "source": "Employer sites",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "first_seen": "2026-12-05"
 },
 {
@@ -14585,7 +14981,7 @@
 "via": "Colorado State University",
 "direct": true,
 "source": "Employer sites",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "first_seen": "2026-12-05"
 },
 {
@@ -14603,7 +14999,7 @@
 "via": "Colorado State University",
 "direct": true,
 "source": "Employer sites",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "first_seen": "2026-12-05"
 },
 {
@@ -14621,7 +15017,7 @@
 "via": "Colorado State University",
 "direct": true,
 "source": "Employer sites",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "first_seen": "2026-12-05"
 },
 {
@@ -14639,7 +15035,7 @@
 "via": "Colorado State University",
 "direct": true,
 "source": "Employer sites",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "first_seen": "2026-12-05"
 },
 {
@@ -14657,7 +15053,7 @@
 "via": "Colorado State University",
 "direct": true,
 "source": "Employer sites",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "first_seen": "2026-12-05"
 },
 {
@@ -14675,7 +15071,7 @@
 "via": "Colorado State University",
 "direct": true,
 "source": "Employer sites",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "first_seen": "2026-12-05"
 },
 {
@@ -14693,7 +15089,7 @@
 "via": "Colorado State University",
 "direct": true,
 "source": "Employer sites",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "first_seen": "2026-12-05"
 },
 {
@@ -14711,7 +15107,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://www.applitrack.com/greeley/onlineapp/default.aspx?AppliTrackJobId=16162&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "first_seen": "2026-12-02"
 },
 {
@@ -14729,7 +15125,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://www.applitrack.com/greeley/onlineapp/default.aspx?AppliTrackJobId=16161&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "first_seen": "2026-11-20"
 },
 {
@@ -14747,7 +15143,7 @@
 "via": "Colorado State University",
 "direct": true,
 "source": "Employer sites",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "first_seen": "2026-12-05"
 },
 {
@@ -14765,7 +15161,7 @@
 "via": "Colorado State University",
 "direct": true,
 "source": "Employer sites",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "first_seen": "2026-12-05"
 },
 {
@@ -14783,7 +15179,7 @@
 "via": "Colorado State University",
 "direct": true,
 "source": "Employer sites",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "first_seen": "2026-12-05"
 },
 {
@@ -14801,7 +15197,7 @@
 "via": "Colorado State University",
 "direct": true,
 "source": "Employer sites",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "first_seen": "2026-12-05"
 },
 {
@@ -14819,7 +15215,7 @@
 "via": "Colorado State University",
 "direct": true,
 "source": "Employer sites",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "first_seen": "2026-12-05"
 },
 {
@@ -14837,7 +15233,7 @@
 "via": "Colorado State University",
 "direct": true,
 "source": "Employer sites",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "first_seen": "2026-12-05"
 },
 {
@@ -14855,7 +15251,7 @@
 "via": "Colorado State University",
 "direct": true,
 "source": "Employer sites",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "first_seen": "2026-12-05"
 },
 {
@@ -14873,7 +15269,7 @@
 "via": "Colorado State University",
 "direct": true,
 "source": "Employer sites",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "first_seen": "2026-12-05"
 },
 {
@@ -14891,7 +15287,7 @@
 "via": "Colorado State University",
 "direct": true,
 "source": "Employer sites",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "first_seen": "2026-12-05"
 },
 {
@@ -14909,7 +15305,7 @@
 "via": "Colorado State University",
 "direct": true,
 "source": "Employer sites",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "first_seen": "2026-12-05"
 },
 {
@@ -14927,7 +15323,7 @@
 "via": "Colorado State University",
 "direct": true,
 "source": "Employer sites",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "first_seen": "2026-12-05"
 },
 {
@@ -14945,7 +15341,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://fcgov.csod.com/ux/ats/careersite/12/home/requisition/7980?c=fcgov&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "first_seen": "2026-11-20"
 },
 {
@@ -14963,7 +15359,7 @@
 "via": "Colorado State University",
 "direct": true,
 "source": "Employer sites",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "first_seen": "2026-12-05"
 },
 {
@@ -14981,7 +15377,7 @@
 "via": "Colorado State University",
 "direct": true,
 "source": "Employer sites",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "first_seen": "2026-12-05"
 },
 {
@@ -14999,7 +15395,7 @@
 "via": "Colorado State University",
 "direct": true,
 "source": "Employer sites",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "first_seen": "2026-12-05"
 },
 {
@@ -15017,7 +15413,7 @@
 "via": "Colorado State University",
 "direct": true,
 "source": "Employer sites",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "first_seen": "2026-12-05"
 },
 {
@@ -15035,7 +15431,7 @@
 "via": "Colorado State University",
 "direct": true,
 "source": "Employer sites",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "first_seen": "2026-12-05"
 },
 {
@@ -15053,7 +15449,7 @@
 "via": "Colorado State University",
 "direct": true,
 "source": "Employer sites",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "first_seen": "2026-12-05"
 },
 {
@@ -15071,7 +15467,7 @@
 "via": "Colorado State University",
 "direct": true,
 "source": "Employer sites",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "first_seen": "2026-12-05"
 },
 {
@@ -15089,7 +15485,7 @@
 "via": "Colorado State University",
 "direct": true,
 "source": "Employer sites",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "first_seen": "2026-12-05"
 },
 {
@@ -15107,7 +15503,7 @@
 "via": "Colorado State University",
 "direct": true,
 "source": "Employer sites",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "first_seen": "2026-12-05"
 },
 {
@@ -15125,7 +15521,7 @@
 "via": "Colorado State University",
 "direct": true,
 "source": "Employer sites",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "first_seen": "2026-12-05"
 },
 {
@@ -15143,7 +15539,7 @@
 "via": "Colorado State University",
 "direct": true,
 "source": "Employer sites",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "first_seen": "2026-12-05"
 },
 {
@@ -15161,7 +15557,7 @@
 "via": "Colorado State University",
 "direct": true,
 "source": "Employer sites",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "first_seen": "2026-12-05"
 },
 {
@@ -15179,7 +15575,7 @@
 "via": "Colorado State University",
 "direct": true,
 "source": "Employer sites",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "first_seen": "2026-12-05"
 },
 {
@@ -15197,7 +15593,7 @@
 "via": "Colorado State University",
 "direct": true,
 "source": "Employer sites",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "first_seen": "2026-12-05"
 },
 {
@@ -15215,7 +15611,7 @@
 "via": "Colorado State University",
 "direct": true,
 "source": "Employer sites",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "first_seen": "2026-12-05"
 },
 {
@@ -15233,7 +15629,7 @@
 "via": "Colorado State University",
 "direct": true,
 "source": "Employer sites",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "first_seen": "2026-12-05"
 },
 {
@@ -15251,7 +15647,7 @@
 "via": "Colorado State University",
 "direct": true,
 "source": "Employer sites",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "first_seen": "2026-12-05"
 },
 {
@@ -15269,7 +15665,7 @@
 "via": "Colorado State University",
 "direct": true,
 "source": "Employer sites",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "first_seen": "2026-12-05"
 },
 {
@@ -15287,7 +15683,7 @@
 "via": "Colorado State University",
 "direct": true,
 "source": "Employer sites",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "first_seen": "2026-12-05"
 },
 {
@@ -15305,7 +15701,7 @@
 "via": "Colorado State University",
 "direct": true,
 "source": "Employer sites",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "first_seen": "2026-12-05"
 },
 {
@@ -15323,7 +15719,7 @@
 "via": "Colorado State University",
 "direct": true,
 "source": "Employer sites",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "first_seen": "2026-12-05"
 },
 {
@@ -15341,7 +15737,7 @@
 "via": "Colorado State University",
 "direct": true,
 "source": "Employer sites",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "first_seen": "2026-12-05"
 },
 {
@@ -15359,7 +15755,7 @@
 "via": "Colorado State University",
 "direct": true,
 "source": "Employer sites",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "first_seen": "2026-12-05"
 },
 {
@@ -15377,7 +15773,7 @@
 "via": "Colorado State University",
 "direct": true,
 "source": "Employer sites",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "first_seen": "2026-12-05"
 },
 {
@@ -15395,7 +15791,7 @@
 "via": "Colorado State University",
 "direct": true,
 "source": "Employer sites",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "first_seen": "2026-12-05"
 },
 {
@@ -15413,7 +15809,7 @@
 "via": "Colorado State University",
 "direct": true,
 "source": "Employer sites",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "first_seen": "2026-12-05"
 },
 {
@@ -15431,7 +15827,7 @@
 "via": "Colorado State University",
 "direct": true,
 "source": "Employer sites",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "first_seen": "2026-12-05"
 },
 {
@@ -15449,7 +15845,7 @@
 "via": "Colorado State University",
 "direct": true,
 "source": "Employer sites",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "first_seen": "2026-12-05"
 },
 {
@@ -15467,7 +15863,7 @@
 "via": "Colorado State University",
 "direct": true,
 "source": "Employer sites",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "first_seen": "2026-12-05"
 },
 {
@@ -15485,7 +15881,7 @@
 "via": "Colorado State University",
 "direct": true,
 "source": "Employer sites",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "first_seen": "2026-12-05"
 },
 {
@@ -15503,7 +15899,7 @@
 "via": "Colorado State University",
 "direct": true,
 "source": "Employer sites",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "first_seen": "2026-12-05"
 },
 {
@@ -15521,7 +15917,7 @@
 "via": "Banner Health",
 "direct": true,
 "source": "Employer sites",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "first_seen": "2026-12-05"
 },
 {
@@ -15557,7 +15953,7 @@
 "via": "Colorado State University",
 "direct": true,
 "source": "Employer sites",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "first_seen": "2026-12-05"
 },
 {
@@ -15575,7 +15971,7 @@
 "via": "Colorado State University",
 "direct": true,
 "source": "Employer sites",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "first_seen": "2026-12-05"
 },
 {
@@ -15593,7 +15989,7 @@
 "via": "Colorado State University",
 "direct": true,
 "source": "Employer sites",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "first_seen": "2026-12-05"
 },
 {
@@ -15611,7 +16007,7 @@
 "via": "Colorado State University",
 "direct": true,
 "source": "Employer sites",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "first_seen": "2026-12-05"
 },
 {
@@ -15629,7 +16025,7 @@
 "via": "Colorado State University",
 "direct": true,
 "source": "Employer sites",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "first_seen": "2026-12-05"
 },
 {
@@ -15647,7 +16043,7 @@
 "via": "Colorado State University",
 "direct": true,
 "source": "Employer sites",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "first_seen": "2026-12-05"
 },
 {
@@ -15665,7 +16061,7 @@
 "via": "Colorado State University",
 "direct": true,
 "source": "Employer sites",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "first_seen": "2026-12-05"
 },
 {
@@ -15683,7 +16079,7 @@
 "via": "Colorado State University",
 "direct": true,
 "source": "Employer sites",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "first_seen": "2026-12-05"
 },
 {
@@ -15701,7 +16097,7 @@
 "via": "Banner Health",
 "direct": true,
 "source": "Employer sites",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "first_seen": "2026-11-29"
 },
 {
@@ -15719,7 +16115,7 @@
 "via": "Colorado State University",
 "direct": true,
 "source": "Employer sites",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "first_seen": "2026-12-05"
 },
 {
@@ -15737,7 +16133,7 @@
 "via": "Colorado State University",
 "direct": true,
 "source": "Employer sites",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "first_seen": "2026-12-05"
 },
 {
@@ -15755,7 +16151,7 @@
 "via": "Colorado State University",
 "direct": true,
 "source": "Employer sites",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "first_seen": "2026-12-05"
 },
 {
@@ -15773,7 +16169,7 @@
 "via": "Colorado State University",
 "direct": true,
 "source": "Employer sites",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "first_seen": "2026-12-05"
 },
 {
@@ -15791,7 +16187,7 @@
 "via": "Colorado State University",
 "direct": true,
 "source": "Employer sites",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "first_seen": "2026-12-05"
 },
 {
@@ -15809,7 +16205,7 @@
 "via": "Colorado State University",
 "direct": true,
 "source": "Employer sites",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "first_seen": "2026-12-05"
 },
 {
@@ -15827,7 +16223,7 @@
 "via": "Colorado State University",
 "direct": true,
 "source": "Employer sites",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "first_seen": "2026-12-05"
 },
 {
@@ -15845,7 +16241,7 @@
 "via": "Colorado State University",
 "direct": true,
 "source": "Employer sites",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "first_seen": "2026-12-05"
 },
 {
@@ -15863,7 +16259,7 @@
 "via": "Colorado State University",
 "direct": true,
 "source": "Employer sites",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "first_seen": "2026-12-05"
 },
 {
@@ -15881,7 +16277,7 @@
 "via": "Colorado State University",
 "direct": true,
 "source": "Employer sites",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "first_seen": "2026-12-05"
 },
 {
@@ -15899,7 +16295,7 @@
 "via": "Colorado State University",
 "direct": true,
 "source": "Employer sites",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "first_seen": "2026-12-05"
 },
 {
@@ -15917,7 +16313,7 @@
 "via": "Colorado State University",
 "direct": true,
 "source": "Employer sites",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "first_seen": "2026-12-05"
 },
 {
@@ -15935,7 +16331,7 @@
 "via": "Colorado State University",
 "direct": true,
 "source": "Employer sites",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "first_seen": "2026-12-05"
 },
 {
@@ -15953,7 +16349,7 @@
 "via": "Colorado State University",
 "direct": true,
 "source": "Employer sites",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "first_seen": "2026-12-05"
 },
 {
@@ -15971,7 +16367,7 @@
 "via": "Colorado State University",
 "direct": true,
 "source": "Employer sites",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "first_seen": "2026-12-05"
 },
 {
@@ -15989,7 +16385,7 @@
 "via": "Colorado State University",
 "direct": true,
 "source": "Employer sites",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "first_seen": "2026-12-05"
 },
 {
@@ -16007,7 +16403,7 @@
 "via": "Colorado State University",
 "direct": true,
 "source": "Employer sites",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "first_seen": "2026-12-05"
 },
 {
@@ -16025,7 +16421,7 @@
 "via": "Colorado State University",
 "direct": true,
 "source": "Employer sites",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "first_seen": "2026-12-05"
 },
 {
@@ -16043,7 +16439,7 @@
 "via": "Colorado State University",
 "direct": true,
 "source": "Employer sites",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "first_seen": "2026-12-05"
 },
 {
@@ -16061,7 +16457,7 @@
 "via": "Colorado State University",
 "direct": true,
 "source": "Employer sites",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "first_seen": "2026-12-05"
 },
 {
@@ -16079,7 +16475,7 @@
 "via": "Colorado State University",
 "direct": true,
 "source": "Employer sites",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "first_seen": "2026-12-05"
 },
 {
@@ -16115,7 +16511,7 @@
 "via": "Colorado State University",
 "direct": true,
 "source": "Employer sites",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "first_seen": "2026-12-05"
 },
 {
@@ -16133,7 +16529,7 @@
 "via": "Colorado State University",
 "direct": true,
 "source": "Employer sites",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "first_seen": "2026-12-05"
 },
 {
@@ -16151,7 +16547,7 @@
 "via": "Colorado State University",
 "direct": true,
 "source": "Employer sites",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "first_seen": "2026-12-05"
 },
 {
@@ -16169,7 +16565,7 @@
 "via": "Colorado State University",
 "direct": true,
 "source": "Employer sites",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "first_seen": "2026-12-05"
 },
 {
@@ -16187,7 +16583,7 @@
 "via": "Colorado State University",
 "direct": true,
 "source": "Employer sites",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "first_seen": "2026-12-05"
 },
 {
@@ -16205,7 +16601,7 @@
 "via": "Colorado State University",
 "direct": true,
 "source": "Employer sites",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "first_seen": "2026-12-05"
 },
 {
@@ -16223,7 +16619,7 @@
 "via": "Colorado State University",
 "direct": true,
 "source": "Employer sites",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "first_seen": "2026-12-05"
 },
 {
@@ -16241,7 +16637,7 @@
 "via": "Colorado State University",
 "direct": true,
 "source": "Employer sites",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "first_seen": "2026-12-05"
 },
 {
@@ -16259,7 +16655,7 @@
 "via": "Colorado State University",
 "direct": true,
 "source": "Employer sites",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "first_seen": "2026-12-05"
 },
 {
@@ -16295,7 +16691,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://psdschools.schoolspring.com/?jobid=5972415&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "first_seen": "2026-11-20"
 },
 {
@@ -16313,7 +16709,7 @@
 "via": "Colorado State University",
 "direct": true,
 "source": "Employer sites",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "first_seen": "2026-12-05"
 },
 {
@@ -16331,7 +16727,7 @@
 "via": "Colorado State University",
 "direct": true,
 "source": "Employer sites",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "first_seen": "2026-12-05"
 },
 {
@@ -16349,7 +16745,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=efc2917c-9851-47b5-9929-8d0a710b4ca2&ccId=19000101_000001&lang=en_US&jobId=490069&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "first_seen": "2026-11-20"
 },
 {
@@ -16367,7 +16763,7 @@
 "via": "Banner Health",
 "direct": true,
 "source": "Employer sites",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "first_seen": "2026-11-23"
 },
 {
@@ -16385,7 +16781,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=efc2917c-9851-47b5-9929-8d0a710b4ca2&ccId=19000101_000001&lang=en_US&jobId=596203&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "first_seen": "2026-11-20"
 },
 {
@@ -16403,7 +16799,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://jobs.smartrecruiters.com/SaludFamilyHealthCenters/744000164407439?utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "first_seen": "2026-11-20"
 },
 {
@@ -16421,7 +16817,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://psdschools.schoolspring.com/?jobid=5751706&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "first_seen": "2026-11-20"
 },
 {
@@ -16439,7 +16835,7 @@
 "via": "Banner Health",
 "direct": true,
 "source": "Employer sites",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "first_seen": "2026-11-23"
 },
 {
@@ -16475,7 +16871,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=a70b4e51-0f48-41f7-bde6-f9a90b335781&ccId=19000101_000001&lang=en_US&jobId=970539&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "first_seen": "2026-11-20"
 },
 {
@@ -16529,7 +16925,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=a70b4e51-0f48-41f7-bde6-f9a90b335781&ccId=19000101_000001&lang=en_US&jobId=970533&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "first_seen": "2026-11-20"
 },
 {
@@ -16547,7 +16943,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=a70b4e51-0f48-41f7-bde6-f9a90b335781&ccId=19000101_000001&lang=en_US&jobId=970531&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "first_seen": "2026-11-20"
 },
 {
@@ -16565,7 +16961,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=a70b4e51-0f48-41f7-bde6-f9a90b335781&ccId=19000101_000001&lang=en_US&jobId=970534&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "first_seen": "2026-11-20"
 },
 {
@@ -16583,7 +16979,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=a70b4e51-0f48-41f7-bde6-f9a90b335781&ccId=19000101_000001&lang=en_US&jobId=970529&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "first_seen": "2026-11-20"
 },
 {
@@ -16619,7 +17015,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://www.applitrack.com/greeley/onlineapp/default.aspx?AppliTrackJobId=16157&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "first_seen": "2026-11-20"
 },
 {
@@ -16637,7 +17033,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://psdschools.schoolspring.com/?jobid=5948683&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "first_seen": "2026-11-20"
 },
 {
@@ -16655,7 +17051,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://jobs.smartrecruiters.com/SaludFamilyHealthCenters/744000164399219?utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "first_seen": "2026-11-20"
 },
 {
@@ -16691,7 +17087,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://jobs.smartrecruiters.com/SaludFamilyHealthCenters/744000164381299?utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "first_seen": "2026-11-20"
 },
 {
@@ -16709,7 +17105,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://www.applitrack.com/greeley/onlineapp/default.aspx?AppliTrackJobId=16154&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "first_seen": "2026-11-20"
 },
 {
@@ -16727,7 +17123,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://jobs.smartrecruiters.com/SaludFamilyHealthCenters/744000164387359?utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "first_seen": "2026-11-20"
 },
 {
@@ -16745,7 +17141,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://www.applitrack.com/greeley/onlineapp/default.aspx?AppliTrackJobId=16156&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "first_seen": "2026-11-20"
 },
 {
@@ -16763,7 +17159,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://www.applitrack.com/greeley/onlineapp/default.aspx?AppliTrackJobId=16155&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "first_seen": "2026-11-20"
 },
 {
@@ -16781,7 +17177,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://psdschools.schoolspring.com/?jobid=5976674&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "first_seen": "2026-11-20"
 },
 {
@@ -16799,7 +17195,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=efc2917c-9851-47b5-9929-8d0a710b4ca2&ccId=19000101_000001&lang=en_US&jobId=599859&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "first_seen": "2026-11-20"
 },
 {
@@ -16817,7 +17213,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://psdschools.schoolspring.com/?jobid=5960856&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "first_seen": "2026-11-20"
 },
 {
@@ -16835,7 +17231,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://psdschools.schoolspring.com/?jobid=5975411&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "first_seen": "2026-11-24"
 },
 {
@@ -16871,7 +17267,7 @@
 "via": "Banner Health",
 "direct": true,
 "source": "Employer sites",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "first_seen": "2026-11-20"
 },
 {
@@ -16889,7 +17285,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://www.applitrack.com/greeley/onlineapp/default.aspx?AppliTrackJobId=16152&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "first_seen": "2026-11-20"
 },
 {
@@ -16907,7 +17303,7 @@
 "via": "Banner Health",
 "direct": true,
 "source": "Employer sites",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "first_seen": "2026-11-23"
 },
 {
@@ -16925,7 +17321,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://www.applitrack.com/greeley/onlineapp/default.aspx?AppliTrackJobId=16150&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "first_seen": "2026-11-20"
 },
 {
@@ -16961,7 +17357,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=a70b4e51-0f48-41f7-bde6-f9a90b335781&ccId=19000101_000001&lang=en_US&jobId=971643&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "first_seen": "2026-11-20"
 },
 {
@@ -16979,7 +17375,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=a70b4e51-0f48-41f7-bde6-f9a90b335781&ccId=19000101_000001&lang=en_US&jobId=971642&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "first_seen": "2026-11-20"
 },
 {
@@ -16997,7 +17393,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://www.applitrack.com/greeley/onlineapp/default.aspx?AppliTrackJobId=16151&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "first_seen": "2026-11-20"
 },
 {
@@ -17015,7 +17411,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://unco.csod.com/ux/ats/careersite/1/home/requisition/1103?c=unco&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "first_seen": "2026-11-20"
 },
 {
@@ -17033,7 +17429,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://psdschools.schoolspring.com/?jobid=5885746&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "first_seen": "2026-11-20"
 },
 {
@@ -17051,7 +17447,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://unco.csod.com/ux/ats/careersite/1/home/requisition/1109?c=unco&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "first_seen": "2026-11-20"
 },
 {
@@ -17069,7 +17465,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://www.applitrack.com/greeley/onlineapp/default.aspx?AppliTrackJobId=16149&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "first_seen": "2026-12-06"
 },
 {
@@ -17105,7 +17501,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://unco.csod.com/ux/ats/careersite/1/home/requisition/1107?c=unco&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "first_seen": "2026-11-20"
 },
 {
@@ -17123,7 +17519,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://www.applitrack.com/greeley/onlineapp/default.aspx?AppliTrackJobId=16147&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "first_seen": "2026-11-20"
 },
 {
@@ -17159,7 +17555,7 @@
 "via": "Banner Health",
 "direct": true,
 "source": "Employer sites",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "first_seen": "2026-11-20"
 },
 {
@@ -17195,7 +17591,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://psdschools.schoolspring.com/?jobid=5889006&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "first_seen": "2026-11-20"
 },
 {
@@ -17213,7 +17609,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://www.applitrack.com/greeley/onlineapp/default.aspx?AppliTrackJobId=16145&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "first_seen": "2026-11-20"
 },
 {
@@ -17231,7 +17627,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://www.applitrack.com/greeley/onlineapp/default.aspx?AppliTrackJobId=16146&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "first_seen": "2026-12-01"
 },
 {
@@ -17249,7 +17645,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://unco.csod.com/ux/ats/careersite/1/home/requisition/1106?c=unco&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "first_seen": "2026-11-20"
 },
 {
@@ -17285,7 +17681,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://www.applitrack.com/greeley/onlineapp/default.aspx?AppliTrackJobId=16140&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "first_seen": "2026-11-20"
 },
 {
@@ -17303,7 +17699,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://psdschools.schoolspring.com/?jobid=5905086&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "first_seen": "2026-12-04"
 },
 {
@@ -17339,7 +17735,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://www.applitrack.com/greeley/onlineapp/default.aspx?AppliTrackJobId=16138&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "first_seen": "2026-11-20"
 },
 {
@@ -17357,7 +17753,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://www.applitrack.com/greeley/onlineapp/default.aspx?AppliTrackJobId=16136&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "first_seen": "2026-11-28"
 },
 {
@@ -17375,7 +17771,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://psdschools.schoolspring.com/?jobid=5909864&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "first_seen": "2026-11-20"
 },
 {
@@ -17393,7 +17789,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://psdschools.schoolspring.com/?jobid=5900723&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "first_seen": "2026-11-20"
 },
 {
@@ -17411,7 +17807,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=efc2917c-9851-47b5-9929-8d0a710b4ca2&ccId=19000101_000001&lang=en_US&jobId=599306&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "first_seen": "2026-11-20"
 },
 {
@@ -17429,7 +17825,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=efc2917c-9851-47b5-9929-8d0a710b4ca2&ccId=19000101_000001&lang=en_US&jobId=597652&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "first_seen": "2026-11-20"
 },
 {
@@ -17447,7 +17843,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://www.applitrack.com/greeley/onlineapp/default.aspx?AppliTrackJobId=16134&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "first_seen": "2026-11-24"
 },
 {
@@ -17501,7 +17897,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=efc2917c-9851-47b5-9929-8d0a710b4ca2&ccId=19000101_000001&lang=en_US&jobId=576361&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "first_seen": "2026-11-20"
 },
 {
@@ -17519,7 +17915,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://fcgov.csod.com/ux/ats/careersite/12/home/requisition/8207?c=fcgov&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "first_seen": "2026-11-20"
 },
 {
@@ -17537,7 +17933,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=efc2917c-9851-47b5-9929-8d0a710b4ca2&ccId=19000101_000001&lang=en_US&jobId=595733&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "first_seen": "2026-11-20"
 },
 {
@@ -17555,7 +17951,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://www.applitrack.com/greeley/onlineapp/default.aspx?AppliTrackJobId=16132&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "first_seen": "2026-11-20"
 },
 {
@@ -17573,7 +17969,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://www.applitrack.com/greeley/onlineapp/default.aspx?AppliTrackJobId=16130&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "first_seen": "2026-11-20"
 },
 {
@@ -17591,7 +17987,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://unco.csod.com/ux/ats/careersite/1/home/requisition/1102?c=unco&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "first_seen": "2026-11-20"
 },
 {
@@ -17609,7 +18005,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://unco.csod.com/ux/ats/careersite/1/home/requisition/1101?c=unco&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "first_seen": "2026-11-20"
 },
 {
@@ -17627,7 +18023,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://www.applitrack.com/greeley/onlineapp/default.aspx?AppliTrackJobId=16118&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "first_seen": "2026-11-20"
 },
 {
@@ -17663,7 +18059,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://www.applitrack.com/greeley/onlineapp/default.aspx?AppliTrackJobId=16121&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "first_seen": "2026-11-20"
 },
 {
@@ -17681,7 +18077,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://www.applitrack.com/greeley/onlineapp/default.aspx?AppliTrackJobId=16124&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "first_seen": "2026-11-20"
 },
 {
@@ -17699,7 +18095,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=a70b4e51-0f48-41f7-bde6-f9a90b335781&ccId=19000101_000001&lang=en_US&jobId=971668&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "first_seen": "2026-11-20"
 },
 {
@@ -17753,7 +18149,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://www.applitrack.com/greeley/onlineapp/default.aspx?AppliTrackJobId=16111&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "first_seen": "2026-11-20"
 },
 {
@@ -17771,7 +18167,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://unco.csod.com/ux/ats/careersite/1/home/requisition/1098?c=unco&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "first_seen": "2026-11-20"
 },
 {
@@ -17789,7 +18185,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://www.applitrack.com/greeley/onlineapp/default.aspx?AppliTrackJobId=16112&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "first_seen": "2026-11-20"
 },
 {
@@ -17807,7 +18203,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://unco.csod.com/ux/ats/careersite/1/home/requisition/1100?c=unco&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "first_seen": "2026-11-20"
 },
 {
@@ -17879,7 +18275,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://www.applitrack.com/greeley/onlineapp/default.aspx?AppliTrackJobId=16108&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "first_seen": "2026-11-20"
 },
 {
@@ -17915,7 +18311,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://psdschools.schoolspring.com/?jobid=5941871&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "first_seen": "2026-11-20"
 },
 {
@@ -17951,7 +18347,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://www.applitrack.com/greeley/onlineapp/default.aspx?AppliTrackJobId=16106&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "first_seen": "2026-11-20"
 },
 {
@@ -17969,7 +18365,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://www.applitrack.com/greeley/onlineapp/default.aspx?AppliTrackJobId=16101&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "first_seen": "2026-11-20"
 },
 {
@@ -17987,7 +18383,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://www.applitrack.com/greeley/onlineapp/default.aspx?AppliTrackJobId=16102&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "first_seen": "2026-11-20"
 },
 {
@@ -18005,7 +18401,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://unco.csod.com/ux/ats/careersite/1/home/requisition/1092?c=unco&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "first_seen": "2026-11-20"
 },
 {
@@ -18023,7 +18419,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://unco.csod.com/ux/ats/careersite/1/home/requisition/1093?c=unco&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "first_seen": "2026-11-20"
 },
 {
@@ -18059,7 +18455,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://www.applitrack.com/greeley/onlineapp/default.aspx?AppliTrackJobId=16095&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "first_seen": "2026-11-20"
 },
 {
@@ -18077,7 +18473,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://unco.csod.com/ux/ats/careersite/1/home/requisition/1086?c=unco&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "first_seen": "2026-11-20"
 },
 {
@@ -18095,7 +18491,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://www.applitrack.com/greeley/onlineapp/default.aspx?AppliTrackJobId=16093&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "first_seen": "2026-11-20"
 },
 {
@@ -18113,7 +18509,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://unco.csod.com/ux/ats/careersite/1/home/requisition/1088?c=unco&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "first_seen": "2026-11-20"
 },
 {
@@ -18131,7 +18527,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://unco.csod.com/ux/ats/careersite/1/home/requisition/1087?c=unco&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "first_seen": "2026-11-20"
 },
 {
@@ -18149,7 +18545,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://psdschools.schoolspring.com/?jobid=5747646&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "first_seen": "2026-11-20"
 },
 {
@@ -18167,7 +18563,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://www.applitrack.com/greeley/onlineapp/default.aspx?AppliTrackJobId=16092&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "first_seen": "2026-12-03"
 },
 {
@@ -18185,7 +18581,7 @@
 "via": "Banner Health",
 "direct": true,
 "source": "Employer sites",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "first_seen": "2026-11-29"
 },
 {
@@ -18221,7 +18617,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://www.applitrack.com/greeley/onlineapp/default.aspx?AppliTrackJobId=16085&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "first_seen": "2026-11-20"
 },
 {
@@ -18239,7 +18635,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://www.applitrack.com/greeley/onlineapp/default.aspx?AppliTrackJobId=16082&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "first_seen": "2026-12-05"
 },
 {
@@ -18257,7 +18653,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://psdschools.schoolspring.com/?jobid=5900905&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "first_seen": "2026-12-04"
 },
 {
@@ -18275,7 +18671,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://psdschools.schoolspring.com/?jobid=5876676&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "first_seen": "2026-11-20"
 },
 {
@@ -18293,7 +18689,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://psdschools.schoolspring.com/?jobid=5913529&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "first_seen": "2026-11-20"
 },
 {
@@ -18311,7 +18707,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://www.applitrack.com/greeley/onlineapp/default.aspx?AppliTrackJobId=16078&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "first_seen": "2026-11-20"
 },
 {
@@ -18347,7 +18743,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://unco.csod.com/ux/ats/careersite/1/home/requisition/1078?c=unco&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "first_seen": "2026-11-20"
 },
 {
@@ -18365,7 +18761,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://unco.csod.com/ux/ats/careersite/1/home/requisition/1075?c=unco&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "first_seen": "2026-11-20"
 },
 {
@@ -18383,7 +18779,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://www.applitrack.com/greeley/onlineapp/default.aspx?AppliTrackJobId=16069&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "first_seen": "2026-11-20"
 },
 {
@@ -18419,7 +18815,7 @@
 "via": "Banner Health",
 "direct": true,
 "source": "Employer sites",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "first_seen": "2026-11-29"
 },
 {
@@ -18455,7 +18851,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://unco.csod.com/ux/ats/careersite/1/home/requisition/1073?c=unco&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "first_seen": "2026-11-20"
 },
 {
@@ -18473,7 +18869,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://psdschools.schoolspring.com/?jobid=5895185&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "first_seen": "2026-11-20"
 },
 {
@@ -18491,7 +18887,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://psdschools.schoolspring.com/?jobid=5892234&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "first_seen": "2026-11-20"
 },
 {
@@ -18509,7 +18905,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://psdschools.schoolspring.com/?jobid=5885629&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "first_seen": "2026-11-20"
 },
 {
@@ -18527,7 +18923,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://www.applitrack.com/greeley/onlineapp/default.aspx?AppliTrackJobId=16041&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "first_seen": "2026-11-20"
 },
 {
@@ -18545,7 +18941,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://psdschools.schoolspring.com/?jobid=5881503&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "first_seen": "2026-11-20"
 },
 {
@@ -18563,7 +18959,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://psdschools.schoolspring.com/?jobid=5877877&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "first_seen": "2026-11-20"
 },
 {
@@ -18581,7 +18977,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://unco.csod.com/ux/ats/careersite/1/home/requisition/1064?c=unco&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "first_seen": "2026-11-20"
 },
 {
@@ -18599,7 +18995,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://unco.csod.com/ux/ats/careersite/1/home/requisition/1061?c=unco&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "first_seen": "2026-11-20"
 },
 {
@@ -18617,7 +19013,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://www.applitrack.com/greeley/onlineapp/default.aspx?AppliTrackJobId=16030&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "first_seen": "2026-11-20"
 },
 {
@@ -18635,7 +19031,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://unco.csod.com/ux/ats/careersite/1/home/requisition/1058?c=unco&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "first_seen": "2026-11-20"
 },
 {
@@ -18671,7 +19067,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://www.applitrack.com/greeley/onlineapp/default.aspx?AppliTrackJobId=16027&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "first_seen": "2026-11-20"
 },
 {
@@ -18707,7 +19103,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://www.applitrack.com/greeley/onlineapp/default.aspx?AppliTrackJobId=16026&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "first_seen": "2026-11-20"
 },
 {
@@ -18725,7 +19121,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://www.applitrack.com/greeley/onlineapp/default.aspx?AppliTrackJobId=16011&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "first_seen": "2026-11-20"
 },
 {
@@ -18743,7 +19139,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://unco.csod.com/ux/ats/careersite/1/home/requisition/936?c=unco&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "first_seen": "2026-11-20"
 },
 {
@@ -18779,7 +19175,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://psdschools.schoolspring.com/?jobid=5835203&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "first_seen": "2026-11-20"
 },
 {
@@ -18851,7 +19247,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://www.applitrack.com/greeley/onlineapp/default.aspx?AppliTrackJobId=16190&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "first_seen": "2026-12-01"
 },
 {
@@ -18869,7 +19265,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://www.applitrack.com/greeley/onlineapp/default.aspx?AppliTrackJobId=16191&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "first_seen": "2026-12-01"
 },
 {
@@ -18887,7 +19283,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://unco.csod.com/ux/ats/careersite/1/home/requisition/1035?c=unco&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "first_seen": "2026-11-20"
 },
 {
@@ -18923,7 +19319,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://unco.csod.com/ux/ats/careersite/1/home/requisition/1031?c=unco&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "first_seen": "2026-11-20"
 },
 {
@@ -18941,7 +19337,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://unco.csod.com/ux/ats/careersite/1/home/requisition/978?c=unco&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "first_seen": "2026-11-20"
 },
 {
@@ -18959,7 +19355,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://unco.csod.com/ux/ats/careersite/1/home/requisition/1018?c=unco&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "first_seen": "2026-11-20"
 },
 {
@@ -18977,7 +19373,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://unco.csod.com/ux/ats/careersite/1/home/requisition/1001?c=unco&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "first_seen": "2026-11-20"
 },
 {
@@ -18995,7 +19391,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://unco.csod.com/ux/ats/careersite/1/home/requisition/1006?c=unco&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "first_seen": "2026-11-20"
 },
 {
@@ -19013,7 +19409,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://unco.csod.com/ux/ats/careersite/1/home/requisition/1007?c=unco&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "first_seen": "2026-11-20"
 },
 {
@@ -19031,7 +19427,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://unco.csod.com/ux/ats/careersite/1/home/requisition/1004?c=unco&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "first_seen": "2026-11-20"
 },
 {
@@ -19049,7 +19445,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://unco.csod.com/ux/ats/careersite/1/home/requisition/1005?c=unco&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "first_seen": "2026-11-20"
 },
 {
@@ -19067,7 +19463,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://unco.csod.com/ux/ats/careersite/1/home/requisition/1009?c=unco&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "first_seen": "2026-11-20"
 },
 {
@@ -19085,7 +19481,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://unco.csod.com/ux/ats/careersite/1/home/requisition/1008?c=unco&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "first_seen": "2026-11-20"
 },
 {
@@ -19103,7 +19499,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://unco.csod.com/ux/ats/careersite/1/home/requisition/968?c=unco&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "first_seen": "2026-11-20"
 },
 {
@@ -19121,7 +19517,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://unco.csod.com/ux/ats/careersite/1/home/requisition/969?c=unco&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "first_seen": "2026-11-20"
 },
 {
@@ -19139,7 +19535,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://unco.csod.com/ux/ats/careersite/1/home/requisition/941?c=unco&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "first_seen": "2026-11-20"
 },
 {
@@ -19157,7 +19553,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://unco.csod.com/ux/ats/careersite/1/home/requisition/1003?c=unco&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "first_seen": "2026-11-20"
 },
 {
@@ -19175,7 +19571,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://unco.csod.com/ux/ats/careersite/1/home/requisition/990?c=unco&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "first_seen": "2026-11-20"
 },
 {
@@ -19193,7 +19589,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://unco.csod.com/ux/ats/careersite/1/home/requisition/1002?c=unco&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "first_seen": "2026-11-20"
 },
 {
@@ -19211,7 +19607,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://unco.csod.com/ux/ats/careersite/1/home/requisition/1010?c=unco&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "first_seen": "2026-11-20"
 },
 {
@@ -19229,7 +19625,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://unco.csod.com/ux/ats/careersite/1/home/requisition/992?c=unco&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "first_seen": "2026-11-20"
 },
 {
@@ -19247,7 +19643,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://unco.csod.com/ux/ats/careersite/1/home/requisition/937?c=unco&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "first_seen": "2026-11-20"
 },
 {
@@ -19265,7 +19661,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://unco.csod.com/ux/ats/careersite/1/home/requisition/935?c=unco&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "first_seen": "2026-11-20"
 },
 {
@@ -19283,7 +19679,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://unco.csod.com/ux/ats/careersite/1/home/requisition/970?c=unco&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "first_seen": "2026-11-20"
 },
 {
@@ -19301,7 +19697,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://unco.csod.com/ux/ats/careersite/1/home/requisition/947?c=unco&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "first_seen": "2026-11-20"
 },
 {
@@ -19319,7 +19715,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://unco.csod.com/ux/ats/careersite/1/home/requisition/958?c=unco&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "first_seen": "2026-11-20"
 },
 {
@@ -19337,7 +19733,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://unco.csod.com/ux/ats/careersite/1/home/requisition/959?c=unco&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "first_seen": "2026-11-20"
 },
 {
@@ -19355,7 +19751,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://unco.csod.com/ux/ats/careersite/1/home/requisition/960?c=unco&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "first_seen": "2026-11-20"
 },
 {
@@ -19373,7 +19769,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://unco.csod.com/ux/ats/careersite/1/home/requisition/1016?c=unco&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "first_seen": "2026-11-20"
 },
 {
@@ -19391,7 +19787,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://psdschools.schoolspring.com/?jobid=5756069&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "first_seen": "2026-11-20"
 },
 {
@@ -19409,7 +19805,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://psdschools.schoolspring.com/?jobid=5756070&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "first_seen": "2026-11-20"
 },
 {
@@ -19427,7 +19823,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://psdschools.schoolspring.com/?jobid=5756068&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "first_seen": "2026-11-20"
 },
 {
@@ -19445,7 +19841,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://psdschools.schoolspring.com/?jobid=5756071&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "first_seen": "2026-11-20"
 },
 {
@@ -19463,7 +19859,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://psdschools.schoolspring.com/?jobid=5756063&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "first_seen": "2026-11-20"
 },
 {
@@ -19517,7 +19913,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://unco.csod.com/ux/ats/careersite/1/home/requisition/999?c=unco&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "first_seen": "2026-11-20"
 },
 {
@@ -19535,7 +19931,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://unco.csod.com/ux/ats/careersite/1/home/requisition/983?c=unco&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "first_seen": "2026-11-20"
 },
 {
@@ -19553,7 +19949,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://unco.csod.com/ux/ats/careersite/1/home/requisition/961?c=unco&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "first_seen": "2026-11-20"
 },
 {
@@ -19571,7 +19967,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://unco.csod.com/ux/ats/careersite/1/home/requisition/993?c=unco&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "first_seen": "2026-11-20"
 },
 {
@@ -19589,7 +19985,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://unco.csod.com/ux/ats/careersite/1/home/requisition/963?c=unco&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "first_seen": "2026-11-20"
 },
 {
@@ -19607,7 +20003,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://unco.csod.com/ux/ats/careersite/1/home/requisition/964?c=unco&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "first_seen": "2026-11-20"
 },
 {
@@ -19625,7 +20021,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://unco.csod.com/ux/ats/careersite/1/home/requisition/945?c=unco&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "first_seen": "2026-11-20"
 },
 {
@@ -19643,7 +20039,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://unco.csod.com/ux/ats/careersite/1/home/requisition/1000?c=unco&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "first_seen": "2026-11-20"
 },
 {
@@ -19661,7 +20057,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://unco.csod.com/ux/ats/careersite/1/home/requisition/962?c=unco&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "first_seen": "2026-11-20"
 },
 {
@@ -19679,7 +20075,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://unco.csod.com/ux/ats/careersite/1/home/requisition/998?c=unco&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "first_seen": "2026-11-20"
 },
 {
@@ -19697,7 +20093,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://unco.csod.com/ux/ats/careersite/1/home/requisition/997?c=unco&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "first_seen": "2026-11-20"
 },
 {
@@ -19715,7 +20111,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://unco.csod.com/ux/ats/careersite/1/home/requisition/989?c=unco&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "first_seen": "2026-11-20"
 },
 {
@@ -19733,7 +20129,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://unco.csod.com/ux/ats/careersite/1/home/requisition/984?c=unco&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "first_seen": "2026-11-20"
 },
 {
@@ -19751,7 +20147,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://unco.csod.com/ux/ats/careersite/1/home/requisition/991?c=unco&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "first_seen": "2026-11-20"
 },
 {
@@ -19769,7 +20165,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://unco.csod.com/ux/ats/careersite/1/home/requisition/988?c=unco&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "first_seen": "2026-11-20"
 },
 {
@@ -19787,7 +20183,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://unco.csod.com/ux/ats/careersite/1/home/requisition/944?c=unco&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "first_seen": "2026-11-20"
 },
 {
@@ -19805,7 +20201,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://unco.csod.com/ux/ats/careersite/1/home/requisition/965?c=unco&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "first_seen": "2026-11-20"
 },
 {
@@ -19823,7 +20219,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://unco.csod.com/ux/ats/careersite/1/home/requisition/981?c=unco&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "first_seen": "2026-11-20"
 },
 {
@@ -19841,7 +20237,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://unco.csod.com/ux/ats/careersite/1/home/requisition/979?c=unco&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "first_seen": "2026-11-20"
 },
 {
@@ -19859,7 +20255,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://unco.csod.com/ux/ats/careersite/1/home/requisition/980?c=unco&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "first_seen": "2026-11-20"
 },
 {
@@ -19877,7 +20273,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://unco.csod.com/ux/ats/careersite/1/home/requisition/982?c=unco&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "first_seen": "2026-11-20"
 },
 {
@@ -19895,7 +20291,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://unco.csod.com/ux/ats/careersite/1/home/requisition/986?c=unco&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "first_seen": "2026-11-20"
 },
 {
@@ -19913,7 +20309,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://unco.csod.com/ux/ats/careersite/1/home/requisition/987?c=unco&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "first_seen": "2026-11-20"
 },
 {
@@ -19931,7 +20327,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://unco.csod.com/ux/ats/careersite/1/home/requisition/994?c=unco&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "first_seen": "2026-11-20"
 },
 {
@@ -20057,7 +20453,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://unco.csod.com/ux/ats/careersite/1/home/requisition/971?c=unco&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "first_seen": "2026-11-20"
 },
 {
@@ -20129,7 +20525,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://www.applitrack.com/greeley/onlineapp/default.aspx?AppliTrackJobId=15736&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "first_seen": "2026-11-20"
 },
 {
@@ -20147,7 +20543,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://psdschools.schoolspring.com/?jobid=5510742&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "first_seen": "2026-11-20"
 },
 {
@@ -20165,7 +20561,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://psdschools.schoolspring.com/?jobid=5510732&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "first_seen": "2026-11-20"
 },
 {
@@ -20183,7 +20579,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://psdschools.schoolspring.com/?jobid=5510685&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "first_seen": "2026-11-20"
 },
 {
@@ -20201,7 +20597,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://www.applitrack.com/greeley/onlineapp/default.aspx?AppliTrackJobId=15323&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "first_seen": "2026-11-20"
 },
 {
@@ -20219,7 +20615,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://unco.csod.com/ux/ats/careersite/1/home/requisition/655?c=unco&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "first_seen": "2026-11-20"
 },
 {
@@ -20237,7 +20633,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://fcgov.csod.com/ux/ats/careersite/12/home/requisition/8002?c=fcgov&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "first_seen": "2026-11-20"
 },
 {
@@ -20255,7 +20651,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://fcgov.csod.com/ux/ats/careersite/12/home/requisition/7826?c=fcgov&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "first_seen": "2026-11-20"
 },
 {
@@ -20273,7 +20669,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://www.applitrack.com/greeley/onlineapp/default.aspx?AppliTrackJobId=14397&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "first_seen": "2026-11-20"
 },
 {
@@ -20291,7 +20687,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://www.applitrack.com/greeley/onlineapp/default.aspx?AppliTrackJobId=14348&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "first_seen": "2026-11-20"
 },
 {
@@ -20309,7 +20705,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://fcgov.csod.com/ux/ats/careersite/12/home/requisition/7491?c=fcgov&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "first_seen": "2026-11-20"
 },
 {
@@ -20327,7 +20723,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://fcgov.csod.com/ux/ats/careersite/12/home/requisition/7493?c=fcgov&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "first_seen": "2026-11-20"
 },
 {
@@ -20345,7 +20741,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://fcgov.csod.com/ux/ats/careersite/12/home/requisition/5832?c=fcgov&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "first_seen": "2026-11-20"
 },
 {
@@ -20363,7 +20759,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://www.applitrack.com/greeley/onlineapp/default.aspx?AppliTrackJobId=11227&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "first_seen": "2026-11-20"
 },
 {
@@ -20381,7 +20777,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://www.applitrack.com/greeley/onlineapp/default.aspx?AppliTrackJobId=10151&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "first_seen": "2026-11-20"
 },
 {
@@ -20399,7 +20795,7 @@
 "direct": true,
 "source": "Employer sites",
 "apply_url": "https://www.applitrack.com/greeley/onlineapp/default.aspx?AppliTrackJobId=7530&utm_source=scoutandtell&utm_medium=jobboard",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "first_seen": "2026-11-20"
 }
 ]
